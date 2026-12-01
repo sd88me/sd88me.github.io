@@ -4,9 +4,9 @@
 
 **Site structure:** Audio software (MPC plugins, MPC tools, VST plugins, Schwung modules) · Projects · Editions · About.
 
-**Primary line:** Instruments for losing track of time. **Intro:** Accurate, creative, inspiring. **Short:** Settle in. **About:** Stay as long as you like. **Under the sand plate:** Let it settle. **Hero button:** Go deeper. **Sign-up note:** Nothing to keep you up. **404:** Count backwards from ten. **Sign-off:** Take your time.
+**Primary line:** Instruments for losing track of time. **Intro:** Accurate, creative, inspiring. **Short:** Settle in. **About:** Stay as long as you like. **Under the sand plate:** Let it settle. **Hero button:** Go deeper. **Sign-up note:** Nothing to keep you up. **404:** Count backwards from ten. **About:** Too many ideas, not enough nights. **MPC tools:** For when there's too much of everything. **Sign-off:** Take your time.
 
-**Tone:** calm and unhurried, with a sense of settling in. Words like settle, stay, drift, still and slow suit the brand. Never explain the name anywhere public; let it stay a little mysterious.
+**Tone:** calm in the middle of too much: too many ideas, too much gear, too many open tabs, and tools that settle it down. Words like settle, stay, still, slow, quiet and steady suit the brand. Never explain the name anywhere public; let it stay a little mysterious.
 
 ## Plugin categories
 - **Originals · modelled:** new engines modelled on classic hardware (Profit-08, Clementine-XT, Maze Voice).
