@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Stone",
+  "hex": "#ECE8E1",
+  "use": "Page background"
+ },
+ {
+  "name": "Paper",
+  "hex": "#F5F1EA",
+  "use": "Raised surfaces"
+ },
+ {
+  "name": "Ink",
+  "hex": "#17140F",
+  "use": "Text, rules, knobs"
+ },
+ {
+  "name": "Orange",
+  "hex": "#FF5A1A",
+  "use": "Rings, sand, accents"
+ },
+ {
+  "name": "Deep orange",
+  "hex": "#E24A0C",
+  "use": "Accent text on light"
+ },
+ {
+  "name": "Warm black",
+  "hex": "#1F1712",
+  "use": "Panels, screens"
+ },
+ {
+  "name": "Sand glow",
+  "hex": "#FFD08A",
+  "use": "Highlights, LEDs"
+ },
+ {
+  "name": "Mute",
+  "hex": "#6A6359",
+  "use": "Secondary text"
+ }
+]

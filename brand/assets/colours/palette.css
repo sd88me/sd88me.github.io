@@ -1,0 +1,10 @@
+:root{
+  --sd88-stone: #ECE8E1; /* Page background */
+  --sd88-paper: #F5F1EA; /* Raised surfaces */
+  --sd88-ink: #17140F; /* Text, rules, knobs */
+  --sd88-orange: #FF5A1A; /* Rings, sand, accents */
+  --sd88-deep-orange: #E24A0C; /* Accent text on light */
+  --sd88-warm-black: #1F1712; /* Panels, screens */
+  --sd88-sand-glow: #FFD08A; /* Highlights, LEDs */
+  --sd88-mute: #6A6359; /* Secondary text */
+}

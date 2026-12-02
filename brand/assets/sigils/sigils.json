@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Profit-08",
+  "file": "profit-08",
+  "ratio": "8:7"
+ },
+ {
+  "name": "Clementine-XT",
+  "file": "clementine-xt",
+  "ratio": "9:4"
+ },
+ {
+  "name": "Maze Voice",
+  "file": "maze-voice",
+  "ratio": "6:1"
+ },
+ {
+  "name": "TR-MPC",
+  "file": "tr-mpc",
+  "ratio": "7:6"
+ },
+ {
+  "name": "Acid",
+  "file": "acid",
+  "ratio": "3:2"
+ },
+ {
+  "name": "Maze Sequencer",
+  "file": "maze-sequencer",
+  "ratio": "2:1"
+ },
+ {
+  "name": "Euclid",
+  "file": "euclid",
+  "ratio": "8:1"
+ },
+ {
+  "name": "Lucky Dip",
+  "file": "lucky-dip",
+  "ratio": "5:3"
+ },
+ {
+  "name": "Crate Digger",
+  "file": "crate-digger",
+  "ratio": "9:8"
+ },
+ {
+  "name": "Reverbicon 224",
+  "file": "reverbicon-224",
+  "ratio": "5:4"
+ },
+ {
+  "name": "Acid-303",
+  "file": "acid-303",
+  "ratio": "3:1"
+ },
+ {
+  "name": "Mono-101",
+  "file": "mono-101",
+  "ratio": "5:2"
+ },
+ {
+  "name": "Machinemodule",
+  "file": "machinemodule",
+  "ratio": "4:3"
+ },
+ {
+  "name": "Monomodule",
+  "file": "monomodule",
+  "ratio": "7:4"
+ },
+ {
+  "name": "Osirus",
+  "file": "osirus",
+  "ratio": "7:5"
+ },
+ {
+  "name": "Mini-JV",
+  "file": "mini-jv",
+  "ratio": "6:5"
+ },
+ {
+  "name": "Boris Granular",
+  "file": "boris-granular",
+  "ratio": "7:3"
+ },
+ {
+  "name": "Welle",
+  "file": "welle",
+  "ratio": "8:5"
+ },
+ {
+  "name": "JE-8086",
+  "file": "je-8086",
+  "ratio": "8:3"
+ },
+ {
+  "name": "Vavra",
+  "file": "vavra",
+  "ratio": "9:7"
+ },
+ {
+  "name": "MS2KR",
+  "file": "ms2kr",
+  "ratio": "5:1"
+ },
+ {
+  "name": "DX7",
+  "file": "dx7",
+  "ratio": "7:2"
+ },
+ {
+  "name": "Airwindows",
+  "file": "airwindows",
+  "ratio": "1:1"
+ },
+ {
+  "name": "OTT",
+  "file": "ott",
+  "ratio": "4:1"
+ },
+ {
+  "name": "Maze",
+  "file": "maze",
+  "ratio": "2:1"
+ },
+ {
+  "name": "Kit Builder",
+  "file": "kit-builder",
+  "ratio": "5:3"
+ },
+ {
+  "name": "Model 72",
+  "file": "model-72",
+  "ratio": "7:2"
+ },
+ {
+  "name": "Plugin Manager",
+  "file": "plugin-manager",
+  "ratio": "1:1"
+ }
+]
