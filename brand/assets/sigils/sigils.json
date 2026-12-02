@@ -138,5 +138,60 @@
   "name": "Plugin Manager",
   "file": "plugin-manager",
   "ratio": "1:1"
+ },
+ {
+  "name": "tr-mpc",
+  "file": "tr-mpc",
+  "ratio": "7:6"
+ },
+ {
+  "name": "Model-72",
+  "file": "model-72",
+  "ratio": "7:2"
+ },
+ {
+  "name": "JN-106",
+  "file": "jn-106",
+  "ratio": "6:5"
+ },
+ {
+  "name": "NodalRed2x",
+  "file": "nodalred2x",
+  "ratio": "9:5"
+ },
+ {
+  "name": "Xenia",
+  "file": "xenia",
+  "ratio": "8:7"
+ },
+ {
+  "name": "Profit-5",
+  "file": "profit-5",
+  "ratio": "5:4"
+ },
+ {
+  "name": "Morpho-PE",
+  "file": "morpho-pe",
+  "ratio": "4:3"
+ },
+ {
+  "name": "Sturm-TP",
+  "file": "sturm-tp",
+  "ratio": "6:5"
+ },
+ {
+  "name": "euclid",
+  "file": "euclid",
+  "ratio": "8:1"
+ },
+ {
+  "name": "Daemon",
+  "file": "daemon",
+  "ratio": "7:6"
+ },
+ {
+  "name": "Skipback",
+  "file": "skipback",
+  "ratio": "2:3"
  }
 ]
