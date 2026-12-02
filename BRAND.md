@@ -2,18 +2,22 @@
 
 **Positioning:** audio software that is accurate, creative and inspiring.
 
-**Site structure:** Audio software (MPC plugins, MPC tools, VST plugins, Schwung modules) · Projects · Editions · About.
+**Site structure:** Audio Software (MPC plugins, MPC tools, VST plugins, Schwung modules, Manuals) · Projects (Open MPC, including the Discord) · Editions · About.
 
-**Primary line:** Instruments for losing track of time. **Intro:** Accurate, creative, inspiring. **Short:** Settle in. **About:** Stay as long as you like. **Under the sand plate:** Let it settle. **Hero button:** Go deeper. **Sign-up note:** Nothing to keep you up. **404:** Count backwards from ten. **About:** Too many ideas, not enough nights. **MPC tools:** For when there's too much of everything. **Sign-off:** Take your time.
+**Featured cards:** edit the `FEATURED` list at the top of the script in `index.html`.
+
+**Editions:** pro versions of the original designs: higher-quality engines, more features, a full sound library, a complete manual and support.
+
+**Hero:** Accurate. Creative. Inspiring. **Tagline:** Instruments for losing track of time. **Short:** Settle in. **About:** Stay as long as you like. **Under the sand plate:** Let it settle. **Hero button:** Go deeper. **Sign-up note:** Nothing to keep you up. **404:** Count backwards from ten. **About:** Too many ideas, not enough nights. **MPC tools:** For when there's too much of everything. **Sign-off:** Take your time.
 
 **Tone:** calm in the middle of too much: too many ideas, too much gear, too many open tabs, and tools that settle it down. Words like settle, stay, still, slow, quiet and steady suit the brand. Never explain the name anywhere public; let it stay a little mysterious.
 
 ## Plugin categories
-- **Originals · modelled:** new engines modelled on classic hardware (Profit-08, Clementine-XT, Maze Voice).
-- **Originals · other:** new ideas (Acid, Maze Sequencer).
+- **Originals · modelled:** new engines modelled on classic hardware (Profit-08, Clementine-XT, Maze Voice, TR-MPC).
+- **Originals · other:** new ideas (Acid, Maze Sequencer, Euclid).
 - **MPC tools:** Lucky Dip, Crate Digger, and the Open MPC Plugin Manager.
 - **Schwung modules (Ableton Move):** Acid, Maze, Machinemodule, Kit Builder, Clementine-XT, Model 72 (port of Idle Foundry's CA-72).
-- **Open-source ports:** other people's open engines brought to the MPC, always credited to their authors (Reverbicon 224, Acid-303, Mono-101, TR-MPC, Machinemodule, Monomodule, Osirus, Mini-JV, Boris Granular, Welle, JE-8086, Vavra, MS2KR, DX7, Euclid, Airwindows, OTT).
+- **Open-source ports:** other people's open engines brought to the MPC, always credited to their authors (Reverbicon 224, Acid-303, Mono-101, Machinemodule, Monomodule, Osirus, Mini-JV, Boris Granular, Welle, JE-8086, Vavra, MS2KR, DX7, Airwindows, OTT).
 
 ## Logo
 - SD88ME in **Big Shoulders Display 900**, with the **88 drawn as four sand rings** (two stacked rings make an 8; the square of four is the 88).

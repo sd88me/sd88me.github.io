@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Mona+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wdth,wght@87.5,400;87.5,500&display=swap">
 <style>
-/* Layout: Cymatic, v10. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
+/* Layout: Cymatic, v11. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
 :root{
   --bg:#ECE8E1; --paper:#F5F1EA; --ink:#17140F; --mute:#6A6359; --acc:#FF5A1A; --acc-ink:#E24A0C; --on-acc:#17140F;
   --panel:#1F1712; --panel-ink:#F6EBDD; --line:rgba(23,20,15,.14); --sand-1:#FF7A2A; --sand-2:#FFD08A;
@@ -356,13 +356,65 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 .lab-grid .top{display:flex;justify-content:space-between;align-items:center}
 @media(max-width:980px){.lab-grid.sch{grid-template-columns:1fr 1fr}.lab-grid.sch a{border-left:1px solid var(--line)!important;border-top:1px solid var(--line)}.lab-grid.sch a:nth-child(2n+1){border-left:0!important}.lab-grid.sch a:nth-child(-n+2){border-top:0}}
 @media(max-width:520px){.lab-grid.sch{grid-template-columns:1fr}.lab-grid.sch a{border-left:0!important;border-top:1px solid var(--line)}.lab-grid.sch a:first-child{border-top:0}}
+/* v11 */
+.hero h1{font-size:clamp(3rem,7.2vw,6.8rem)}
+.tagline{font:400 clamp(1.5rem,2.6vw,2.1rem)/1.2 var(--f-serif)!important;font-style:italic!important;color:var(--ink);margin:1rem 0 1.6rem!important;max-width:none!important}
+.hl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1.5px solid var(--ink)}
+.hl a{display:grid;gap:.45rem;align-content:start;padding:1rem 1.05rem 1.1rem;text-decoration:none;background:var(--paper)}
+.hl a+a{border-left:1px solid var(--line)}
+.hl a b{font:900 1.35rem/1 var(--f-cond);text-transform:uppercase}
+.hl .go{font:600 .82rem var(--f-body);margin-top:.3rem}
+.hl a:hover{background:var(--bg)}.hl a:hover b,.hl a:hover .go{color:var(--acc-ink)}
+@media(max-width:620px){.hl{grid-template-columns:1fr}.hl a+a{border-left:0;border-top:1px solid var(--line)}}
+.explain{border:1.5px solid var(--ink);background:var(--paper);margin-bottom:1.6rem;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.ex-intro{padding:1.5rem;display:grid;gap:.6rem;align-content:start;border-right:1px solid var(--line)}
+.ex-intro h4{font-size:2rem;margin:0}
+.ex-intro p{margin:0;color:var(--mute)}
+.ex-cols{display:grid;grid-template-columns:1fr 1fr}
+.ex-cols>div{padding:1.5rem;display:grid;gap:.7rem;align-content:start}
+.ex-cols>div+div{border-left:1px solid var(--line)}
+.ex-cols b{font:900 1.3rem/1 var(--f-cond);text-transform:uppercase}
+.ex-cols>div:last-child b,.ex-cols>div:last-child svg{color:var(--acc-ink)}
+.ex-cols svg{width:100%;height:auto;color:var(--mute)}
+.ex-cols p{margin:0;color:var(--mute);font-size:.93rem}
+.ex-why{grid-column:1/-1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.ex-why li{padding:1.1rem 1.3rem;display:grid;gap:.4rem;align-content:start}
+.ex-why li+li{border-left:1px solid var(--line)}
+.ex-why b{font:900 1.1rem/1.1 var(--f-cond);text-transform:uppercase}
+.ex-why span{color:var(--mute);font-size:.9rem}
+@media(max-width:980px){.explain{grid-template-columns:1fr}.ex-intro{border-right:0;border-bottom:1px solid var(--line)}.ex-why{grid-template-columns:1fr 1fr}.ex-why li:nth-child(3){border-left:0}.ex-why li:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){.ex-cols{grid-template-columns:1fr}.ex-cols>div+div{border-left:0;border-top:1px solid var(--line)}.ex-why{grid-template-columns:1fr}.ex-why li{border-left:0!important}.ex-why li+li{border-top:1px solid var(--line)}}
+.lab-grid.p4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.lab-grid .disc{background:var(--ink);color:var(--bg)}
+.lab-grid .disc p,.lab-grid .disc .lab{color:rgba(236,232,225,.7)}
+.lab-grid .disc .go{color:var(--acc)}
+.lab-grid .disc:hover{background:#2a241d}.lab-grid .disc:hover h3{color:var(--acc)}
+/* manuals */
+.man-list{display:grid;border-top:1.5px solid var(--ink)}
+.man-list a,.man-list div.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none}
+.man-list svg{width:36px;height:36px;color:var(--acc-ink)}
+.man-list b{font:900 1.6rem/1 var(--f-cond);text-transform:uppercase}
+.man-list span.d{display:block;color:var(--mute);font-size:.9rem;margin-top:.2rem}
+.man-list a:hover b{color:var(--acc-ink)}
+.man{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:3rem;padding-block:2rem}
+@media(max-width:900px){.man{grid-template-columns:1fr}.man .toc{display:none}}
+.man h2{font-size:clamp(2rem,3.6vw,2.8rem);margin:2.2rem 0 1rem}
+.man h2:first-child{margin-top:0}
+.man h3{font:900 1.35rem/1 var(--f-cond);text-transform:uppercase;margin:1.6rem 0 .6rem}
+.man p{color:var(--mute);max-width:66ch}
+.man ol{color:var(--mute);padding-left:1.2rem;display:grid;gap:.5rem;max-width:66ch}
+.man ol strong,.man p strong{color:var(--ink)}
+.man table{min-width:0}
+.man td:first-child{font:900 1.05rem/1.2 var(--f-cond);text-transform:uppercase;color:var(--ink);white-space:nowrap;width:9rem}
+@media(max-width:980px){.lab-grid.p4{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.lab-grid.p4{grid-template-columns:1fr}}
 </style>
 
 <header class="nav gut">
   <div class="inner">
     <a class="lg" href="#top" aria-label="SD88ME home"><img src="brand/logo-nav.svg" alt="SD88ME" width="240" height="60"></a>
     <ul>
-      <li><a href="#software">Audio software</a></li>
+      <li><a href="#software">Audio Software</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#editions">Editions</a></li>
       <li><a href="#about">About</a></li>
@@ -376,11 +428,14 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
   <div class="gut"><div class="inner">
     <section class="hero">
       <div>
-        <p class="lab">Audio software</p>
-        <h1 class="cond">Instruments for <span>losing track of time</span></h1>
-        <p class="lead">Accurate, creative, inspiring. Plugins and tools for the MPC, the desktop and Ableton Move.</p>
-        <div class="btns"><a class="btn p" href="#software">Go deeper →</a><a class="btn" href="https://discord.gg/sRRysZSgu3" target="_blank" rel="noopener">Join the Discord</a></div>
-        <div class="stats lab"><span><b id="nAll">24</b>MPC plugins</span><span><b id="nOrig">7</b>Originals</span><span><b>Free</b>and open source</span></div>
+        <p class="lab">Audio Software</p>
+        <h1 class="cond">Accurate. Creative. <span>Inspiring.</span></h1>
+        <p class="lead tagline">Instruments for losing track of time.</p>
+        <div class="hl">
+          <a href="#mpc-plugins"><span class="lab">MPC plugins</span><b><span id="nAll">24</span> instruments, effects and sequencers</b><span class="go">Browse →</span></a>
+          <a href="#projects"><span class="lab">Open MPC</span><b>The open platform for MPC plugins</b><span class="go">See the project →</span></a>
+          <a href="#editions"><span class="lab">Editions</span><b>Pro versions of the originals</b><span class="go">Find out more →</span></a>
+        </div>
       </div>
       <div class="stage">
         <button class="plate" id="plate" type="button" aria-label="Sand plate. Tap to stir the sand into a tone’s pattern."><canvas id="sand"></canvas></button>
@@ -389,7 +444,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
     </section>
 
     <section class="sec" id="software">
-      <div class="sec-h"><h2 class="cond">Audio software</h2><p>Built for the MPC first. Then the desktop, and Ableton Move.</p></div>
+      <div class="sec-h"><h2 class="cond">Audio Software</h2></div>
       <div class="doors d4">
         <a href="#mpc-plugins"><h3>MPC plugins</h3><p>Synths, drums, effects and sequencers for the MPC’s own plugin host.</p><span class="go">Browse →</span></a>
         <a href="#mpc-tools"><h3>MPC tools</h3><p>For when there’s too much of everything.</p><span class="go">Browse →</span></a>
@@ -398,13 +453,31 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
       </div>
     </section>
 
+    <section class="sec" id="featured">
+      <div class="sec-h"><h2 class="cond">Featured</h2><a class="link" href="#manuals">Manuals →</a></div>
+      <div class="cards" id="cFeatured"></div>
+    </section>
+
     <section class="sec" id="mpc-plugins">
       <div class="sec-h"><h2 class="cond">MPC plugins</h2><p>Install from the Open MPC Plugin Manager, or drop them on a drive (MPC OS 3.10.1 and up).</p></div>
       <div class="filters" id="filters" role="group" aria-label="Filter plugins"></div>
       <div class="subhead"><h3>Originals · modelled</h3><p>New engines, modelled on hardware I love.</p></div>
-      <div class="cards" id="cModelled"></div>
+      <div class="explain">
+        <div class="ex-intro"><p class="lab">Why model the circuit?</p><h4 class="cond">Copying the sound vs rebuilding the machine</h4><p>Most plugins copy how an instrument sounds. A circuit model rebuilds how it works, part by part, and lets the sound fall out of that.</p></div>
+        <div class="ex-cols">
+          <div><b>Typical DSP</b><svg viewBox="0 0 220 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="18" width="50" height="24"/><rect x="85" y="18" width="50" height="24"/><rect x="166" y="18" width="50" height="24"/><path d="M54 30H85M135 30H166"/></g><g font-family="Martian Mono,monospace" font-size="8" fill="currentColor"><text x="14" y="33">OSC</text><text x="93" y="33">FILTER</text><text x="178" y="33">AMP</text></g></svg><p>Standard building blocks, tuned by ear until they sound close. Close at the settings it was tuned at, then it drifts when you push it.</p></div>
+          <div><b>Circuit model</b><svg viewBox="0 0 220 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 30H30l5-8 10 16 10-16 10 16 5-8H100"/><path d="M100 30V14M92 14h16M92 9h16M100 9V2"/><path d="M100 30H140M140 18v24M140 30l22-12M140 30l22 12M162 12v6M162 42v6"/><path d="M162 18H200M162 42H200M200 30H216"/></g></svg><p>Every transistor, capacitor and resistor from the schematic, solved as the signal passes through. The sound comes from the same physics as the hardware.</p></div>
+        </div>
+        <ul class="ex-why">
+          <li><b>Pushes like the real thing</b><span>Drive a filter, crank resonance, overload an input. It saturates and squeals the way the hardware does, not just at the sweet spots.</span></li>
+          <li><b>Every setting in between</b><span>Knobs and modulation behave smoothly across their whole range, because nothing is a lookup of recorded points.</span></li>
+          <li><b>The quirks come free</b><span>Interactions between parts, drift and odd behaviours appear on their own, because the circuit produces them.</span></li>
+          <li><b>The cost</b><span>It takes more processing, so each model is tuned to run well on the MPC.</span></li>
+        </ul>
+      </div>
+      <div class="cards c2" id="cModelled"></div>
       <div class="subhead"><h3>Originals · other</h3><p>Sequencers that write with you.</p></div>
-      <div class="cards c2" id="cOther"></div>
+      <div class="cards" id="cOther"></div>
       <div class="subhead"><h3>Open-source ports</h3><p>Open-source instruments and effects, brought to the MPC with a native screen. The sound is their authors’ work.</p></div>
       <div class="cards" id="cPorts"></div>
       <div class="index">
@@ -433,7 +506,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
         <ul>
           <li><b>Formats</b><span>VST3, AU and CLAP</span></li>
           <li><b>Systems</b><span>macOS, Windows and Linux</span></li>
-          <li><b>First up</b><span>Edition 01, then Profit-08, Clementine-XT and Maze</span></li>
           <li><b>Status</b><span>In testing. No dates until they’re ready.</span></li>
         </ul>
       </div>
@@ -446,18 +518,20 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 
     <section class="sec" id="projects">
       <div class="sec-h"><h2 class="cond">Projects</h2><p>The open work behind the software.</p></div>
-      <div class="lab-grid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-        <a href="https://open-mpc.github.io/" target="_blank" rel="noopener"><span class="lab">Platform</span><h3>Open MPC</h3><p>An open toolchain and community catalog for MPC plugins. I build and maintain a lot of it.</p><span class="go">open-mpc.github.io →</span></a>
+      <div class="subhead" style="border-top:0;padding-top:0;margin-top:0"><h3>Open MPC</h3><p>An open toolchain, catalog and community for MPC plugins. I build and maintain a lot of it.</p></div>
+      <div class="lab-grid p4">
+        <a href="https://open-mpc.github.io/" target="_blank" rel="noopener"><span class="lab">Platform</span><h3>Catalog &amp; toolchain</h3><p>Build, skin, test and release native MPC plugins. Every release checked and listed.</p><span class="go">open-mpc.github.io →</span></a>
         <a href="https://github.com/open-mpc/plugin-manager" target="_blank" rel="noopener"><span class="lab">Tool</span><h3>Plugin Manager</h3><p>Browse, install and update plugins from the MPC or your phone.</p><span class="go">On GitHub →</span></a>
-        <a href="https://open-mpc.github.io/" target="_blank" rel="noopener"><span class="lab">Tool</span><h3>Skin Studio</h3><p>Design a plugin’s MPC screen in the browser. Part of the Open MPC toolchain.</p><span class="go">In the docs →</span></a>
+        <a href="https://open-mpc.github.io/" target="_blank" rel="noopener"><span class="lab">Tool</span><h3>Skin Studio</h3><p>Design a plugin’s MPC screen in the browser.</p><span class="go">In the docs →</span></a>
+        <a href="https://discord.gg/sRRysZSgu3" target="_blank" rel="noopener" class="disc"><span class="lab">Community</span><h3>Discord</h3><p>Help, release news, plugin requests and MPC hacking. Bug reports reach me fastest here.</p><span class="go">Join the Discord →</span></a>
       </div>
     </section>
   </div></div>
   <section class="ed gut" id="editions"><div class="inner">
     <div>
       <p class="lab">Editions · the first is in the workshop</p>
-      <h2 class="cond">Free stays free. Editions pay for it.</h2>
-      <p style="margin:1.2rem 0 0;max-width:44ch">One instrument, months of work, for the MPC and your DAW. Buying one keeps the rest free.</p>
+      <h2 class="cond">The originals, fully realised</h2>
+      <p style="margin:1.2rem 0 0;max-width:44ch">Pro versions of my original designs. Higher quality engines, more features and a full sound library, for the MPC and your DAW.</p>
       <form class="signup" id="signup"><label for="email" style="position:absolute;left:-9999px">Email address</label><input id="email" type="email" required placeholder="you@studio.net" autocomplete="email"><button class="btn" type="submit">Tell me when it’s out</button></form>
       <p class="formnote" id="formnote">One email per release. Nothing to keep you up.</p>
     </div>
@@ -465,7 +539,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
       <div><dt>Formats</dt><dd>MPC OS, plus VST3, AU and CLAP for macOS, Windows and Linux.</dd></div>
       <div><dt>Licence</dt><dd>Yours on three machines. No iLok, and no online check on the MPC.</dd></div>
       <div><dt>Updates</dt><dd>Free for the life of the major version.</dd></div>
-      <div><dt>In the box</dt><dd>Factory sounds, a short manual and build notes.</dd></div>
+      <div><dt>The free ones</dt><dd>Stay free, and keep getting fixes.</dd></div>
+      <div><dt>In the box</dt><dd>A full factory library, a complete manual, and support from the person who made it.</dd></div>
       <div><dt>Price</dt><dd>Set per Edition. Cheaper if you own an earlier one.</dd></div>
     </dl>
   </div></section>
@@ -495,15 +570,18 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
           <a class="btn p" href="https://ko-fi.com/sd88me" target="_blank" rel="noopener">Ko-fi →</a>
         </div>
         <aside class="community">
-          <p class="lab">Community</p>
-          <h3 class="cond">Open MPC on Discord</h3>
-          <p class="measure">Help, release news and requests. Bug reports reach me fastest here.</p>
-          <div class="btns"><a class="btn p" href="https://discord.gg/sRRysZSgu3" target="_blank" rel="noopener">Join →</a><a class="btn" href="https://github.com/sd88me" target="_blank" rel="noopener">GitHub →</a></div>
+          <p class="lab">Source</p>
+          <h3 class="cond">Everything’s on GitHub</h3>
+          <p class="measure">Code, releases and issue trackers for every plugin and module.</p>
+          <div class="btns"><a class="btn p" href="https://github.com/sd88me" target="_blank" rel="noopener">GitHub →</a></div>
         </aside>
       </div>
     </section>
   </div></div>
 </main>
+
+<!-- ================= MANUALS (filled by script) ================= -->
+<main data-view="manuals" hidden><div class="gut"><div class="inner" id="manRoot"></div></div></main>
 
 <!-- ================= FEATURE PAGE (filled by script) ================= -->
 <main data-view="plugin" hidden><div class="gut"><div class="inner" id="pageRoot"></div></div></main>
@@ -521,7 +599,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
       <div>
         <section class="bb-sec" id="bb-pos">
           <h2 class="cond">Positioning</h2>
-          <p class="measure">SD88ME makes <strong>audio software</strong>: accurate, creative, inspiring. Under that: MPC plugins, MPC tools, VST plugins and Schwung modules. Alongside it: projects, Editions, and an About page that says very little.</p>
+          <p class="measure">SD88ME makes <strong>Audio Software</strong>: accurate, creative, inspiring. Under that: MPC plugins, MPC tools, VST plugins and Schwung modules. Alongside it: projects, Editions, and an About page that says very little.</p>
           <div class="tiles c3">
             <div class="pane"><b>Originals</b><p>Engines written from scratch. Split into <strong>modelled</strong> (based on classic hardware) and <strong>other</strong> (new ideas).</p></div>
             <div class="pane"><b>Open-source ports</b><p>Other people’s open engines, brought to the MPC. Always credit the author first.</p></div>
@@ -628,8 +706,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 <footer class="gut">
   <div class="inner">
     <div><a href="#top" aria-label="SD88ME home"><img src="brand/logo-nav.svg" alt="SD88ME" style="height:36px;width:auto"></a><p class="say">Take your time.</p></div>
-    <div><h4>Audio software</h4><ul><li><a href="#mpc-plugins">MPC plugins</a></li><li><a href="#mpc-tools">MPC tools</a></li><li><a href="#vst">VST plugins</a></li><li><a href="#schwung">Schwung modules</a></li></ul></div>
-    <div><h4>Projects</h4><ul><li><a href="https://open-mpc.github.io/" target="_blank" rel="noopener">Open MPC</a></li><li><a href="#editions">Editions</a></li><li><a href="https://github.com/sd88me" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://discord.gg/sRRysZSgu3" target="_blank" rel="noopener">Discord</a></li></ul></div>
+    <div><h4>Audio Software</h4><ul><li><a href="#mpc-plugins">MPC plugins</a></li><li><a href="#mpc-tools">MPC tools</a></li><li><a href="#vst">VST plugins</a></li><li><a href="#schwung">Schwung modules</a></li><li><a href="#manuals">Manuals</a></li></ul></div>
+    <div><h4>Projects</h4><ul><li><a href="https://open-mpc.github.io/" target="_blank" rel="noopener">Open MPC</a></li><li><a href="#editions">Editions</a></li><li><a href="https://github.com/sd88me" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://discord.gg/sRRysZSgu3" target="_blank" rel="noopener">Open MPC Discord</a></li></ul></div>
     <div><h4>About</h4><ul><li><a href="#about">About</a></li><li><a href="#brand" data-route="brand">Brand book</a></li><li><a href="https://ko-fi.com/sd88me" target="_blank" rel="noopener">Ko-fi</a></li></ul></div>
     <div class="legal">
       <p style="margin:0">The ports are built on other people’s work, with thanks: Lemus, athousanddetails, gearmulator (The Usual Suspects), Joe Landers, nukeykt, mo0kid, shnolk, Tuth, Alessandro Gaiba, filliformes, Amit Talwar, Dexed, Airwindows (Chris Johnson), Vital (Matt Tytel), and everyone in Open MPC.</p>
@@ -639,6 +717,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 </footer>
 
 <script>
+/* ===== EDIT ME: plugins featured on the home page, in order (use the names shown on the cards) ===== */
+const FEATURED=['Profit-08','TR-MPC','Clementine-XT','Acid','Reverbicon 224','Lucky Dip'];
+
 (()=>{
 const TAU=Math.PI*2,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,dpr=Math.min(devicePixelRatio||1,2);
 const liss=(a,b,n=220)=>{let d='';for(let i=0;i<=n;i++){const t=TAU*i/n;d+=(i?'L':'M')+(20+16*Math.sin(a*t+(a===b?Math.PI/4:Math.PI/(2*b+1)))).toFixed(2)+','+(20-16*Math.sin(b*t)).toFixed(2)}return d+'Z'};
@@ -653,10 +734,14 @@ const ORIGINALS=[
   l:'Wavetable synth after the Microwave II and XT. Ten voices at 40 kHz.'},
  {slug:'maze',n:'Maze Voice',grp:'modelled',k:'instrument',r:[6,1],repo:'mpc-vst-maze',
   l:'Mono voice after the Moog Labyrinth. Thru-zero FM, wavefolder, LP to BP filter.'},
+ {n:'TR-MPC',grp:'modelled',k:'drums',r:[7,6],img:'8w8',repo:'mpc-vst-TR-MPC',
+  l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit of all 49 voices. Circuit-modelled voices.'},
  {slug:'acid',n:'Acid',grp:'other',k:'sequencer',r:[3,2],img:'acid',repo:'mpc-vst-acid',
   l:'Two generative 303 lines to blend between, played as MIDI.'},
  {slug:'maze',n:'Maze Sequencer',grp:'other',k:'sequencer',r:[2,1],repo:'mpc-vst-maze',
   l:'Two random 8-step lines in a scale. Steer it with Corrupt and CV Range.'},
+ {n:'Euclid',grp:'other',k:'sequencer',r:[8,1],repo:'mpc-vst-euclid',
+  l:'Eight lanes of Euclidean rhythm, played as MIDI into your drum and synth tracks.'},
  {slug:'lucky-dip',n:'Lucky Dip',grp:'tool',k:'tool',r:[5,3],img:'luckydip',repo:'mpc-vst-luckydip',
   l:'Sixteen random sounds from your library on the pads. Keep what works, reroll the rest.'},
  {slug:'crate-digger',n:'Crate Digger',grp:'tool',k:'tool',r:[9,8],img:'cratedigger',repo:'mpc-vst-cratedigger',
@@ -669,8 +754,6 @@ const PORTS=[
   l:'A TB-303 voice solved as a circuit from the service notes, with every Devil Fish mod switchable.'},
  {n:'Mono-101',k:'instrument',r:[5,2],img:'mono101',repo:'mpc-vst-mono101',by:'Lemus',
   l:'The SH-101 synth board as a circuit model, plus a Circuit Bent page I added.'},
- {n:'TR-MPC',k:'drums',r:[7,6],img:'8w8',repo:'mpc-vst-TR-MPC',by:'athousanddetails’ Schwung modules',
-  l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit that mixes all 49 voices.'},
  {n:'Machinemodule',k:'drums',r:[4,3],img:'machinemodule',repo:'mpc-vst-machinedrum',by:'the approach of shnolk’s Monomodule',
   l:'The Machinedrum’s own DSP in an emulator. All 16 tracks play from one plugin.'},
  {n:'Monomodule',k:'instrument',r:[7,4],img:'monomodule',repo:'mpc-vst-monomodule',by:'shnolk’s Monomodule',
@@ -688,7 +771,6 @@ const MOREPORTS=[
  {n:'Vavra',k:'instrument',r:[9,7],repo:'mpc-vst-vavra',by:'gearmulator',l:'Waldorf microQ emulation'},
  {n:'MS2KR',k:'instrument',r:[5,1],repo:'mpc-vst-ms2kr',by:'Tuth’s ms2000r-emu',l:'Korg MS2000R firmware on a DSP56300 emulator'},
  {n:'DX7',k:'instrument',r:[7,2],repo:'mpc-vst-dx7',by:'Dexed',l:'Six-operator FM, loads DX7 cartridges'},
- {n:'Euclid',k:'sequencer',r:[8,1],repo:'mpc-vst-euclid',by:'Amit Talwar’s EUCLIDIER-CONSOLE',l:'Eight-lane Euclidean MIDI sequencer'},
  {n:'Airwindows',k:'effect',r:[1,1],repo:'mpc-vst-airwindows',by:'Chris Johnson’s Airwindows',l:'Airwindows effects as Collections'},
  {n:'OTT',k:'effect',r:[4,1],repo:'mpc-vst-OTT',by:'Vital (Matt Tytel)',l:'The OTT multiband compressor as an insert'},
 ];
@@ -704,7 +786,7 @@ const EXTRA_TOOLS=[{n:'Plugin Manager',k:'tool',r:[1,1],href:'https://github.com
 const KIND={instrument:'Instrument',drums:'Drums',effect:'Effect',sequencer:'MIDI sequencer',tool:'Tool'};
 const ALL=[...ORIGINALS,...PORTS,...MOREPORTS];
 document.getElementById('nAll').textContent=ALL.length;
-document.getElementById('nOrig').textContent=ORIGINALS.length;
+const nO=document.getElementById('nOrig');if(nO)nO.textContent=ORIGINALS.length;
 const PLUGINS=ALL.filter(p=>p.k!=='tool');
 
 const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC screen" width="960" height="471" loading="lazy"></figure>`:`<figure class="sigfig">${sig(p.r,1.4)}</figure>`;
@@ -715,6 +797,8 @@ document.getElementById('cOther').innerHTML=ORIGINALS.filter(p=>p.grp==='other')
 document.getElementById('cTools').innerHTML=[...ORIGINALS.filter(p=>p.grp==='tool'),...EXTRA_TOOLS].map(p=>card(p)).join('');
 document.getElementById('cSchwung').innerHTML=SCHWUNG.map(m=>`<a href="${GH(m.repo)}" target="_blank" rel="noopener"><div class="top"><span class="lab">${m.t}</span>${sig(m.r)}</div><h3>${m.n}</h3><p>${m.l}</p><span class="go">On GitHub →</span></a>`).join('');
 document.getElementById('cPorts').innerHTML=PORTS.map(p=>card(p,true)).join('');
+const byName=n=>[...ORIGINALS,...PORTS,...EXTRA_TOOLS].find(p=>p.n===n);
+document.getElementById('cFeatured').innerHTML=FEATURED.map(byName).filter(Boolean).map(p=>card(p,PORTS.includes(p))).join('');
 document.getElementById('index').innerHTML=MOREPORTS.map(p=>`<tr data-kind="${p.k}"><td class="nm">${sig(p.r)}${p.n}</td><td>${p.l}</td><td>${p.by}</td><td><a href="${GH(p.repo)}" target="_blank" rel="noopener">GitHub →</a></td></tr>`).join('');
 const band=ALL.map(p=>`<div class="band-item">${sig(p.r)}<span>${p.n}</span></div>`).join('');document.getElementById('band').innerHTML=band+band;
 const KINDS=[['all','All'],['instrument','Instruments'],['drums','Drums'],['effect','Effects'],['sequencer','Sequencers']];
@@ -731,7 +815,7 @@ P['profit-08']={n:'Profit-08',r:[8,7],tag:'Original · modelled',kind:'Instrumen
  imgs:[['profit8','The Program page'],['profit8-seq','The sequencer']],
  what:['Profit-08 is a new engine written to behave like the Prophet ’08. Each voice has two analog-style oscillators with hard sync, a resonant lowpass that switches between 2 and 4 poles, three envelopes and four LFOs. Layers A and B can be stacked or split across the keyboard.',
        'A program is stored as the instrument’s own 384 bytes, so program and bank SysEx dumps load as they are. That includes the factory banks Sequential publishes. Drop the .syx files in the plugin’s folder and they appear as banks.'],
- feats:[['Voices','Eight, in two layers, stacked or split'],['Oscillators','Two per voice, with hard sync'],['Filter','2 or 4-pole resonant lowpass'],['Modulation','Three envelopes, four LFOs, four mod slots and controller routes'],['Sequencer','4 × 16 gated step sequencer, plus an arpeggiator'],['Screen','Six tabs: Program, Banks, Osc/Filter, Amp/LFO, Mods, Seq. Q-Links follow the tab'],['Sounds','Load any Prophet ’08 .syx dump. Save favourites with names, or hit Random']],
+ feats:[['Voices','Eight, in two layers, stacked or split'],['Oscillators','Two per voice, hard sync, slop'],['Filter','2 or 4-pole resonant lowpass'],['Modulation','Three envelopes, four LFOs, four mod slots and controller routes'],['Sequencer','4 × 16 gated step sequencer, plus an arpeggiator'],['Screen','Six tabs: Program, Banks, Osc/Filter, Amp/LFO, Mods, Seq. Q-Links follow the tab'],['Sounds','Load any Prophet ’08 .syx dump. Save favourites with names, or hit Random']],
  notes:['No factory programs are included. Download Sequential’s free factory banks and put them in <span class="mono">Preset_Banks</span>.','Quality defaults to High 2× on 64-bit MPCs and Eco 1× on older ones.','Your favourites live in the plugin folder, so back that up before updating MPC OS.'],
  credit:'An independent project, not affiliated with Sequential or Dave Smith Instruments. The name is a pun on the instrument it’s modelled on. GPL-3.0.'};
 P['clementine-xt']={n:'Clementine-XT',r:[9,4],tag:'Original · modelled',kind:'Instrument',plat:'First-generation (32-bit) MPCs',repo:'mpc-vst-clementineXT',
@@ -787,10 +871,10 @@ function renderPage(slug){const p=P[slug];const i=ORDER.indexOf(slug);const next
   const hero=p.imgs?`<div class="device"><img src="img/${p.imgs[0][0]}.webp" alt="${p.n}: ${p.imgs[0][1]}" width="960" height="471"></div><p class="device-cap lab">${p.imgs[0][1]}</p>`:`<div class="device sigfig" style="border-radius:0">${sig(p.r,1.2)}</div><p class="device-cap lab">Sigil ${p.r.join(':')} · screenshots coming</p>`;
   const gal=p.imgs&&p.imgs.length>1?`<div class="gallery">${p.imgs.slice(1).map(([f,c])=>`<figure><img src="img/${f}.webp" alt="${p.n}: ${c}" width="960" height="471" loading="lazy"><figcaption class="lab">${c}</figcaption></figure>`).join('')}</div>`:'';
   document.getElementById('pageRoot').innerHTML=`
-  <nav class="crumbs lab" aria-label="Breadcrumb"><a href="#software">Audio software</a><span>/</span><a href="#${p.sec?'mpc-tools':'mpc-plugins'}">${p.sec||'MPC plugins'}</a><span>/</span><span style="color:var(--ink)">${p.n}</span></nav>
+  <nav class="crumbs lab" aria-label="Breadcrumb"><a href="#software">Audio Software</a><span>/</span><a href="#${p.sec?'mpc-tools':'mpc-plugins'}">${p.sec||'MPC plugins'}</a><span>/</span><span style="color:var(--ink)">${p.n}</span></nav>
   <section class="f-hero"><div><p class="lab">${p.kind} · ${p.tag}</p><h1 class="cond">${p.n}${sig(p.r,2)}</h1><p class="lead">${p.lead}</p>
     <div class="chips"><span class="chip a">${p.tag.split(' · ')[0]}</span><span class="chip">${p.plat}</span><span class="chip">Free · open source</span></div>
-    <div class="btns"><a class="btn p" href="https://open-mpc.github.io/install.html" target="_blank" rel="noopener">Install →</a><a class="btn" href="${GH(p.repo)}" target="_blank" rel="noopener">Source and releases</a></div></div>
+    <div class="btns"><a class="btn p" href="https://open-mpc.github.io/install.html" target="_blank" rel="noopener">Install →</a><a class="btn" href="${GH(p.repo)}" target="_blank" rel="noopener">Source and releases</a>${MANUALS[slug]?`<a class="btn" href="#manual-${slug}">Manual</a>`:''}</div></div>
     <div>${hero}</div></section>
   <section class="p-sec"><div><p class="lab">What it is</p><h2 class="cond">${p.n}</h2></div><div class="measure">${p.what.map(x=>`<p>${x}</p>`).join('')}${p.extra||''}${gal}</div></section>
   <section class="p-sec"><div><p class="lab">On board</p><h2 class="cond">What you get</h2></div><ul class="flist">${p.feats.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul></section>
@@ -798,6 +882,68 @@ function renderPage(slug){const p=P[slug];const i=ORDER.indexOf(slug);const next
   <section class="p-sec"><div><p class="lab">Credits</p><h2 class="cond">Notes</h2></div><p class="measure">${p.credit}</p></section>
   <nav class="pn" aria-label="More plugins"><a href="#${p.sec?'mpc-tools':'mpc-plugins'}"><span class="lab">← Back to</span><b>${p.sec||'MPC plugins'}</b></a><a href="#${nextSlug}"><span class="lab">Next →</span><b>${next.n}</b></a></nav>`;
   document.title=p.n+' · SD88ME';}
+
+/* ---------------- manuals ---------------- */
+const MANUALS={
+ acid:{n:'Acid',r:[3,2],ver:'3.0',plugin:'acid',intro:'Acid writes two 303-style bass lines and plays them as MIDI into a synth track. It makes no sound itself.',
+  sections:[
+   ['Setting up',`<ol><li><strong>Install.</strong> Copy the <span class="mono">sd88me - VST - Acid</span> folder into <span class="mono">VST2 Plugins</span> on a drive the MPC can see, then restart, or install it from the Open MPC Plugin Manager.</li><li><strong>Add Acid</strong> to an instrument track from the plugin browser.</li><li><strong>Route it.</strong> Acid plays through a MIDI port called <span class="mono">Acid</span> (a second instance is <span class="mono">Acid 2</span>). On the track you want to hear, set the MIDI input to that port and set MIDI CH to the channel it listens on.</li><li><strong>Press Generate</strong> on SEQ A, and on SEQ B if you want a second line. Start the transport.</li></ol><p>The screen has six tabs: SEQ A, EDIT A, SEQ B, EDIT B, MOD and GLOBAL. The Q-Links follow the tab you’re on. Settings save with the project.</p>`],
+   ['SEQ A and SEQ B',`<p>Each line is its own sequencer of 2 to 32 steps, locked to the MPC transport, so starting mid-song or looping keeps it on the grid. DENSITY, ACCENT, SLIDE, OCTAVES, ALGO, LENGTH and SCALE reshape the pattern live from the same seed. Put a knob back and you get the same pattern back. Only GENERATE picks a new seed.</p><div class="tbl"><table class="specs"><tbody>
+     <tr><td>Generate</td><td>New random seed, new pattern. Clears locked steps.</td></tr>
+     <tr><td>Mutate</td><td>Nudges about a quarter of the steps, keeping the pattern recognisable. Mutated steps are locked.</td></tr>
+     <tr><td>Density</td><td>Chance a step is a note rather than a rest.</td></tr>
+     <tr><td>Accent</td><td>Chance a note is accented.</td></tr>
+     <tr><td>Slide</td><td>Chance a note slides into the next. A slide into a rest becomes a plain note.</td></tr>
+     <tr><td>Octaves</td><td>Pitch range above the root, 1 to 3 octaves.</td></tr>
+     <tr><td>Algo</td><td>1 is the classic density, accent and slide model. Higher values blend in a second generator with non-repeating pitches and clustered runs, up to 16.</td></tr>
+     <tr><td>Length</td><td>Steps before the loop, 2 to 32. Takes effect at once.</td></tr>
+     <tr><td>Gate</td><td>Note length as a fraction of a step. Held slides ignore it.</td></tr>
+     <tr><td>Offset · Tune offset</td><td>OFFSET (A) rotates which step plays. TUNE OFFSET (B) sets B’s interval from A, ±24 semitones.</td></tr>
+     <tr><td>Dir</td><td>Forward, reverse or pendulum.</td></tr>
+     <tr><td>Regen</td><td>Re-roll every 1 to 32 bars, or off.</td></tr>
+     <tr><td>MIDI CH</td><td>The channel the line plays on.</td></tr>
+   </tbody></table></div>`],
+   ['EDIT A and EDIT B',`<p>Sixteen steps at a time, with a marker over the playing step. The 16 Q-Links turn the 16 note sliders, and a switch shows steps 1–16 or 17–32.</p><div class="tbl"><table class="specs"><tbody>
+     <tr><td>On</td><td>Switches a step between note and rest. A rest keeps its note.</td></tr>
+     <tr><td>Note</td><td>Scale steps from the root, two scale octaves up or down.</td></tr>
+     <tr><td>Acc · Slide</td><td>Independent, so a step can be both, as on a 303.</td></tr>
+     <tr><td>Lock</td><td>Keeps a hand-edited step when the knobs reshape the pattern. Editing a step locks it. Cleared by Generate and Regen.</td></tr>
+   </tbody></table></div>`],
+   ['MOD',`<p>Two LFOs, each with two slots. Shapes are sine, triangle, saw, square and sample and hold. Rate runs from 0.05 to 20 Hz, or with SYNC on, from a quarter note to 16 bars locked to the song. Each slot has a destination and an amount from −100 to +100. Your knob values never change, so the project keeps your own settings while the pattern moves.</p>`],
+   ['GLOBAL',`<div class="tbl"><table class="specs"><tbody>
+     <tr><td>Scale</td><td>Minor, Phrygian, Harmonic Minor, Minor Pentatonic, Dorian, Major, Phrygian Dominant, Locrian, Whole Tone, Hungarian Minor, Minor Blues or Chromatic.</td></tr>
+     <tr><td>Root</td><td>The key, C to B.</td></tr>
+     <tr><td>Swing</td><td>16th swing from 50% (straight) to 75%, shared by both lines.</td></tr>
+     <tr><td>Jitter</td><td>Chance a step is skipped, repeated or swapped for a random one. 0 is off.</td></tr>
+     <tr><td>Reset all</td><td>Snap both lines back to step 1 every 1, 2, 4 or 8 bars. Off lets different lengths drift as a polymeter.</td></tr>
+     <tr><td>Blend mode</td><td>How A and B merge (below).</td></tr>
+     <tr><td>Blend A&gt;B</td><td>Sweeps from A (−63) to B (+64). What it does depends on the mode.</td></tr>
+   </tbody></table></div>`],
+   ['Blend modes',`<p>Apart from LAYER, A and B merge into one mono line, so notes never overlap. The sweep hands over in a fixed, evenly spread order, so it’s repeatable.</p><div class="tbl"><table class="specs"><tbody>
+     <tr><td>Layer</td><td>Both lines play as two voices, crossfaded by velocity.</td></tr>
+     <tr><td>Morph</td><td>Each step comes from A or B.</td></tr>
+     <tr><td>Split</td><td>Rhythm, slide and accent from A, pitch from B.</td></tr>
+     <tr><td>Fill</td><td>A plays and B fills A’s rests.</td></tr>
+     <tr><td>XOR</td><td>Plays only where exactly one line has a note. Interlocking and syncopated.</td></tr>
+     <tr><td>Lock</td><td>Plays only where both lines have a note. Sparse and tight.</td></tr>
+     <tr><td>Chain</td><td>Call and response: A plays a pass, then B answers. The sweep snaps to ratios from 8:1 to 1:8.</td></tr>
+   </tbody></table></div>`],
+   ['Tips',`<p><strong>Start small.</strong> Generate, then sweep DENSITY and SLIDE before anything else. <strong>Keep a line you like</strong> by editing a step or two: edited steps are locked. <strong>For slow change,</strong> set REGEN to 16 or 32 bars and an LFO on ACCENT. <strong>For call and response,</strong> try CHAIN with B tuned a fifth up (TUNE OFFSET +7).</p>`],
+  ]},
+};
+const MAN_LIST=[['acid','Acid'],['profit-08','Profit-08','mpc-vst-profit8'],['clementine-xt','Clementine-XT','mpc-vst-clementineXT'],['maze','Maze','mpc-vst-maze'],['tr-mpc','TR-MPC','mpc-vst-TR-MPC'],['euclid','Euclid','mpc-vst-euclid'],['lucky-dip','Lucky Dip','mpc-vst-luckydip'],['crate-digger','Crate Digger','mpc-vst-cratedigger']];
+const sigOf=n=>{const p=[...ORIGINALS,...PORTS].find(x=>x.n===n||x.n.startsWith(n));return p?p.r:[1,1]};
+function renderManuals(){document.getElementById('manRoot').innerHTML=`
+  <nav class="crumbs lab"><a href="#software">Audio Software</a><span>/</span><span style="color:var(--ink)">Manuals</span></nav>
+  <section class="sec" style="padding-top:2rem"><div class="sec-h"><h2 class="cond">Manuals</h2><p>How to set up and get the most out of each plugin. More are on the way; until then each links to its README.</p></div>
+  <div class="man-list">${MAN_LIST.map(([k,n,repo])=>MANUALS[k]?`<a href="#manual-${k}">${sig(sigOf(n))}<span><b>${n}</b><span class="d">Version ${MANUALS[k].ver} · setup, every page, tips</span></span><span class="go">Read →</span></a>`:`<a href="${GH(repo)}#readme" target="_blank" rel="noopener">${sig(sigOf(n))}<span><b>${n}</b><span class="d">Manual coming · README on GitHub for now</span></span><span class="go">README →</span></a>`).join('')}</div></section>`;document.title='Manuals · SD88ME'}
+function renderManual(k){const m=MANUALS[k];const id=i=>'m-'+k+'-'+i;
+  document.getElementById('manRoot').innerHTML=`
+  <nav class="crumbs lab"><a href="#software">Audio Software</a><span>/</span><a href="#manuals">Manuals</a><span>/</span><span style="color:var(--ink)">${m.n}</span></nav>
+  <section class="f-hero" style="grid-template-columns:1fr"><div><p class="lab">Manual · version ${m.ver}</p><h1 class="cond">${m.n}${sig(m.r,2)}</h1><p class="lead">${m.intro}</p><div class="btns"><a class="btn" href="#${m.plugin}">Plugin page</a></div></div></section>
+  <div class="man"><aside class="toc">${m.sections.map((s,i)=>`<button data-mjump="${id(i)}">${s[0]}</button>`).join('')}</aside><div>${m.sections.map((s,i)=>`<h2 class="cond" id="${id(i)}">${s[0]}</h2>${s[1]}`).join('')}</div></div>`;
+  document.querySelectorAll('[data-mjump]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.mjump).scrollIntoView({behavior:reduce?'auto':'smooth'})));
+  document.title=m.n+' manual · SD88ME'}
 
 /* ---------------- brand book bits ---------------- */
 document.getElementById('swatches').innerHTML=[['Stone','#ECE8E1','Page'],['Paper','#F5F1EA','Raised surfaces'],['Ink','#17140F','Text, rules'],['Orange','#FF5A1A','Rings, sand, accents'],['Deep orange','#E24A0C','Accent text'],['Warm black','#1F1712','Sand plate, panels'],['Sand glow','#FFD08A','Highlight grains']].map(([n,h,u])=>`<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><span>${h}</span><span>${u}</span></div></div>`).join('');
@@ -831,7 +977,7 @@ let vis=true;new IntersectionObserver(es=>es.forEach(e=>vis=e.isIntersecting)).o
 
 /* ---------------- router ---------------- */
 function route(){const h=location.hash.slice(1);let v='home';
-  if(P[h]){v='plugin';renderPage(h)}else if(h==='brand')v='brand';else document.title='SD88ME';
+  if(P[h]){v='plugin';renderPage(h)}else if(h==='manuals'){v='manuals';renderManuals()}else if(h.startsWith('manual-')&&MANUALS[h.slice(7)]){v='manuals';renderManual(h.slice(7))}else if(h==='brand')v='brand';else document.title='SD88ME';
   document.querySelectorAll('[data-view]').forEach(m=>m.hidden=m.dataset.view!==v);
   if(v!=='home')scrollTo(0,0);else if(h){const el=document.getElementById(h);if(el)requestAnimationFrame(()=>el.scrollIntoView())}}
 addEventListener('hashchange',route);route();

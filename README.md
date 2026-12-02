@@ -11,6 +11,10 @@ The sd88me website, served by GitHub Pages at https://sd88me.github.io/.
 | `_explorations/` | Design rounds 1–7 and the scripts that generate the logo files. Not published. |
 | `mpc-vst-plugins/` | Mirror of the Open MPC catalog. Linked from plugin READMEs; leave its path unchanged. |
 
+## Editing
+- **Featured cards on the home page:** change the `FEATURED` list at the top of the `<script>` in `index.html` (use the plugin names shown on the cards).
+- **Manuals:** add an entry to `MANUALS` in the same script; the Manuals page links to it automatically.
+
 ## Preview locally
 ```
 python3 -m http.server 8000
