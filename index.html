@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Mona+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wdth,wght@87.5,400;87.5,500&display=swap">
 <style>
-/* Layout: Cymatic, v11. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
+/* Layout: Cymatic, v12. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
 :root{
   --bg:#ECE8E1; --paper:#F5F1EA; --ink:#17140F; --mute:#6A6359; --acc:#FF5A1A; --acc-ink:#E24A0C; --on-acc:#17140F;
   --panel:#1F1712; --panel-ink:#F6EBDD; --line:rgba(23,20,15,.14); --sand-1:#FF7A2A; --sand-2:#FFD08A;
@@ -408,6 +408,18 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 .man td:first-child{font:900 1.05rem/1.2 var(--f-cond);text-transform:uppercase;color:var(--ink);white-space:nowrap;width:9rem}
 @media(max-width:980px){.lab-grid.p4{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.lab-grid.p4{grid-template-columns:1fr}}
+/* v12: groups and badges */
+.jump{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.8rem}
+.jump a{font:600 .85rem/1 var(--f-body);padding:.7em 1em;border:1.5px solid var(--ink);text-decoration:none}
+.jump a:hover{background:var(--ink);color:var(--bg)}
+.jump .n{font:500 .7em var(--f-mono);margin-left:.45em;opacity:.65}
+.badges{display:flex;flex-wrap:wrap;gap:.35rem}
+.bd{font:500 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.5em .65em;border:1px solid var(--line);color:var(--mute)}
+.bd.m{border-color:var(--ink);color:var(--ink)}
+.bd.m.cm{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.bd.o-original{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.subhead[id]{scroll-margin-top:90px}
+.chip.o{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 </style>
 
 <header class="nav gut">
@@ -459,9 +471,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
     </section>
 
     <section class="sec" id="mpc-plugins">
-      <div class="sec-h"><h2 class="cond">MPC plugins</h2><p>Install from the Open MPC Plugin Manager, or drop them on a drive (MPC OS 3.10.1 and up).</p></div>
-      <div class="filters" id="filters" role="group" aria-label="Filter plugins"></div>
-      <div class="subhead"><h3>Originals · modelled</h3><p>New engines, modelled on hardware I love.</p></div>
+      <div class="sec-h"><h2 class="cond">MPC plugins</h2><p>Install from the Open MPC Plugin Manager, or drop them on a drive (MPC OS 3.10.1 and up). Every port runs with its own MPC skin, made here.</p></div>
+      <nav class="jump" id="jump" aria-label="Plugin groups">
+        <a href="#g-circuit" data-n="circuit">Circuit Modelled<span class="n"></span></a><a href="#g-emulator" data-n="emulator">Emulators<span class="n"></span></a><a href="#g-synth" data-n="synth">Synths<span class="n"></span></a><a href="#g-effect" data-n="effect">Effects<span class="n"></span></a><a href="#g-sequencer" data-n="sequencer">Sequencers<span class="n"></span></a><a href="#mpc-tools" data-n="tool">Tools<span class="n"></span></a>
+      </nav>
+      <div class="subhead" id="g-circuit"><h3>Circuit Modelled</h3><p>Every part of the original circuit, simulated. Originals and ports.</p></div>
       <div class="explain">
         <div class="ex-intro"><p class="lab">Why model the circuit?</p><h4 class="cond">Copying the sound vs rebuilding the machine</h4><p>Most plugins copy how an instrument sounds. A circuit model rebuilds how it works, part by part, and lets the sound fall out of that.</p></div>
         <div class="ex-cols">
@@ -475,25 +489,23 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
           <li><b>The cost</b><span>It takes more processing, so each model is tuned to run well on the MPC.</span></li>
         </ul>
       </div>
-      <div class="cards c2" id="cModelled"></div>
-      <div class="subhead"><h3>Originals · other</h3><p>Sequencers that write with you.</p></div>
-      <div class="cards" id="cOther"></div>
-      <div class="subhead"><h3>Open-source ports</h3><p>Open-source instruments and effects, brought to the MPC with a native screen. The sound is their authors’ work.</p></div>
-      <div class="cards" id="cPorts"></div>
-      <div class="index">
-        <div class="index-h"><h3 class="cond">More ports</h3><a class="link" href="https://open-mpc.github.io/" target="_blank" rel="noopener">All of them in the Open MPC catalog →</a></div>
-        <div class="tbl"><table><thead><tr><th>Plugin</th><th>What it is</th><th>Built on</th><th>Source</th></tr></thead><tbody id="index"></tbody></table></div>
-      </div>
+      <div class="cards" id="cCircuit"></div>
+      <div class="subhead" id="g-emulator"><h3>Emulators</h3><p>The original firmware on emulated chips, with a native MPC screen. You supply the ROM from hardware you own.</p></div>
+      <div class="cards" id="cEmu"></div>
+      <div class="subhead" id="g-synth"><h3>Synths</h3><p>New engines modelled on classic synths, and open-source favourites.</p></div>
+      <div class="cards c4" id="cSynth"></div>
+      <div class="subhead" id="g-effect"><h3>Effects</h3><p>Inserts for the MPC’s own effect slots.</p></div>
+      <div class="cards" id="cFx"></div>
+      <div class="subhead" id="g-sequencer"><h3>Sequencers</h3><p>MIDI generators that write with you and play other tracks.</p></div>
+      <div class="cards" id="cSeq"></div>
+      <div class="subhead" id="mpc-tools"><h3>Tools</h3><p>For when there’s too much of everything. Samples, records, plugins.</p></div>
+      <div class="cards" id="cTools"></div>
     </section>
   </div></div>
 
   <div class="band" aria-label="Every plugin’s sigil"><div class="band-track" id="band"></div></div>
 
   <div class="gut"><div class="inner">
-    <section class="sec" id="mpc-tools">
-      <div class="sec-h"><h2 class="cond">MPC tools</h2><p>For when there’s too much of everything. Samples, records, plugins.</p></div>
-      <div class="cards" id="cTools"></div>
-    </section>
 
     <section class="sec" id="vst">
       <div class="vst">
@@ -728,52 +740,65 @@ const sig=(r,w=1.7)=>`<svg viewBox="0 0 40 40" aria-hidden="true"><path d="${lis
 const GH=r=>'https://github.com/sd88me/'+r;
 
 /* ---------------- plugins (from each repo's README) ---------------- */
-const ORIGINALS=[
- {slug:'profit-08',n:'Profit-08',grp:'modelled',k:'instrument',r:[8,7],img:'profit8',repo:'mpc-vst-profit8',
-  l:'Eight voices, two layers. Plays like a Prophet ’08 and loads its SysEx banks.'},
- {slug:'clementine-xt',n:'Clementine-XT',grp:'modelled',k:'instrument',r:[9,4],repo:'mpc-vst-clementineXT',
-  l:'Wavetable synth after the Microwave II and XT. Ten voices at 40 kHz.'},
- {slug:'maze',n:'Maze Voice',grp:'modelled',k:'instrument',r:[6,1],repo:'mpc-vst-maze',
-  l:'Mono voice after the Moog Labyrinth. Thru-zero FM, wavefolder, LP to BP filter.'},
- {n:'TR-MPC',grp:'modelled',k:'drums',r:[7,6],img:'8w8',repo:'mpc-vst-TR-MPC',
-  l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit of all 49 voices. Circuit-modelled voices.'},
- {slug:'acid',n:'Acid',grp:'other',k:'sequencer',r:[3,2],img:'acid',repo:'mpc-vst-acid',
-  l:'Two generative 303 lines to blend between, played as MIDI.'},
- {slug:'maze',n:'Maze Sequencer',grp:'other',k:'sequencer',r:[2,1],repo:'mpc-vst-maze',
-  l:'Two random 8-step lines in a scale. Steer it with Corrupt and CV Range.'},
- {n:'Euclid',grp:'other',k:'sequencer',r:[8,1],repo:'mpc-vst-euclid',
-  l:'Eight lanes of Euclidean rhythm, played as MIDI into your drum and synth tracks.'},
- {slug:'lucky-dip',n:'Lucky Dip',grp:'tool',k:'tool',r:[5,3],img:'luckydip',repo:'mpc-vst-luckydip',
-  l:'Sixteen random sounds from your library on the pads. Keep what works, reroll the rest.'},
- {slug:'crate-digger',n:'Crate Digger',grp:'tool',k:'tool',r:[9,8],img:'cratedigger',repo:'mpc-vst-cratedigger',
-  l:'Random records from Discogs by genre, decade and country, streamed in to sample.'},
-];
-const PORTS=[
- {n:'Reverbicon 224',k:'effect',r:[5,4],img:'reverbicon224',repo:'mpc-vst-reverbicon224',route:'reverbicon-224',by:'Joe Landers’ reflecticon-224',
-  l:'The Lexicon 224’s own v4.4 firmware on an emulated 8080 and the DSP it programs.'},
- {n:'Acid-303',k:'instrument',r:[3,1],img:'acid303',repo:'mpc-vst-acid303',by:'Lemus, with Robin Whittle’s Devil Fish mods',
+/* MPC plugins. cat: circuit | emulator | synth | effect | sequencer | tool
+   origin: original | port (ports have my own MPC skin; 'by' credits the engine) | openmpc
+   method: the per-plugin label shown on the card */
+const MPC=[
+ {n:'TR-MPC',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[7,6],img:'8w8',repo:'mpc-vst-TR-MPC',
+  l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit of all 49 voices.'},
+ {n:'Acid-303',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[3,1],img:'acid303',repo:'mpc-vst-acid303',by:'Lemus, with Robin Whittle’s Devil Fish mods',
   l:'A TB-303 voice solved as a circuit from the service notes, with every Devil Fish mod switchable.'},
- {n:'Mono-101',k:'instrument',r:[5,2],img:'mono101',repo:'mpc-vst-mono101',by:'Lemus',
+ {n:'Mono-101',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[5,2],img:'mono101',repo:'mpc-vst-mono101',by:'Lemus',
   l:'The SH-101 synth board as a circuit model, plus a Circuit Bent page I added.'},
- {n:'Machinemodule',k:'drums',r:[4,3],img:'machinemodule',repo:'mpc-vst-machinedrum',by:'the approach of shnolk’s Monomodule',
+
+ {n:'Reverbicon 224',cat:'emulator',origin:'port',method:'Firmware emulation',r:[5,4],img:'reverbicon224',repo:'mpc-vst-reverbicon224',route:'reverbicon-224',by:'Joe Landers’ reflecticon-224',
+  l:'The Lexicon 224’s own v4.4 firmware on an emulated 8080 and the DSP it programs.'},
+ {n:'Machinemodule',cat:'emulator',origin:'port',method:'Emulation',r:[4,3],img:'machinemodule',repo:'mpc-vst-machinedrum',by:'the approach of shnolk’s Monomodule',
   l:'The Machinedrum’s own DSP in an emulator. All 16 tracks play from one plugin.'},
- {n:'Monomodule',k:'instrument',r:[7,4],img:'monomodule',repo:'mpc-vst-monomodule',by:'shnolk’s Monomodule',
+ {n:'Monomodule',cat:'emulator',origin:'port',method:'Emulation',r:[7,4],img:'monomodule',repo:'mpc-vst-monomodule',by:'shnolk’s Monomodule',
   l:'A chip-accurate Monomachine synth engine: 15 synth machines, and 7 effect machines as an FX.'},
- {n:'Osirus',k:'instrument',r:[7,5],img:'osirus',repo:'mpc-vst-osirus',by:'gearmulator',
-  l:'Access Virus A, B and C firmware on a DSP56300 emulator. MPC Live III and other 64-bit MPCs.'},
- {n:'Mini-JV',k:'instrument',r:[6,5],img:'jv880',repo:'mpc-vst-jv880',by:'nukeykt’s emulation core',
+ {n:'Osirus',cat:'emulator',origin:'port',method:'Firmware emulation',r:[7,5],img:'osirus',repo:'mpc-vst-osirus',by:'gearmulator',
+  l:'Access Virus A, B and C firmware on a DSP56300 emulator. 64-bit MPCs.'},
+ {n:'Mini-JV',cat:'emulator',origin:'port',method:'Firmware emulation',r:[6,5],img:'jv880',repo:'mpc-vst-jv880',by:'nukeykt’s emulation core',
   l:'The Roland JV-880 with its own reverb and chorus, behind a backlit rack-style screen.'},
- {n:'Boris Granular',k:'effect',r:[7,3],img:'boris',repo:'mpc-vst-boris',by:'Alessandro Gaiba’s Boris Granular Station, via filliformes’ boris-move',
+ {n:'Welle',cat:'emulator',origin:'port',method:'Firmware emulation',r:[8,5],repo:'mpc-vst-welle',by:'mo0kid’s Wave Emulation',
+  l:'The Waldorf Wave, running its own OS on emulated 68000s.'},
+ {n:'JE-8086',cat:'emulator',origin:'port',method:'Firmware emulation',r:[8,3],repo:'mpc-vst-je8086',by:'gearmulator',
+  l:'Roland JP-8000 firmware on emulated chips.'},
+ {n:'Vavra',cat:'emulator',origin:'port',method:'Firmware emulation',r:[9,7],repo:'mpc-vst-vavra',by:'gearmulator',
+  l:'The Waldorf microQ, on emulated hardware.'},
+ {n:'MS2KR',cat:'emulator',origin:'port',method:'Firmware emulation',r:[5,1],repo:'mpc-vst-ms2kr',by:'Tuth’s ms2000r-emu',
+  l:'Korg MS2000R firmware on a DSP56300 emulator.'},
+
+ {slug:'profit-08',n:'Profit-08',cat:'synth',origin:'original',method:'Modelled',r:[8,7],img:'profit8',repo:'mpc-vst-profit8',
+  l:'Eight voices, two layers. Plays like a Prophet ’08 and loads its SysEx banks.'},
+ {slug:'clementine-xt',n:'Clementine-XT',cat:'synth',origin:'original',method:'Modelled',r:[9,4],repo:'mpc-vst-clementineXT',
+  l:'Wavetable synth after the Microwave II and XT. Ten voices at 40 kHz.'},
+ {slug:'maze',n:'Maze Voice',cat:'synth',origin:'original',method:'Modelled',r:[6,1],repo:'mpc-vst-maze',
+  l:'Mono voice after the Moog Labyrinth. Thru-zero FM, wavefolder, LP to BP filter.'},
+ {n:'DX7',cat:'synth',origin:'port',method:'DSP',r:[7,2],repo:'mpc-vst-dx7',by:'Dexed',
+  l:'Six-operator FM that loads DX7 cartridges.'},
+
+ {n:'Boris Granular',cat:'effect',origin:'port',method:'DSP',r:[7,3],img:'boris',repo:'mpc-vst-boris',by:'Alessandro Gaiba’s Boris Granular Station, via filliformes’ boris-move',
   l:'Up to 24 grains over a 10-second buffer, synced to the MPC, with freeze.'},
-];
-const MOREPORTS=[
- {n:'Welle',k:'instrument',r:[8,5],repo:'mpc-vst-welle',by:'mo0kid’s Wave Emulation',l:'Waldorf Wave, running its own OS on emulated 68000s'},
- {n:'JE-8086',k:'instrument',r:[8,3],repo:'mpc-vst-je8086',by:'gearmulator',l:'Roland JP-8000 firmware on emulated chips'},
- {n:'Vavra',k:'instrument',r:[9,7],repo:'mpc-vst-vavra',by:'gearmulator',l:'Waldorf microQ emulation'},
- {n:'MS2KR',k:'instrument',r:[5,1],repo:'mpc-vst-ms2kr',by:'Tuth’s ms2000r-emu',l:'Korg MS2000R firmware on a DSP56300 emulator'},
- {n:'DX7',k:'instrument',r:[7,2],repo:'mpc-vst-dx7',by:'Dexed',l:'Six-operator FM, loads DX7 cartridges'},
- {n:'Airwindows',k:'effect',r:[1,1],repo:'mpc-vst-airwindows',by:'Chris Johnson’s Airwindows',l:'Airwindows effects as Collections'},
- {n:'OTT',k:'effect',r:[4,1],repo:'mpc-vst-OTT',by:'Vital (Matt Tytel)',l:'The OTT multiband compressor as an insert'},
+ {n:'Airwindows',cat:'effect',origin:'port',method:'DSP',r:[1,1],repo:'mpc-vst-airwindows',by:'Chris Johnson’s Airwindows',
+  l:'Airwindows effects, grouped into Collections.'},
+ {n:'OTT',cat:'effect',origin:'port',method:'DSP',r:[4,1],repo:'mpc-vst-OTT',by:'Vital (Matt Tytel)',
+  l:'The OTT multiband compressor as an insert.'},
+
+ {slug:'acid',n:'Acid',cat:'sequencer',origin:'original',method:'Generative',r:[3,2],img:'acid',repo:'mpc-vst-acid',
+  l:'Two generative 303 lines to blend between, played as MIDI.'},
+ {slug:'maze',n:'Maze Sequencer',cat:'sequencer',origin:'original',method:'Generative',r:[2,1],repo:'mpc-vst-maze',
+  l:'Two random 8-step lines in a scale. Steer it with Corrupt and CV Range.'},
+ {n:'Euclid',cat:'sequencer',origin:'original',method:'Euclidean',r:[8,1],repo:'mpc-vst-euclid',
+  l:'Eight lanes of Euclidean rhythm, played as MIDI into your drum and synth tracks.'},
+
+ {slug:'lucky-dip',n:'Lucky Dip',cat:'tool',origin:'original',method:'Kit builder',r:[5,3],img:'luckydip',repo:'mpc-vst-luckydip',
+  l:'Sixteen random sounds from your library on the pads. Keep what works, reroll the rest.'},
+ {slug:'crate-digger',n:'Crate Digger',cat:'tool',origin:'original',method:'Sample finder',r:[9,8],img:'cratedigger',repo:'mpc-vst-cratedigger',
+  l:'Random records from Discogs by genre, decade and country, streamed in to sample.'},
+ {n:'Plugin Manager',cat:'tool',origin:'openmpc',method:'Installer',r:[1,1],href:'https://github.com/open-mpc/plugin-manager',
+  l:'Browse, install and update plugins from the MPC or your phone.'},
 ];
 const SCHWUNG=[
  {n:'Acid',t:'MIDI FX',r:[3,2],repo:'schwung-acid',l:'Two generative acid lines, blended into one, playing into any Move track.'},
@@ -783,31 +808,21 @@ const SCHWUNG=[
  {n:'Clementine-XT',t:'Sound generator',r:[9,4],repo:'schwung-clementineXT',l:'The Microwave-style wavetable synth, on Move.'},
  {n:'Model 72',t:'Port',r:[7,2],repo:'schwung-model72',l:'Idle Foundry’s CA-72, a circuit-modelled Minimoog homage.'},
 ];
-const EXTRA_TOOLS=[{n:'Plugin Manager',k:'tool',r:[1,1],href:'https://github.com/open-mpc/plugin-manager',l:'Browse, install and update plugins from the MPC or your phone. Part of Open MPC.'}];
-const KIND={instrument:'Instrument',drums:'Drums',effect:'Effect',sequencer:'MIDI sequencer',tool:'Tool'};
-const ALL=[...ORIGINALS,...PORTS,...MOREPORTS];
-document.getElementById('nAll').textContent=ALL.length;
-const nO=document.getElementById('nOrig');if(nO)nO.textContent=ORIGINALS.length;
-const PLUGINS=ALL.filter(p=>p.k!=='tool');
+const ORIGINALS=MPC.filter(p=>p.origin==='original'),PORTS=MPC.filter(p=>p.origin==='port');
+const ALL=MPC.filter(p=>p.origin!=='openmpc');
+const nA=document.getElementById('nAll');if(nA)nA.textContent=MPC.filter(p=>p.cat!=='tool').length;
 
+const ORIGIN={original:'Original',port:'Port · own skin',openmpc:'Open MPC'};
 const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC screen" width="960" height="471" loading="lazy"></figure>`:`<figure class="sigfig">${sig(p.r,1.4)}</figure>`;
-const card=(p,isPort)=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';
-  return `<a class="card" href="${href}" ${ext} data-kind="${p.k}">${fig(p)}<div class="cb"><div class="ct lab"><span>${KIND[p.k]}</span><span>${isPort?'Port':(p.href?'Open MPC':'Original')}</span></div><h3>${p.n}${sig(p.r)}</h3><p>${p.l}</p>${isPort?`<p class="credit">Built on <b>${p.by}</b></p>`:''}<span class="go">${(p.slug||p.route)?'Read more →':'Source on GitHub →'}</span></div></a>`};
-document.getElementById('cModelled').innerHTML=ORIGINALS.filter(p=>p.grp==='modelled').map(p=>card(p)).join('');
-document.getElementById('cOther').innerHTML=ORIGINALS.filter(p=>p.grp==='other').map(p=>card(p)).join('');
-document.getElementById('cTools').innerHTML=[...ORIGINALS.filter(p=>p.grp==='tool'),...EXTRA_TOOLS].map(p=>card(p)).join('');
+const card=p=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';
+  return `<a class="card" href="${href}" ${ext}>${fig(p)}<div class="cb"><div class="badges"><span class="bd m${p.method==='Circuit-modelled'?' cm':''}">${p.method}</span><span class="bd o-${p.origin}">${ORIGIN[p.origin]}</span></div><h3>${p.n}${sig(p.r)}</h3><p>${p.l}</p>${p.by?`<p class="credit">Engine: <b>${p.by}</b></p>`:''}<span class="go">${(p.slug||p.route)?'Read more →':(p.href?'On GitHub →':'Source on GitHub →')}</span></div></a>`};
+const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['sequencer','cSeq'],['tool','cTools']];
+CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(el)el.innerHTML=MPC.filter(p=>p.cat===c).map(card).join('')});
 document.getElementById('cSchwung').innerHTML=SCHWUNG.map(m=>`<a href="${GH(m.repo)}" target="_blank" rel="noopener"><div class="top"><span class="lab">${m.t}</span>${sig(m.r)}</div><h3>${m.n}</h3><p>${m.l}</p><span class="go">On GitHub →</span></a>`).join('');
-document.getElementById('cPorts').innerHTML=PORTS.map(p=>card(p,true)).join('');
-const byName=n=>[...ORIGINALS,...PORTS,...EXTRA_TOOLS].find(p=>p.n===n);
-document.getElementById('cFeatured').innerHTML=FEATURED.map(byName).filter(Boolean).map(p=>card(p,PORTS.includes(p))).join('');
-document.getElementById('index').innerHTML=MOREPORTS.map(p=>`<tr data-kind="${p.k}"><td class="nm">${sig(p.r)}${p.n}</td><td>${p.l}</td><td>${p.by}</td><td><a href="${GH(p.repo)}" target="_blank" rel="noopener">GitHub →</a></td></tr>`).join('');
+const byName=n=>MPC.find(p=>p.n===n);
+document.getElementById('cFeatured').innerHTML=FEATURED.map(byName).filter(Boolean).map(card).join('');
 const band=ALL.map(p=>`<div class="band-item">${sig(p.r)}<span>${p.n}</span></div>`).join('');document.getElementById('band').innerHTML=band+band;
-const KINDS=[['all','All'],['instrument','Instruments'],['drums','Drums'],['effect','Effects'],['sequencer','Sequencers']];
-const fb=document.getElementById('filters');
-fb.innerHTML=KINDS.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${l}<span class="n">${k==='all'?PLUGINS.length:PLUGINS.filter(p=>p.k===k).length}</span></button>`).join('');
-fb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;fb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  document.querySelectorAll('#mpc-plugins [data-kind]').forEach(el=>el.hidden=!(k==='all'||el.dataset.kind===k));
-  document.querySelectorAll('#mpc-plugins .subhead').forEach(h=>{const grid=h.nextElementSibling;const any=[...grid.children].some(c=>!c.hidden);h.hidden=!any;grid.hidden=!any})});
+document.querySelectorAll('#jump [data-n]').forEach(a=>a.querySelector('.n').textContent=MPC.filter(p=>p.cat===a.dataset.n).length);
 
 /* ---------------- feature pages ---------------- */
 const P={};
@@ -833,7 +848,7 @@ P['maze']={n:'Maze',r:[6,1],tag:'Original · modelled and other',kind:'Instrumen
  feats:[['Voice','Thru-zero FM pair, ring mod, noise, wavefolder with three routings'],['Filter','LP to BP morphing SVF with driven resonance and its own drive stage'],['Movement','Two synced LFOs to nine destinations, plus a per-page randomiser'],['Sequencer','Two 8-step lines, gates, Corrupt, CV Range, scale, key and note rate'],['Clock','Follows the MPC transport. No external clock needed']],
  notes:['The two plugins are released separately and work on their own or together.','Maze Sequencer plays through its own MIDI port. Set the target track’s MIDI input to it.'],
  credit:'An independent project, not affiliated with Moog. The Schwung version for Ableton Move came first. GPL-3.0.'};
-P['acid']={n:'Acid',r:[3,2],tag:'Original · other',kind:'MIDI sequencer',plat:'MPC OS',repo:'mpc-vst-acid',
+P['acid']={n:'Acid',r:[3,2],tag:'Original · sequencer',kind:'MIDI sequencer',plat:'MPC OS',repo:'mpc-vst-acid',
  lead:'Two generative bass lines and a crossfader. Let it write.',
  imgs:[['acid','Sequence A'],['acid-mod','The two LFOs']],
  what:['Acid writes 303-style bass lines and plays them as MIDI into a synth track. It makes no sound itself. Press Generate for a new line, then sweep density, accent, slide and octave range and the pattern reshapes live from the same seed. Turn a knob back and you get the same line back.',
@@ -857,7 +872,7 @@ P['crate-digger']={n:'Crate Digger',r:[9,8],tag:'Original · MPC tool',sec:'MPC 
  feats:[['Filters','Genre, style, decade, region and country'],['Sources','Discogs, YouTube search, or your own channels and playlists'],['Results','Up to 16 per search. Tap a row to play it'],['Resampling','A Sync key holds playback until you press Play on the MPC'],['Saved','Filters, source, lengths and gain come back with the project']],
  notes:['Needs an internet connection on the MPC.','Some results can’t play (private, removed or region-blocked). The status line says why.'],
  credit:'The streaming core is by Charles Vestal (MIT). GPL-3.0.'};
-P['reverbicon-224']={n:'Reverbicon 224',r:[5,4],tag:'Open-source port',kind:'Effect',plat:'MPC Live III and first-generation MPCs',repo:'mpc-vst-reverbicon224',
+P['reverbicon-224']={n:'Reverbicon 224',r:[5,4],tag:'Port · own skin',kind:'Effect',plat:'MPC Live III and first-generation MPCs',repo:'mpc-vst-reverbicon224',
  lead:'The Lexicon 224, running its own firmware.',
  imgs:[['reverbicon224','On an MPC Live III']],
  what:['It rebuilds the machine that made the sound. The 8080 control computer runs the original v4.4 ROMs and reads a front panel. The DSP it programs runs row by row, with its own arithmetic, delay memory and timing. Then the 12-bit gain-ranging converters and analog filters shape what you hear.',
@@ -874,7 +889,7 @@ function renderPage(slug){const p=P[slug];const i=ORDER.indexOf(slug);const next
   document.getElementById('pageRoot').innerHTML=`
   <nav class="crumbs lab" aria-label="Breadcrumb"><a href="#software">Audio Software</a><span>/</span><a href="#${p.sec?'mpc-tools':'mpc-plugins'}">${p.sec||'MPC plugins'}</a><span>/</span><span style="color:var(--ink)">${p.n}</span></nav>
   <section class="f-hero"><div><p class="lab">${p.kind} · ${p.tag}</p><h1 class="cond">${p.n}${sig(p.r,2)}</h1><p class="lead">${p.lead}</p>
-    <div class="chips"><span class="chip a">${p.tag.split(' · ')[0]}</span><span class="chip">${p.plat}</span><span class="chip">Free · open source</span></div>
+    <div class="chips">${(()=>{const m=MPC.find(x=>x.slug===slug||x.route===slug);return m?`<span class="chip${m.method==='Circuit-modelled'?' a':''}">${m.method}</span><span class="chip${m.origin==='original'?' o':''}">${ORIGIN[m.origin]}</span>`:''})()}<span class="chip">${p.plat}</span><span class="chip">Free · open source</span></div>
     <div class="btns"><a class="btn p" href="https://open-mpc.github.io/install.html" target="_blank" rel="noopener">Install →</a><a class="btn" href="${GH(p.repo)}" target="_blank" rel="noopener">Source and releases</a>${MANUALS[slug]?`<a class="btn" href="#manual-${slug}">Manual</a>`:''}</div></div>
     <div>${hero}</div></section>
   <section class="p-sec"><div><p class="lab">What it is</p><h2 class="cond">${p.n}</h2></div><div class="measure">${p.what.map(x=>`<p>${x}</p>`).join('')}${p.extra||''}${gal}</div></section>

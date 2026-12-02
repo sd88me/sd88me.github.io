@@ -12,12 +12,15 @@
 
 **Tone:** calm in the middle of too much: too many ideas, too much gear, too many open tabs, and tools that settle it down. Words like settle, stay, still, slow, quiet and steady suit the brand. Never explain the name anywhere public; let it stay a little mysterious.
 
-## Plugin categories
-- **Originals · modelled:** new engines modelled on classic hardware (Profit-08, Clementine-XT, Maze Voice, TR-MPC).
-- **Originals · other:** new ideas (Acid, Maze Sequencer, Euclid).
-- **MPC tools:** Lucky Dip, Crate Digger, and the Open MPC Plugin Manager.
+## MPC plugin groups
+Each card shows two labels: how it's made (Circuit-modelled, Modelled, Firmware emulation, Emulation, DSP, Generative…) and where it comes from (Original, or Port · own skin, with the engine credited).
+- **Circuit Modelled:** TR-MPC (original), Acid-303 and Mono-101 (ports). The circuit-modelling explainer sits here.
+- **Emulators:** Reverbicon 224, Machinemodule, Monomodule, Osirus, Mini-JV, Welle, JE-8086, Vavra, MS2KR (ports, own skins).
+- **Synths:** Profit-08, Clementine-XT, Maze Voice (originals, modelled), DX7 (port).
+- **Effects:** Boris Granular, Airwindows, OTT (ports).
+- **Sequencers:** Acid, Maze Sequencer, Euclid (originals).
+- **Tools:** Lucky Dip, Crate Digger (originals), Plugin Manager (Open MPC).
 - **Schwung modules (Ableton Move):** Acid, Maze, Machinemodule, Kit Builder, Clementine-XT, Model 72 (port of Idle Foundry's CA-72).
-- **Open-source ports:** other people's open engines brought to the MPC, always credited to their authors (Reverbicon 224, Acid-303, Mono-101, Machinemodule, Monomodule, Osirus, Mini-JV, Boris Granular, Welle, JE-8086, Vavra, MS2KR, DX7, Airwindows, OTT).
 
 ## Logo
 - SD88ME in **Big Shoulders Display 900**, with the **88 drawn as four sand rings** (two stacked rings make an 8; the square of four is the 88).
