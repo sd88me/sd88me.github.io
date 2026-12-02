@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Mona+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wdth,wght@87.5,400;87.5,500&display=swap">
 <style>
-/* Layout: Cymatic, v12. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
+/* Layout: Cymatic, v13. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
 :root{
   --bg:#ECE8E1; --paper:#F5F1EA; --ink:#17140F; --mute:#6A6359; --acc:#FF5A1A; --acc-ink:#E24A0C; --on-acc:#17140F;
   --panel:#1F1712; --panel-ink:#F6EBDD; --line:rgba(23,20,15,.14); --sand-1:#FF7A2A; --sand-2:#FFD08A;
@@ -420,6 +420,21 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 .bd.o-original{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .subhead[id]{scroll-margin-top:90px}
 .chip.o{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* v13: cards with two links, showcase */
+.card{display:grid;align-content:start}
+.card .cl{display:block;text-decoration:none}
+.card h3 a{text-decoration:none;color:inherit}
+.card:hover h3 a{color:var(--acc-ink)}
+.card-links{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:.1rem}
+.card-links .go{text-decoration:none}
+.card-links .go:hover{color:var(--acc-ink)}
+.mbtn{font:500 .62rem/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:.6em .8em;border:1.5px solid var(--ink)}
+.mbtn:hover{background:var(--ink);color:var(--bg)}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.4rem}
+.showcase figure{margin:0}
+.showcase img{border:1.5px solid var(--ink);width:100%;aspect-ratio:960/460;object-fit:cover;object-position:top}
+.showcase figcaption{margin-top:.5rem}
+@media(max-width:700px){.showcase{grid-template-columns:1fr}}
 </style>
 
 <header class="nav gut">
@@ -531,6 +546,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
     <section class="sec" id="projects">
       <div class="sec-h"><h2 class="cond">Projects</h2><p>The open work behind the software.</p></div>
       <div class="subhead" style="border-top:0;padding-top:0;margin-top:0"><h3>Open MPC</h3><p>An open toolchain, catalog and community for MPC plugins. I build and maintain a lot of it.</p></div>
+      <div class="showcase">
+        <figure><img src="img/catalog.webp" alt="The Open MPC plugin catalog website" width="960" height="456" loading="lazy"><figcaption class="lab">The catalog · open-mpc.github.io</figcaption></figure>
+        <figure><img src="img/pm.webp" alt="The Plugin Manager running on an MPC touchscreen" width="960" height="470" loading="lazy"><figcaption class="lab">Plugin Manager · on the MPC</figcaption></figure>
+      </div>
       <div class="lab-grid p4">
         <a href="https://open-mpc.github.io/" target="_blank" rel="noopener"><span class="lab">Platform</span><h3>Catalog &amp; toolchain</h3><p>Build, skin, test and release native MPC plugins. Every release checked and listed.</p><span class="go">open-mpc.github.io →</span></a>
         <a href="https://github.com/open-mpc/plugin-manager" target="_blank" rel="noopener"><span class="lab">Tool</span><h3>Plugin Manager</h3><p>Browse, install and update plugins from the MPC or your phone.</p><span class="go">On GitHub →</span></a>
@@ -744,7 +763,7 @@ const GH=r=>'https://github.com/sd88me/'+r;
    origin: original | port (ports have my own MPC skin; 'by' credits the engine) | openmpc
    method: the per-plugin label shown on the card */
 const MPC=[
- {n:'TR-MPC',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[7,6],img:'8w8',repo:'mpc-vst-TR-MPC',
+ {man:'tr-mpc',n:'TR-MPC',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[7,6],img:'8w8',repo:'mpc-vst-TR-MPC',
   l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit of all 49 voices.'},
  {n:'Acid-303',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[3,1],img:'acid303',repo:'mpc-vst-acid303',by:'Lemus, with Robin Whittle’s Devil Fish mods',
   l:'A TB-303 voice solved as a circuit from the service notes, with every Devil Fish mod switchable.'},
@@ -761,43 +780,43 @@ const MPC=[
   l:'Access Virus A, B and C firmware on a DSP56300 emulator. 64-bit MPCs.'},
  {n:'Mini-JV',cat:'emulator',origin:'port',method:'Firmware emulation',r:[6,5],img:'jv880',repo:'mpc-vst-jv880',by:'nukeykt’s emulation core',
   l:'The Roland JV-880 with its own reverb and chorus, behind a backlit rack-style screen.'},
- {n:'Welle',cat:'emulator',origin:'port',method:'Firmware emulation',r:[8,5],repo:'mpc-vst-welle',by:'mo0kid’s Wave Emulation',
+ {n:'Welle',cat:'emulator',origin:'port',method:'Firmware emulation',r:[8,5],img:'welle',repo:'mpc-vst-welle',by:'mo0kid’s Wave Emulation',
   l:'The Waldorf Wave, running its own OS on emulated 68000s.'},
- {n:'JE-8086',cat:'emulator',origin:'port',method:'Firmware emulation',r:[8,3],repo:'mpc-vst-je8086',by:'gearmulator',
+ {n:'JE-8086',cat:'emulator',origin:'port',method:'Firmware emulation',r:[8,3],img:'je8086',repo:'mpc-vst-je8086',by:'gearmulator',
   l:'Roland JP-8000 firmware on emulated chips.'},
- {n:'Vavra',cat:'emulator',origin:'port',method:'Firmware emulation',r:[9,7],repo:'mpc-vst-vavra',by:'gearmulator',
+ {n:'Vavra',cat:'emulator',origin:'port',method:'Firmware emulation',r:[9,7],img:'vavra',repo:'mpc-vst-vavra',by:'gearmulator',
   l:'The Waldorf microQ, on emulated hardware.'},
- {n:'MS2KR',cat:'emulator',origin:'port',method:'Firmware emulation',r:[5,1],repo:'mpc-vst-ms2kr',by:'Tuth’s ms2000r-emu',
+ {n:'MS2KR',cat:'emulator',origin:'port',method:'Firmware emulation',r:[5,1],img:'ms2kr',repo:'mpc-vst-ms2kr',by:'Tuth’s ms2000r-emu',
   l:'Korg MS2000R firmware on a DSP56300 emulator.'},
 
  {slug:'profit-08',n:'Profit-08',cat:'synth',origin:'original',method:'Modelled',r:[8,7],img:'profit8',repo:'mpc-vst-profit8',
   l:'Eight voices, two layers. Plays like a Prophet ’08 and loads its SysEx banks.'},
- {slug:'clementine-xt',n:'Clementine-XT',cat:'synth',origin:'original',method:'Modelled',r:[9,4],repo:'mpc-vst-clementineXT',
+ {slug:'clementine-xt',n:'Clementine-XT',cat:'synth',origin:'original',method:'Modelled',r:[9,4],img:'clementine',repo:'mpc-vst-clementineXT',
   l:'Wavetable synth after the Microwave II and XT. Ten voices at 40 kHz.'},
- {slug:'maze',n:'Maze Voice',cat:'synth',origin:'original',method:'Modelled',r:[6,1],repo:'mpc-vst-maze',
+ {slug:'maze',n:'Maze Voice',cat:'synth',origin:'original',method:'Modelled',r:[6,1],img:'maze-voice',repo:'mpc-vst-maze',
   l:'Mono voice after the Moog Labyrinth. Thru-zero FM, wavefolder, LP to BP filter.'},
- {n:'DX7',cat:'synth',origin:'port',method:'DSP',r:[7,2],repo:'mpc-vst-dx7',by:'Dexed',
+ {n:'DX7',cat:'synth',origin:'port',method:'DSP',r:[7,2],img:'dx7',repo:'mpc-vst-dx7',by:'Dexed',
   l:'Six-operator FM that loads DX7 cartridges.'},
 
  {n:'Boris Granular',cat:'effect',origin:'port',method:'DSP',r:[7,3],img:'boris',repo:'mpc-vst-boris',by:'Alessandro Gaiba’s Boris Granular Station, via filliformes’ boris-move',
   l:'Up to 24 grains over a 10-second buffer, synced to the MPC, with freeze.'},
- {n:'Airwindows',cat:'effect',origin:'port',method:'DSP',r:[1,1],repo:'mpc-vst-airwindows',by:'Chris Johnson’s Airwindows',
+ {n:'Airwindows',cat:'effect',origin:'port',method:'DSP',r:[1,1],img:'airwindows',repo:'mpc-vst-airwindows',by:'Chris Johnson’s Airwindows',
   l:'Airwindows effects, grouped into Collections.'},
- {n:'OTT',cat:'effect',origin:'port',method:'DSP',r:[4,1],repo:'mpc-vst-OTT',by:'Vital (Matt Tytel)',
+ {n:'OTT',cat:'effect',origin:'port',method:'DSP',r:[4,1],img:'ott',repo:'mpc-vst-OTT',by:'Vital (Matt Tytel)',
   l:'The OTT multiband compressor as an insert.'},
 
  {slug:'acid',n:'Acid',cat:'sequencer',origin:'original',method:'Generative',r:[3,2],img:'acid',repo:'mpc-vst-acid',
   l:'Two generative 303 lines to blend between, played as MIDI.'},
- {slug:'maze',n:'Maze Sequencer',cat:'sequencer',origin:'original',method:'Generative',r:[2,1],repo:'mpc-vst-maze',
+ {slug:'maze',n:'Maze Sequencer',cat:'sequencer',origin:'original',method:'Generative',r:[2,1],img:'maze-seq',repo:'mpc-vst-maze',
   l:'Two random 8-step lines in a scale. Steer it with Corrupt and CV Range.'},
- {n:'Euclid',cat:'sequencer',origin:'original',method:'Euclidean',r:[8,1],repo:'mpc-vst-euclid',
+ {man:'euclid',n:'Euclid',cat:'sequencer',origin:'original',method:'Euclidean',r:[8,1],img:'euclid',repo:'mpc-vst-euclid',
   l:'Eight lanes of Euclidean rhythm, played as MIDI into your drum and synth tracks.'},
 
  {slug:'lucky-dip',n:'Lucky Dip',cat:'tool',origin:'original',method:'Kit builder',r:[5,3],img:'luckydip',repo:'mpc-vst-luckydip',
   l:'Sixteen random sounds from your library on the pads. Keep what works, reroll the rest.'},
  {slug:'crate-digger',n:'Crate Digger',cat:'tool',origin:'original',method:'Sample finder',r:[9,8],img:'cratedigger',repo:'mpc-vst-cratedigger',
   l:'Random records from Discogs by genre, decade and country, streamed in to sample.'},
- {n:'Plugin Manager',cat:'tool',origin:'openmpc',method:'Installer',r:[1,1],href:'https://github.com/open-mpc/plugin-manager',
+ {n:'Plugin Manager',cat:'tool',origin:'openmpc',method:'Installer',r:[1,1],img:'pm',href:'https://github.com/open-mpc/plugin-manager',
   l:'Browse, install and update plugins from the MPC or your phone.'},
 ];
 const SCHWUNG=[
@@ -812,10 +831,12 @@ const ORIGINALS=MPC.filter(p=>p.origin==='original'),PORTS=MPC.filter(p=>p.origi
 const ALL=MPC.filter(p=>p.origin!=='openmpc');
 const nA=document.getElementById('nAll');if(nA)nA.textContent=MPC.filter(p=>p.cat!=='tool').length;
 
+const MANUAL_KEYS=new Set(['acid','profit-08','clementine-xt','maze','tr-mpc','euclid','lucky-dip','crate-digger']);
+const manKey=p=>{const k=p.man||p.slug;return k&&MANUAL_KEYS.has(k)?k:null};
 const ORIGIN={original:'Original',port:'Port · own skin',openmpc:'Open MPC'};
 const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC screen" width="960" height="471" loading="lazy"></figure>`:`<figure class="sigfig">${sig(p.r,1.4)}</figure>`;
-const card=p=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';
-  return `<a class="card" href="${href}" ${ext}>${fig(p)}<div class="cb"><div class="badges"><span class="bd m${p.method==='Circuit-modelled'?' cm':''}">${p.method}</span><span class="bd o-${p.origin}">${ORIGIN[p.origin]}</span></div><h3>${p.n}${sig(p.r)}</h3><p>${p.l}</p>${p.by?`<p class="credit">Engine: <b>${p.by}</b></p>`:''}<span class="go">${(p.slug||p.route)?'Read more →':(p.href?'On GitHub →':'Source on GitHub →')}</span></div></a>`};
+const card=p=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';const mk=manKey(p);
+  return `<div class="card"><a class="cl" href="${href}" ${ext} aria-label="${p.n}">${fig(p)}</a><div class="cb"><div class="badges"><span class="bd m${p.method==='Circuit-modelled'?' cm':''}">${p.method}</span><span class="bd o-${p.origin}">${ORIGIN[p.origin]}</span></div><h3><a href="${href}" ${ext}>${p.n}</a>${sig(p.r)}</h3><p>${p.l}</p>${p.by?`<p class="credit">Engine: <b>${p.by}</b></p>`:''}<div class="card-links"><a class="go" href="${href}" ${ext}>${(p.slug||p.route)?'Read more →':(p.href?'On GitHub →':'Source on GitHub →')}</a>${mk?`<a class="mbtn" href="#manual-${mk}">Manual</a>`:''}</div></div></div>`};
 const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['sequencer','cSeq'],['tool','cTools']];
 CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(el)el.innerHTML=MPC.filter(p=>p.cat===c).map(card).join('')});
 document.getElementById('cSchwung').innerHTML=SCHWUNG.map(m=>`<a href="${GH(m.repo)}" target="_blank" rel="noopener"><div class="top"><span class="lab">${m.t}</span>${sig(m.r)}</div><h3>${m.n}</h3><p>${m.l}</p><span class="go">On GitHub →</span></a>`).join('');
@@ -836,6 +857,7 @@ P['profit-08']={n:'Profit-08',r:[8,7],tag:'Original · modelled',kind:'Instrumen
  credit:'An independent project, not affiliated with Sequential or Dave Smith Instruments. The name is a pun on the instrument it’s modelled on. GPL-3.0.'};
 P['clementine-xt']={n:'Clementine-XT',r:[9,4],tag:'Original · modelled',kind:'Instrument',plat:'First-generation (32-bit) MPCs',repo:'mpc-vst-clementineXT',
  lead:'Wavetables, the Microwave II and XT way.',
+ imgs:[['clementine','The Global page'],['clementine-wave','The Wave page']],
  what:['Clementine-XT is a new engine in portable C, built around the Microwave XT’s own data model and tuned against the real firmware’s output. A sound is the XT’s 256-byte parameter block, so every parameter has the original’s range, meaning and MIDI controller number, and .syx sounds and banks load as they are.',
        'It runs ten voices at the original’s 40 kHz internal rate, with the stepped 8-bit character of the old wavetables. Add your own Microwave II ROM and it reads the 506 original waves and the 256 factory sounds. Without one, it plays twelve built-in sounds on an original set of tables.'],
  feats:[['Oscillators','Two wavetable oscillators with FM, sync and ring modulation'],['Filters','Thirteen types, from 24 dB lowpass to sin(x), waveshaper and S&H'],['Modulation','A 16-slot matrix, four modifiers, wave envelopes with loops, two LFOs'],['Play knobs','Each sound picks four parameters for the four performance knobs, as on the original'],['Arpeggiator','Follows the MPC’s tempo'],['Screen','Ten tabs, from Global and Sounds to the full mod matrix']],
@@ -843,6 +865,7 @@ P['clementine-xt']={n:'Clementine-XT',r:[9,4],tag:'Original · modelled',kind:'I
  credit:'An independent project, not affiliated with Waldorf. The XT is a nod to the Microwave XT, and also reads as “extended”. GPL-3.0.'};
 P['maze']={n:'Maze',r:[6,1],tag:'Original · modelled and other',kind:'Instrument and MIDI sequencer',plat:'First-generation MPCs',repo:'mpc-vst-maze',
  lead:'A strange, bright voice and a sequencer that writes for it. After the Moog Labyrinth.',
+ imgs:[['maze-voice','Maze Voice'],['maze-seq','Maze Sequencer']],
  what:['<strong>Maze Voice</strong> follows the Labyrinth’s signal path. A sine oscillator is FM’d by a triangle at thru-zero for those bell and clang tones. A wavefolder can sit before the filter, after it, or alongside it. The filter is a zero-delay-feedback state variable that sweeps from lowpass to bandpass, with saturation in the resonance so the peak blooms. Two tempo-synced LFOs and a page randomiser keep it moving.',
        '<strong>Maze Sequencer</strong> makes no sound. It plays two 8-step lines of MIDI. Each step has a gate and a hidden random pitch, spread around the root by CV Range and snapped to your scale. Corrupt gives every step a chance to change as it plays, so the line drifts slowly instead of looping. Point it at Maze Voice, or at anything else.'],
  feats:[['Voice','Thru-zero FM pair, ring mod, noise, wavefolder with three routings'],['Filter','LP to BP morphing SVF with driven resonance and its own drive stage'],['Movement','Two synced LFOs to nine destinations, plus a per-page randomiser'],['Sequencer','Two 8-step lines, gates, Corrupt, CV Range, scale, key and note rate'],['Clock','Follows the MPC transport. No external clock needed']],
@@ -947,6 +970,73 @@ const MANUALS={
    ['Tips',`<p><strong>Start small.</strong> Generate, then sweep DENSITY and SLIDE before anything else. <strong>Keep a line you like</strong> by editing a step or two: edited steps are locked. <strong>For slow change,</strong> set REGEN to 16 or 32 bars and an LFO on ACCENT. <strong>For call and response,</strong> try CHAIN with B tuned a fifth up (TUNE OFFSET +7).</p>`],
   ]},
 };
+/* manuals for the originals */
+const T=(rows)=>`<div class="tbl"><table class="specs"><tbody>${rows.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</tbody></table></div>`;
+const OL=(items)=>`<ol>${items.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+const INSTALL='Install it from the Open MPC Plugin Manager, or copy its <span class="mono">sd88me - VST - …</span> folder into <span class="mono">VST2 Plugins</span> on a drive the MPC can see (MPC OS 3.10.1 and up), then restart.';
+Object.assign(MANUALS,{
+ 'profit-08':{n:'Profit-08',r:[8,7],ver:'2.0',plugin:'profit-08',intro:'An eight-voice, two-layer analog-style synth that plays the way a Prophet ’08 does.',
+  sections:[
+   ['Setting up',OL([`<strong>Install.</strong> ${INSTALL}`,'<strong>Add Profit-08</strong> to a track from the plugin browser and play it from pads, keys or a clip.','<strong>Add sounds.</strong> On first load the plugin makes a <span class="mono">Preset_Banks</span> folder inside its own folder. Put program or bank <span class="mono">.syx</span> dumps there. Sequential’s free factory banks work as they are.'])+`<p>Quality defaults to High 2× on 64-bit MPCs and Eco 1× on older ones.</p>`],
+   ['The pages',`<p>Six tabs. The Q-Links follow the tab: four groups of four, matching the panels on screen.</p>`+T([['Program','The playing program: name, layer A and B, and the main controls.'],['Banks','Banks and programs as tile lists, with page buttons, Random and favourites.'],['Osc / Filter','Two oscillators per voice with hard sync, and the 2 or 4-pole resonant lowpass.'],['Amp / LFO','Amp envelope, the other envelopes, and four LFOs.'],['Mods','Four mod slots and the controller routes.'],['Seq','The 4 × 16 gated step sequencer and the arpeggiator.']])],
+   ['Banks and favourites',`<p>Each <span class="mono">.syx</span> file becomes a bank named after the file. Tap a bank to browse it and a program to load it. The data wheel steps one program at a time. <strong>Random</strong> picks a random bank and program.</p><p><strong>+ FAV</strong> opens a keyboard so you can name the sound (up to 20 characters). <strong>− FAV</strong> removes the selected favourite.</p>`],
+   ['Layers',`<p>Each program has two layers, A and B. Stack them for a thicker sound, or split them across the keyboard to play two sounds at once.</p>`],
+   ['Backing up',`<p>Favourites and your banks live in the plugin folder, not in your projects. Copy <span class="mono">profit08-favourites.dat</span> and <span class="mono">Preset_Banks/</span> somewhere safe before updating MPC OS or moving to another MPC.</p>`],
+   ['Tips',`<p><strong>Start from a factory bank</strong> and save the ones you tweak as favourites. <strong>For a pad,</strong> stack A and B with a little detune between them. <strong>For movement,</strong> put an LFO on filter cutoff at a slow rate and let the sequencer handle the notes.</p>`],
+  ]},
+ 'clementine-xt':{n:'Clementine-XT',r:[9,4],ver:'1.x',plugin:'clementine-xt',intro:'A wavetable synth that plays the way the Waldorf Microwave II and XT did.',
+  sections:[
+   ['Setting up',OL([`<strong>Install.</strong> Install it from the Open MPC Plugin Manager. It runs on first-generation (32-bit) MPCs.`,'<strong>Add Clementine-XT</strong> to a track from the plugin browser (Instruments).','<strong>Optional: add your ROM.</strong> The plugin makes a <span class="mono">ROMS</span> folder inside its own folder. Copy your Microwave II ROM dump there (two 128 KB chip images or one 256 KB image), then add a fresh instance.'])+`<p>With the ROM you get the 506 original waves, the factory wave tables and the 256 factory sounds as the bank “XT Factory”. Without it, twelve built-in sounds play on an original set of tables. The ROM isn’t included and the project won’t help you find one.</p>`],
+   ['Sound banks',`<p>Copy any Microwave II or XT <span class="mono">.syx</span> file (a single sound or a whole bank) into <span class="mono">ROMS</span>. Each file appears as a bank on the Sounds tab, named after the file.</p>`],
+   ['The pages',`<p>Ten tabs, each with Q-Link sub-pages. The Q-Links always control the page you’re looking at.</p>`+T([['Global','The four Play knobs, bank and sound steppers, effect type and its three parameters, voice mode, glide, volume, pan and chorus.'],['Sounds','Banks, and a paged list of 28 sounds. Tap a sound to load it.'],['Osc','Oscillators 1 and 2: octave, semitone, detune, bend, keytrack, FM, sync, the wave table and its character controls.'],['Wave','Wave 1 and 2 (start wave, phase, envelope amount, velocity, keytrack, limit) and the mixer.'],['Filter','Two filters (13 types for filter 1), filter envelope, amp envelope, velocity and keytrack.'],['Env','Wave envelope times, levels and loops, and the free envelope.'],['LFO Arp','Two LFOs and the arpeggiator.'],['Mod 1–8, 9–16','The modulation matrix: source, destination and amount per slot.'],['Modifiers','Four modifiers (maths, lag, filter, ramp, S&H on two sources) and the control delay.']])],
+   ['Play knobs',`<p>As on the Microwave, every sound picks four parameters to put under four knobs. Choose them with the four Parameter pop-ups on the Global tab, then turn the knobs (or their Q-Links) to play them over their whole range.</p>`],
+   ['MIDI and saving',`<p>Notes, pitch bend, mod wheel, aftertouch, sustain, breath and foot follow the XT’s controller map, and most parameters answer to their Microwave controller numbers. With the arpeggiator tempo set to extern it follows the MPC. The sound you’re playing saves with the project.</p>`],
+   ['Tips',`<p><strong>Sweep the wave table</strong> with the wave envelope for the classic stepped motion. <strong>Keep aliasing on</strong> for the gritty 8-bit edge. <strong>Assign the Play knobs</strong> to start wave and cutoff for live tweaking.</p>`],
+  ]},
+ 'maze':{n:'Maze',r:[6,1],ver:'1.x',plugin:'maze',intro:'Two plugins inspired by the Moog Labyrinth: Maze Voice, a mono synth voice, and Maze Sequencer, which writes for it.',
+  sections:[
+   ['Setting up',OL([`<strong>Install.</strong> Install Maze Voice and Maze Sequencer from the Open MPC Plugin Manager. They’re released separately and work alone or together.`,'<strong>Add Maze Voice</strong> to a track as an instrument.','<strong>Add Maze Sequencer</strong> to another track. It plays through its own MIDI port.','<strong>Route it.</strong> On the Maze Voice track, set the MIDI input to the Maze Sequencer port and the channel to match line A or B. Press play.'])],
+   ['Maze Voice',`<p>A sine oscillator FM’d at thru-zero by a triangle oscillator, a ring mod tap and noise, into a wavefolder and a state-variable filter that sweeps from lowpass to bandpass.</p>`+T([['Oscillators','VCO and Mod oscillator, each with key tracking and a pitch envelope. FM depth sets the bell and clang.'],['Wavefolder','Drive and bias, with a Route switch: fold before the filter, after it, or in parallel with Blend.'],['Filter','LP to BP morph, resonance up to near self-oscillation with saturation in the loop, and its own drive.'],['Output','A Tone and Sat stage on the way out.'],['LFOs','Two, five shapes, free or synced (1/16 to 8 bars), each to nine destinations.'],['Randomiser','Per-page toggles (Voice, Wavefolder, Filter, Tone) and a Generate button.']])],
+   ['Maze Sequencer',`<p>Two lines, A and B, of up to 8 steps. Each step has a gate and a hidden random pitch value. CV Range spreads those values around the root and the scale snaps them to notes, so a wide range still sounds musical.</p>`+T([['Steps 1–8','The line’s gates. Tap to switch a step on or off.'],['Corrupt','0–50: pitches are sometimes replaced as they play while the rhythm holds. Above 50: gates can flip too. At 100 the pattern keeps rewriting itself. Back to 0 to freeze it.'],['CV Range','Pitch spread of the random values, 0 to 100.'],['Length','Steps the line plays, 1 to 8. Different lengths drift in and out of phase.'],['MIDI CH','Channel for each line.'],['Advance','Rotates the pattern one step. Works while stopped.'],['Reset','Rolls a new pattern for the line.'],['Trig Mix','Velocity crossfade between A and B.'],['Note Rate · Len','Step size from 1/32 to a bar, and note length from 1/4 to 2 steps.'],['Transpose · Scale · Key','Shift by ±48 semitones, and quantise to one of 13 scales or chords, or Unquantised.'],['Reset Both','Snap both lines to step 1 every 1, 2, 4 or 8 bars, or let them drift.']])],
+   ['Tips',`<p><strong>Start with Corrupt at 0</strong> until you find a line you like, then nudge it to 10 or 20 for slow drift. <strong>Set A to 8 steps and B to 5</strong> for a long-cycling pattern. <strong>Put an LFO on fold amount</strong> in Maze Voice so the timbre moves with the melody.</p>`],
+  ]},
+ 'tr-mpc':{n:'TR-MPC',r:[7,6],ver:'1.x',repo:'mpc-vst-TR-MPC',intro:'One modular drum kit built from four classic machines: 16 slots, each able to play any of 49 voices.',
+  sections:[
+   ['Setting up',OL([`<strong>Install.</strong> ${INSTALL}`,'<strong>Add TR-MPC</strong> to a drum track as an instrument.','<strong>Play.</strong> Slots 1–16 answer MIDI notes 36–51, the MPC drum-pad range. Every slot starts with a ready default voice, so it plays as a kit straight away.'])+`<p>The same voices also come as single-machine plugins: 6W6, 8W8, CW-78 and 9W9.</p>`],
+   ['Slot modules',`<p>Four slots per page. Each slot takes the look of the machine its voice comes from. Tap the voice name to pick another.</p>`+T([['Level · Tune · Decay · Drive','The top four, on every voice.'],['Voice controls','Attack, Tone, Snappy, Noise, Rate, Sweep and so on, only where the voice has them.'],['Distortion','Seven characters: Diode, Clip, SAT, BFZ, PDIST, Fold, Crush. Drive fully down is dry.'],['Pan · Rev · Dly','Constant-power pan and sends to the shared reverb and delay.']])+`<p><strong>Q-Links:</strong> on each page they turn the top four of all four slots. The Voices page puts the four voice menus on the Q-Links, and each Slot page holds all of one slot’s controls.</p>`],
+   ['FX and master',T([['Reverb','Decay, tone, high-pass and level.'],['Delay','Tempo-synced time, feedback, tone, high-pass and level.'],['Master','Master distortion and drive, a one-knob bus compressor, and volume.'],['Slots on','A key per slot. An off slot plays nothing but keeps its settings.'],['Presets','23 built-in kits, from single-machine kits to hybrids like Boom Bap, Electro and Techno Rack.']])],
+   ['Randomise',`<p>Pick slots with the grey keys (or Select All), set Random Amount, then press <strong>Parameters</strong> to move the selected slots’ controls, or <strong>Voices</strong> to also swap each to another voice from the same kit. Level is never touched, so a random kit stays balanced.</p>`],
+   ['Tap FX',`<p>TR-MPC Tap FX is a companion insert. Put it on another MPC track, switch on any slots or the reverb and delay sends, and that track receives them, aligned with the kit. Use it to process a snare or hats on the MPC’s own mixer.</p>`],
+   ['Tips',`<p><strong>Mix machines:</strong> a 606 kick, 808 snare and 909 hats. <strong>Give two slots the same voice</strong> with different pans for a wide clap. <strong>Randomise Parameters at 20%</strong> on the hats for variation without losing the groove.</p>`],
+  ]},
+ 'euclid':{n:'Euclid',r:[8,1],ver:'2.x',repo:'mpc-vst-euclid',intro:'An 8-lane Euclidean MIDI sequencer. It makes no sound: it plays your drum and synth tracks.',
+  sections:[
+   ['Setting up',OL([`<strong>Install.</strong> Install it from the Open MPC Plugin Manager.`,'<strong>Add Euclid</strong> to a track (it’s an instrument with no sound).','<strong>Route it.</strong> Euclid appears as a MIDI port called <span class="mono">Euclid</span>. Set the MIDI input of the tracks it should play to that port.','<strong>Press play.</strong> It follows the project’s transport, position, loop and tempo.'])+`<p>A new instance starts in drum mode with four lanes on: 16 steps with 4 hits, 8 with 3, 12 with 5 and 16 with 5.</p>`],
+   ['How a lane works',`<p>Each lane spreads a number of hits (<strong>Fill</strong>) as evenly as possible over a number of <strong>Steps</strong>, then rotates it with <strong>Shift</strong>. That simple rule produces most of the world’s rhythms: 3 in 8 is a tresillo, 4 in 16 is four on the floor.</p>`+T([['Steps · Fill · Shift','Pattern length, hits, rotation. Up to 32 steps.'],['Loop','Shorter than Steps for a short pattern, longer for a polyrhythm.'],['Note · Channel','The note (or drum note) and MIDI channel.'],['Gate · Velocity · Humanise','Note length, level and random variation.'],['Div','The lane’s time division.']])],
+   ['The pages',T([['Lanes','Lane keys 1–8 and All. The selected lane shows as a circle of dots with a play-head: tap a dot to flip that step. Its twelve controls sit in three blocks of four, one per Q-Link group.'],['All','All eight lanes as rows, with an enable lamp, the pattern, and a Randomise button each. Q-Links 1–8 enable the lanes.']])+`<p><strong>All</strong> on the Lanes tab edits every lane at once (Fill, Velocity, Humanise, Gate), moving each by the same amount. <strong>Drum Mode All</strong> gives lanes 1–8 the notes 36–43.</p>`],
+   ['Drawing steps',`<p>Tap a step to flip it. The lane is then hand-made: it plays and saves as drawn until you change Steps, Fill or Shift, or randomise it. Changes to Div, gate and velocity keep your drawing.</p>`],
+   ['Tips',`<p><strong>For polyrhythm,</strong> run lanes at different step counts (16, 12, 7). <strong>For a shuffle,</strong> add a little Humanise to the hats only. <strong>For melody,</strong> switch a lane out of drum mode and point it at a synth.</p>`],
+  ]},
+ 'lucky-dip':{n:'Lucky Dip',r:[5,3],ver:'1.0',plugin:'lucky-dip',intro:'A random drum-kit builder. It reaches into your sample library and pulls out sixteen sounds.',
+  sections:[
+   ['Quick start',OL(['<strong>Add a Lucky Dip track.</strong> The first time, it scans your drives in the background. The banner shows the sample count when it’s done.','<strong>Press Generate All.</strong> Sixteen samples land on the pads.','<strong>Play the pads,</strong> or tap a sample’s name to hear it.','<strong>Reroll</strong> a pad you don’t like. <strong>Lock</strong> one you do, then Generate All again: locked pads keep their sample.','<strong>Export Kit</strong> when you’re happy. The new drum program appears in the browser.'])+`<p>Pads answer MIDI notes 0–15 and 36–51, so they play from pads, a keyboard or a sequence.</p>`],
+   ['The pages',T([['Pads 1–8 · 9–16','One tile per pad: category, sample name (tap to hear), Gain, Lock and Reroll. Q-Links turn the gains.'],['Pad Edit','A 4×4 grid to pick a pad, then its sample, Gain, Lock, Reroll, Clear, Favourite and Reject, and which categories it draws from.'],['Settings','Where to draw samples from, where kits are saved, and the library rules.']])],
+   ['Steering the dip',T([['Favourite','Twice as likely to come up in future dips, on any kit.'],['Reject','Never picked again.'],['Draws from','The lit keys are the pad’s pool of categories. Add or remove, for example let pad 1 draw kicks and bass.'],['Match levels','Evens out loudness across the pads.']])],
+   ['Settings',T([['Sample source','Default looks in the Expansions and Samples folders on every drive. Or pick any folder, and narrow to one pack inside it.'],['Rescan','Rebuilds the sample list after changing the source or rules.'],['Export folder','Where exported kits go.'],['Copy or link','Copy puts the samples next to the kit so it’s self-contained. Link saves space but needs the originals to stay put.'],['Skip loops','Leaves out files and folders named like loops. On by default.'],['No duplicates','A sample is used on only one pad.'],['Max file size','Keeps long recordings out of a drum kit.']])],
+   ['Good to know',`<p>Your kit saves with the project (samples by location, locks, gains and settings). If a sample moves, its tile shows MISSING. Exported programs are standard MPC drum programs named <span class="mono">LuckyDip-MMDD-HHMMSS</span>. Samples are sorted by folder names first, then file names: a folder called <span class="mono">Kicks</span> or a file called <span class="mono">punchy_kick_01.wav</span> is a kick.</p>`],
+  ]},
+ 'crate-digger':{n:'Crate Digger',r:[9,8],ver:'2.x',plugin:'crate-digger',intro:'Finds random records on Discogs and streams them into an MPC track to audition and sample.',
+  sections:[
+   ['Setting up',OL([`<strong>Install.</strong> ${INSTALL} The plugin folder carries everything it needs and is large (125 to 180 MB).`,'<strong>Connect the MPC</strong> to a network. Search and streaming happen on the device.','<strong>Add Crate Digger</strong> to a track from the plugin browser.'])],
+   ['Digging',OL(['<strong>Filters:</strong> turn the knobs to pick a genre, style, decade, region and country. Style follows genre and country follows region. Press <strong>Search</strong>.','<strong>Play:</strong> results appear as rows on the LCD. Tap a row to play it. Page shows the next eight.','<strong>Find:</strong> choose a source. For text, press Keyboard, type, and press Search.'])],
+   ['The pages',T([['Play','Transport (play, pause, stop, 15 s back and forward), results, Sync, gain fader and level meter.'],['Filters','Five knobs, each over its own column on the LCD.'],['Find','Source (Discogs, YouTube, Channel), text search, length limits and Music Only.']])],
+   ['Resampling',`<p>Turn on <strong>Sync</strong>, then tap a result: it loads and waits silently until you press Play on the MPC, and the MPC’s Stop pauses it. That makes it easy to record straight into a sample.</p>`],
+   ['Channels and token',`<p>List YouTube channels or playlists in <span class="mono">channels.txt</span> in the plugin folder, one per line, optionally with a name after a <span class="mono">|</span>. The Channel source then pulls random uploads from them.</p><p>Crate Digger works without a Discogs token (25 requests a minute). A free personal token raises that to 60.</p>`],
+   ['Deck look',`<p>Switch with <strong>Deck Look</strong>. The record label becomes the display and the tonearm follows the track: drag it towards the label to go forward, away to go back.</p>`],
+   ['Good to know',`<p>Some results can’t play (private, removed or region-blocked). The status line says why, so tap another row. Your filters, source, lengths and gain save with the project.</p>`],
+  ]},
+});
+
 const MAN_LIST=[['acid','Acid'],['profit-08','Profit-08','mpc-vst-profit8'],['clementine-xt','Clementine-XT','mpc-vst-clementineXT'],['maze','Maze','mpc-vst-maze'],['tr-mpc','TR-MPC','mpc-vst-TR-MPC'],['euclid','Euclid','mpc-vst-euclid'],['lucky-dip','Lucky Dip','mpc-vst-luckydip'],['crate-digger','Crate Digger','mpc-vst-cratedigger']];
 const sigOf=n=>{const p=[...ORIGINALS,...PORTS].find(x=>x.n===n||x.n.startsWith(n));return p?p.r:[1,1]};
 function renderManuals(){document.getElementById('manRoot').innerHTML=`
@@ -956,7 +1046,7 @@ function renderManuals(){document.getElementById('manRoot').innerHTML=`
 function renderManual(k){const m=MANUALS[k];const id=i=>'m-'+k+'-'+i;
   document.getElementById('manRoot').innerHTML=`
   <nav class="crumbs lab"><a href="#software">Audio Software</a><span>/</span><a href="#manuals">Manuals</a><span>/</span><span style="color:var(--ink)">${m.n}</span></nav>
-  <section class="f-hero" style="grid-template-columns:1fr"><div><p class="lab">Manual · version ${m.ver}</p><h1 class="cond">${m.n}${sig(m.r,2)}</h1><p class="lead">${m.intro}</p><div class="btns"><a class="btn" href="#${m.plugin}">Plugin page</a></div></div></section>
+  <section class="f-hero" style="grid-template-columns:1fr"><div><p class="lab">Manual · version ${m.ver}</p><h1 class="cond">${m.n}${sig(m.r,2)}</h1><p class="lead">${m.intro}</p><div class="btns">${m.plugin?`<a class="btn" href="#${m.plugin}">Plugin page</a>`:`<a class="btn" href="${GH(m.repo)}" target="_blank" rel="noopener">Source and releases</a>`}</div></div></section>
   <div class="man"><aside class="toc">${m.sections.map((s,i)=>`<button data-mjump="${id(i)}">${s[0]}</button>`).join('')}</aside><div>${m.sections.map((s,i)=>`<h2 class="cond" id="${id(i)}">${s[0]}</h2>${s[1]}`).join('')}</div></div>`;
   document.querySelectorAll('[data-mjump]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.mjump).scrollIntoView({behavior:reduce?'auto':'smooth'})));
   document.title=m.n+' manual · SD88ME'}

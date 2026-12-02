@@ -13,7 +13,7 @@ The sd88me website, served by GitHub Pages at https://sd88me.github.io/.
 
 ## Editing
 - **Featured cards on the home page:** change the `FEATURED` list at the top of the `<script>` in `index.html` (use the plugin names shown on the cards).
-- **Manuals:** add an entry to `MANUALS` in the same script; the Manuals page links to it automatically.
+- **Manuals:** each manual is an entry in `MANUALS` in the same script (Acid, Profit-08, Clementine-XT, Maze, TR-MPC, Euclid, Lucky Dip, Crate Digger). Add its key to `MANUAL_KEYS` too, and the plugin's card gets a Manual button.
 
 ## Preview locally
 ```
