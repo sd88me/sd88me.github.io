@@ -32,4 +32,4 @@ Logos, marks, sigils, colours, textures and fonts for plugin skins, installers, 
 
 ## Licences
 
-The logo, marks, sigils and textures are SD88ME's own. The fonts are under the SIL Open Font License (see `fonts/OFL-*.txt`) and can be embedded and redistributed under its terms.
+The logo, marks, sigils and textures are © SD88ME: free to use for SD88ME plugins, skins, reviews and tutorials, not for branding other products. See `LICENSE.md`. The fonts are under the SIL Open Font License (see `fonts/OFL-*.txt`).
