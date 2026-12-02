@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Mona+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wdth,wght@87.5,400;87.5,500&display=swap">
 <style>
-/* Layout: Cymatic, v13. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
+/* Layout: Cymatic. Stone paper with grain, ink, one neon orange. Condensed capitals for headlines, a round sand plate that draws the Sand rings mark, sigils on every plugin, hairline-and-rule grid. One committed light look. */
 :root{
   --bg:#ECE8E1; --paper:#F5F1EA; --ink:#17140F; --mute:#6A6359; --acc:#FF5A1A; --acc-ink:#E24A0C; --on-acc:#17140F;
   --panel:#1F1712; --panel-ink:#F6EBDD; --line:rgba(23,20,15,.14); --sand-1:#FF7A2A; --sand-2:#FFD08A;
@@ -435,6 +435,13 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 .showcase img{border:1.5px solid var(--ink);width:100%;aspect-ratio:960/460;object-fit:cover;object-position:top}
 .showcase figcaption{margin-top:.5rem}
 @media(max-width:700px){.showcase{grid-template-columns:1fr}}
+details.more{margin-top:1.4rem;border-top:1px solid var(--line)}
+details.more summary{cursor:pointer;list-style:none;font:600 .9rem/1 var(--f-body);padding:1rem 0;display:flex;align-items:center;gap:.6rem}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::before{content:"+";font:900 1.4rem/1 var(--f-cond);color:var(--acc-ink);width:1rem}
+details.more[open] summary::before{content:"−"}
+details.more .n{font:500 .7rem var(--f-mono);color:var(--mute)}
+details.more>.cards{padding-bottom:.6rem}
 </style>
 
 <header class="nav gut">
@@ -750,7 +757,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.4r
 
 <script>
 /* ===== EDIT ME: plugins featured on the home page, in order (use the names shown on the cards) ===== */
-const FEATURED=['Profit-08','TR-MPC','Clementine-XT','Acid','Reverbicon 224','Lucky Dip'];
+const FEATURED=['Profit-5','TR-MPC','Acid','Lucky Dip','Crate Digger','DX7'];
+/* ===== EDIT ME: the three hero cards at the top of a group; the rest go in a "More" drawer ===== */
+const HEROES={circuit:['Mono-101','Acid-303','Model-72'],emulator:['Reverbicon 224','Osirus','Machinemodule']};
 
 (()=>{
 const TAU=Math.PI*2,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,dpr=Math.min(devicePixelRatio||1,2);
@@ -769,6 +778,9 @@ const MPC=[
   l:'A TB-303 voice solved as a circuit from the service notes, with every Devil Fish mod switchable.'},
  {n:'Mono-101',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[5,2],img:'mono101',repo:'mpc-vst-mono101',by:'Lemus',
   l:'The SH-101 synth board as a circuit model, plus a Circuit Bent page I added.'},
+
+ {n:'Model-72',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[7,2],img:'model72',repo:'mpc-vst-model72',by:'Idle Foundry’s CA-72',
+  l:'A Minimoog Model D (CA3046 oscillator board), every board simulated from the service documents and calibrated to hardware.'},
 
  {n:'Reverbicon 224',cat:'emulator',origin:'port',method:'Firmware emulation',r:[5,4],img:'reverbicon224',repo:'mpc-vst-reverbicon224',route:'reverbicon-224',by:'Joe Landers’ reflecticon-224',
   l:'The Lexicon 224’s own v4.4 firmware on an emulated 8080 and the DSP it programs.'},
@@ -789,13 +801,15 @@ const MPC=[
  {n:'MS2KR',cat:'emulator',origin:'port',method:'Firmware emulation',r:[5,1],img:'ms2kr',repo:'mpc-vst-ms2kr',by:'Tuth’s ms2000r-emu',
   l:'Korg MS2000R firmware on a DSP56300 emulator.'},
 
+ {n:'Profit-5',cat:'synth',origin:'original',method:'Modelled',r:[5,4],img:'profit5',repo:'mpc-vst-profit5',
+  l:'Five voices modelled on an early Prophet-5, with Poly-Mod, the 38 factory programs, and a Rev 2 / Rev 4 switch.'},
  {slug:'profit-08',n:'Profit-08',cat:'synth',origin:'original',method:'Modelled',r:[8,7],img:'profit8',repo:'mpc-vst-profit8',
   l:'Eight voices, two layers. Plays like a Prophet ’08 and loads its SysEx banks.'},
  {slug:'clementine-xt',n:'Clementine-XT',cat:'synth',origin:'original',method:'Modelled',r:[9,4],img:'clementine',repo:'mpc-vst-clementineXT',
   l:'Wavetable synth after the Microwave II and XT. Ten voices at 40 kHz.'},
  {slug:'maze',n:'Maze Voice',cat:'synth',origin:'original',method:'Modelled',r:[6,1],img:'maze-voice',repo:'mpc-vst-maze',
   l:'Mono voice after the Moog Labyrinth. Thru-zero FM, wavefolder, LP to BP filter.'},
- {n:'DX7',cat:'synth',origin:'port',method:'DSP',r:[7,2],img:'dx7',repo:'mpc-vst-dx7',by:'Dexed',
+ {n:'DX7',cat:'synth',origin:'port',method:'DSP',r:[6,1],img:'dx7',repo:'mpc-vst-dx7',by:'Dexed',
   l:'Six-operator FM that loads DX7 cartridges.'},
 
  {n:'Boris Granular',cat:'effect',origin:'port',method:'DSP',r:[7,3],img:'boris',repo:'mpc-vst-boris',by:'Alessandro Gaiba’s Boris Granular Station, via filliformes’ boris-move',
@@ -838,7 +852,11 @@ const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC s
 const card=p=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';const mk=manKey(p);
   return `<div class="card"><a class="cl" href="${href}" ${ext} aria-label="${p.n}">${fig(p)}</a><div class="cb"><div class="badges"><span class="bd m${p.method==='Circuit-modelled'?' cm':''}">${p.method}</span><span class="bd o-${p.origin}">${ORIGIN[p.origin]}</span></div><h3><a href="${href}" ${ext}>${p.n}</a>${sig(p.r)}</h3><p>${p.l}</p>${p.by?`<p class="credit">Engine: <b>${p.by}</b></p>`:''}<div class="card-links"><a class="go" href="${href}" ${ext}>${(p.slug||p.route)?'Read more →':(p.href?'On GitHub →':'Source on GitHub →')}</a>${mk?`<a class="mbtn" href="#manual-${mk}">Manual</a>`:''}</div></div></div>`};
 const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['sequencer','cSeq'],['tool','cTools']];
-CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(el)el.innerHTML=MPC.filter(p=>p.cat===c).map(card).join('')});
+CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(!el)return;const items=MPC.filter(p=>p.cat===c);const h=HEROES[c];
+  if(!h){el.innerHTML=items.map(card).join('');return}
+  const top=h.map(n=>items.find(p=>p.n===n)).filter(Boolean),rest=items.filter(p=>!top.includes(p));
+  el.innerHTML=top.map(card).join('');
+  if(rest.length)el.insertAdjacentHTML('afterend',`<details class="more"><summary>More ${c==='circuit'?'circuit-modelled plugins':'emulators'} <span class="n">${rest.length}</span></summary><div class="cards">${rest.map(card).join('')}</div></details>`)});
 document.getElementById('cSchwung').innerHTML=SCHWUNG.map(m=>`<a href="${GH(m.repo)}" target="_blank" rel="noopener"><div class="top"><span class="lab">${m.t}</span>${sig(m.r)}</div><h3>${m.n}</h3><p>${m.l}</p><span class="go">On GitHub →</span></a>`).join('');
 const byName=n=>MPC.find(p=>p.n===n);
 document.getElementById('cFeatured').innerHTML=FEATURED.map(byName).filter(Boolean).map(card).join('');
