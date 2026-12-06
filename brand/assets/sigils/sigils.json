@@ -232,5 +232,23 @@
   "file": "pedal-rack",
   "ratio": "1:6",
   "status": "upcoming"
+ },
+ {
+  "name": "SYS-M100",
+  "file": "sys-m100",
+  "ratio": "1:7",
+  "status": "upcoming"
+ },
+ {
+  "name": "SYS-55",
+  "file": "sys-55",
+  "ratio": "2:7",
+  "status": "upcoming"
+ },
+ {
+  "name": "ModularMPC",
+  "file": "modularmpc",
+  "ratio": "3:7",
+  "status": "upcoming"
  }
 ]
