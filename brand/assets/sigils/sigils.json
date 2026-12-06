@@ -210,6 +210,12 @@
   "status": "released"
  },
  {
+  "name": "Jupe-6",
+  "file": "jupe-6",
+  "ratio": "9:5",
+  "status": "released"
+ },
+ {
   "name": "Analog Spice",
   "file": "analog-spice",
   "ratio": "3:5",

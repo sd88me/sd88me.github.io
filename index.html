@@ -759,7 +759,7 @@ details.more>.cards{padding-bottom:.6rem}
 /* ===== EDIT ME: plugins featured on the home page, in order (use the names shown on the cards) ===== */
 const FEATURED=['Profit-5','TR-MPC','Acid','Lucky Dip','Crate Digger','DX7'];
 /* ===== EDIT ME: the three hero cards at the top of a group; the rest go in a "More" drawer ===== */
-const HEROES={circuit:['Mono-101','Acid-303','Model-72'],emulator:['Reverbicon 224','Osirus','Machinemodule']};
+const HEROES={circuit:['Jupe-6','Mono-101','Acid-303'],emulator:['Reverbicon 224','Osirus','Machinemodule']};
 
 (()=>{
 const TAU=Math.PI*2,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,dpr=Math.min(devicePixelRatio||1,2);
@@ -774,6 +774,8 @@ const GH=r=>'https://github.com/sd88me/'+r;
 const MPC=[
  {man:'tr-mpc',n:'TR-MPC',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[7,6],img:'8w8',repo:'mpc-vst-TR-MPC',
   l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit of all 49 voices.'},
+ {slug:'jupe-6',n:'Jupe-6',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[9,5],img:'jupe6',repo:'mpc-vst-jupe6',
+  l:'Six-voice analog polysynth after the Jupiter-6, with the two-section multimode filter solved as a circuit.'},
  {n:'Acid-303',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[3,1],img:'acid303',repo:'mpc-vst-acid303',by:'Lemus, with Robin Whittle’s Devil Fish mods',
   l:'A TB-303 voice solved as a circuit from the service notes, with every Devil Fish mod switchable.'},
  {n:'Mono-101',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[2,1],img:'mono101',repo:'mpc-vst-mono101',by:'Lemus',
@@ -860,7 +862,7 @@ const ORIGINALS=MPC.filter(p=>p.origin==='original'),PORTS=MPC.filter(p=>p.origi
 const ALL=MPC.filter(p=>p.origin!=='openmpc');
 const nA=document.getElementById('nAll');if(nA)nA.textContent=MPC.filter(p=>p.cat!=='tool').length;
 
-const MANUAL_KEYS=new Set(['acid','profit-08','clementine-xt','maze','tr-mpc','euclid','lucky-dip','crate-digger']);
+const MANUAL_KEYS=new Set(['jupe-6','acid','profit-08','clementine-xt','maze','tr-mpc','euclid','lucky-dip','crate-digger']);
 const manKey=p=>{const k=p.man||p.slug;return k&&MANUAL_KEYS.has(k)?k:null};
 const ORIGIN={original:'Original',port:'Port · own skin',openmpc:'Open MPC'};
 const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC screen" width="960" height="471" loading="lazy"></figure>`:`<figure class="sigfig">${sig(p.r,1.4)}</figure>`;
@@ -938,7 +940,16 @@ P['reverbicon-224']={n:'Reverbicon 224',r:[5,4],tag:'Port · own skin',kind:'Eff
  notes:['You supply the five v4.4 ROM images from a 224 you own. They go in <span class="mono">Content/ROMs/</span> and are recognised by checksum.','The firmware boots in under a second on a Live III. Until then, audio passes through.'],
  credit:'Built on <a class="link" href="https://github.com/joelanders/reflecticon-224" target="_blank" rel="noopener">reflecticon-224</a> by Joe Landers, the reference it’s built and tested against, including the front-panel recipe and analog filter data. Not affiliated with Lexicon or Harman. AGPL-3.0.'};
 
-const ORDER=['profit-08','clementine-xt','maze','acid','lucky-dip','crate-digger','reverbicon-224'];
+P['jupe-6']={n:'Jupe-6',r:[9,5],tag:'Original · circuit-modelled',kind:'Instrument',plat:'MPC Live III and Force',repo:'mpc-vst-jupe6',
+ lead:'Six analog voices, modelled from the circuit. After the Jupiter-6.',
+ imgs:[['jupe6','The Perform page'],['jupe6-vco','The VCO page'],['jupe6-vcf','The VCF page']],
+ what:['Jupe-6 models the voice of the Roland Jupiter-6 from its service notes: two CEM3340 oscillators, a BA662 mixer, the two-section IR3109 multimode filter and a CEM3360 amplifier. The filter is solved as a circuit, sample by sample.',
+       'It has been checked against a circuit simulation, not against a real instrument. Where the documents give no value, it is marked as assumed in the repository’s circuit notes.'],
+ feats:[['Oscillators','Two per voice: triangle, saw, pulse, square or noise, hard sync both ways, cross modulation'],['Filter','24 dB lowpass, bandpass and highpass'],['Modulation','Two envelopes with key follow, LFO-1 with delay, PWM, LFO-2 on a trigger button and the mod wheel'],['Play','Solo, unison, solo unison and two poly modes, hold, arpeggio, portamento and glissando'],['Sounds','40 factory presets in ten folders. Save your own with an on-screen keyboard'],['Screen','A native MPC skin laid out from the panel, with Q-Links on every page']],
+ notes:['Six voices are heavy on a Force and other 32-bit units. Leave Quality on Auto, which runs Eco there. Heavy resonant sweeps can still peak.','The preset browser features need MPC OS 3.11.','At maximum resonance the self-oscillation can exceed full scale.','The screenshots are renders of the skin.'],
+ credit:'An independent project, not affiliated with or endorsed by Roland. The IR3109 device equations and solving method follow <a class="link" href="https://github.com/lemus-dev/lemus" target="_blank" rel="noopener">Lemus</a>’s circuit models. AGPL-3.0.'};
+
+const ORDER=['jupe-6','profit-08','clementine-xt','maze','acid','lucky-dip','crate-digger','reverbicon-224'];
 function renderPage(slug){const p=P[slug];const i=ORDER.indexOf(slug);const next=P[ORDER[(i+1)%ORDER.length]];const nextSlug=ORDER[(i+1)%ORDER.length];
   const hero=p.imgs?`<div class="device"><img src="img/${p.imgs[0][0]}.webp" alt="${p.n}: ${p.imgs[0][1]}" width="960" height="471"></div><p class="device-cap lab">${p.imgs[0][1]}</p>`:`<div class="device sigfig" style="border-radius:0">${sig(p.r,1.2)}</div><p class="device-cap lab">Sigil ${p.r.join(':')} · screenshots coming</p>`;
   const gal=p.imgs&&p.imgs.length>1?`<div class="gallery">${p.imgs.slice(1).map(([f,c])=>`<figure><img src="img/${f}.webp" alt="${p.n}: ${c}" width="960" height="471" loading="lazy"><figcaption class="lab">${c}</figcaption></figure>`).join('')}</div>`:'';
@@ -1070,7 +1081,20 @@ Object.assign(MANUALS,{
   ]},
 });
 
-const MAN_LIST=[['acid','Acid'],['profit-08','Profit-08','mpc-vst-profit8'],['clementine-xt','Clementine-XT','mpc-vst-clementineXT'],['maze','Maze','mpc-vst-maze'],['tr-mpc','TR-MPC','mpc-vst-TR-MPC'],['euclid','Euclid','mpc-vst-euclid'],['lucky-dip','Lucky Dip','mpc-vst-luckydip'],['crate-digger','Crate Digger','mpc-vst-cratedigger']];
+Object.assign(MANUALS,{
+ 'jupe-6':{n:'Jupe-6',r:[9,5],ver:'1.0',plugin:'jupe-6',intro:'A six-voice analog polysynth modelled from the Jupiter-6’s circuit. Three screens: Perform, VCO and VCF, with the sound controls laid out as on the panel.',
+  sections:[
+   ['Setting up',OL([`<strong>Install.</strong> ${INSTALL}`,'<strong>Add Jupe-6</strong> to an instrument track from the plugin browser, under External Plugins.','<strong>Pick a sound</strong> from the PRESET menu: 40 factory sounds in ten folders, plus your own.','<strong>Check Quality.</strong> It starts on Auto: HQ on 64-bit MPCs, Eco on 32-bit ones such as a Force.'])],
+   ['The pages',T([['Perform','Volume, glide, arpeggio, assign modes and hold, unison detune, bender, LFO-2, master tune and quality.'],['VCO','LFO-1, VCO modulation, pulse width and PWM, cross mod, both oscillators and the mixer.'],['VCF','The filter, the VCA, and the two envelopes.']])+'<p>Save, Delete and the preset name are in the header of every page. The Q-Links follow the page you are on.</p>'],
+   ['Oscillators',T([['VCO-1','Range 32′ to 2′. Waveform buttons: triangle, saw, pulse, square.'],['VCO-2','Range, a fine Tune of ±50 cents, and triangle, saw, pulse or noise.'],['Sync','1→2 and 2→1: each oscillator can hard-sync the other.'],['Cross mod','Manual sets how much VCO-2 modulates VCO-1’s pitch, Env-1 adds to it.'],['PW / PWM','Pulse width, and its modulation from Env-1 or LFO-1.'],['VCO Mod','LFO-1 and Env-1 to pitch, aimed at VCO-1, VCO-2 or both.'],['Mix','Balance between the two oscillators.']])],
+   ['Filter and amplifier',T([['Mode','LPF is a 24 dB lowpass. HPF is a highpass. Both together make a bandpass.'],['Freq, Res','Cutoff and resonance. At maximum resonance the filter self-oscillates and can exceed full scale.'],['Env, LFO, Kybd','How far an envelope, LFO-1 and the keyboard move the cutoff. Env picks Env-1 or Env-2.'],['VCA','Env-2 Level and LFO amount. Env-2 shapes the volume.'],['Env-1, Env-2','Attack, decay, sustain, release and key follow. Env-1 has a polarity switch.']])],
+   ['Playing',T([['Solo','One voice, last note.'],['Unison','One key plays all six voices, two keys three each, three keys two each, then one each. Unison Detune spreads them. With Solo also lit, it plays one note on all six.'],['Poly-1','Voices are taken in turn, each next free one after the last, so releases overlap.'],['Poly-2','A key returns to the free voice that last played it, otherwise the lowest free one.'],['Hold','Keeps notes sounding.'],['Glide','Portamento or glissando, with a Time slider.'],['Arpeggio','Up and Down, a range of 1 to 4 octaves, and a rate that runs free or locks to the MPC tempo from 1/4 to 1/32.'],['Bender','A lever with VCO and VCF amounts, set to VCO-1, VCO-2 or both. It springs back to the middle when you let go. Wide widens the VCO bend to about 3½ octaves.'],['LFO-2','The trigger button works while you hold it. Rate and Rise set its speed and fade-in, and VCO and VCF set how far it moves each. The mod wheel plays the same LFO-2.']])],
+   ['Presets',`<p>The PRESET menu lists Init, the factory sounds and your own. <strong>Save</strong> opens an on-screen keyboard: type a name and press Save. <strong>Delete</strong> removes the preset you saved last. To remove others, use the MPC’s own browser. A preset saves every sound control but Quality and Volume.</p><p>A newly saved preset shows in the PRESET menu the next time the plugin is loaded. The load browser shows it at once. The preset browser features need MPC OS 3.11.</p>`],
+   ['CPU and quality',`<p>Six sustained voices are demanding. HQ runs the voices at twice the host rate, Eco at the host rate. On a Force, leave Quality on Auto (Eco): six-voice HQ is more than one core can do, and heavy resonant sweeps can still peak over a block, even in Eco. The README has the measured table.</p>`],
+   ['Good to know',`<p>The engine has been checked against a circuit simulation, not against a real instrument, and some values are assumed. The repository’s <span class="mono">docs/circuit.md</span> lists which. The screenshots on this site are renders of the skin.</p>`],
+  ]},
+});
+const MAN_LIST=[['jupe-6','Jupe-6','mpc-vst-jupe6'],['acid','Acid'],['profit-08','Profit-08','mpc-vst-profit8'],['clementine-xt','Clementine-XT','mpc-vst-clementineXT'],['maze','Maze','mpc-vst-maze'],['tr-mpc','TR-MPC','mpc-vst-TR-MPC'],['euclid','Euclid','mpc-vst-euclid'],['lucky-dip','Lucky Dip','mpc-vst-luckydip'],['crate-digger','Crate Digger','mpc-vst-cratedigger']];
 const sigOf=n=>{const p=[...ORIGINALS,...PORTS].find(x=>x.n===n||x.n.startsWith(n));return p?p.r:[1,1]};
 function renderManuals(){document.getElementById('manRoot').innerHTML=`
   <nav class="crumbs lab"><a href="#software">Audio Software</a><span>/</span><span style="color:var(--ink)">Manuals</span></nav>
