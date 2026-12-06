@@ -1100,11 +1100,21 @@ function renderManuals(){document.getElementById('manRoot').innerHTML=`
   <nav class="crumbs lab"><a href="#software">Audio Software</a><span>/</span><span style="color:var(--ink)">Manuals</span></nav>
   <section class="sec" style="padding-top:2rem"><div class="sec-h"><h2 class="cond">Manuals</h2><p>How to set up and get the most out of each plugin. More are on the way; until then each links to its README.</p></div>
   <div class="man-list">${MAN_LIST.map(([k,n,repo])=>MANUALS[k]?`<a href="#manual-${k}">${sig(sigOf(n))}<span><b>${n}</b><span class="d">Version ${MANUALS[k].ver} · setup, every page, tips</span></span><span class="go">Read →</span></a>`:`<a href="${GH(repo)}#readme" target="_blank" rel="noopener">${sig(sigOf(n))}<span><b>${n}</b><span class="d">Manual coming · README on GitHub for now</span></span><span class="go">README →</span></a>`).join('')}</div></section>`;document.title='Manuals · SD88ME'}
+const MAN_IMGS={'jupe-6':[['jupe6','The Perform page'],['jupe6-vco','The VCO page'],['jupe6-vcf','The VCF page'],['jupe6-kb','The preset naming keyboard']],
+ acid:[['acid','Sequence A'],['acid-mod','The two LFOs']],
+ 'profit-08':[['profit8','The Program page'],['profit8-seq','The sequencer']],
+ 'clementine-xt':[['clementine','The Global page'],['clementine-wave','The Wave page']],
+ maze:[['maze-voice','Maze Voice'],['maze-seq','Maze Sequencer']],
+ 'tr-mpc':[['8w8','8W8 Rhythm Composer'],['trmpc-slots','The 16-slot rack']],
+ euclid:[['euclid','The Lanes page'],['euclid-all','The All page']],
+ 'lucky-dip':[['luckydip','The pads'],['luckydip-settings','Settings']],
+ 'crate-digger':[['cratedigger','The sampler look'],['cratedigger-deck','The deck look']]};
+const manShots=k=>{const l=MAN_IMGS[k];return l?`<div class="gallery" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));margin:0 0 1rem">${l.map(([f,c])=>`<figure><img src="img/${f}.webp" alt="${MANUALS[k].n}: ${c}" width="960" height="471" loading="lazy"><figcaption class="lab">${c}</figcaption></figure>`).join('')}</div>`:''};
 function renderManual(k){const m=MANUALS[k];const id=i=>'m-'+k+'-'+i;
   document.getElementById('manRoot').innerHTML=`
   <nav class="crumbs lab"><a href="#software">Audio Software</a><span>/</span><a href="#manuals">Manuals</a><span>/</span><span style="color:var(--ink)">${m.n}</span></nav>
   <section class="f-hero" style="grid-template-columns:1fr"><div><p class="lab">Manual · version ${m.ver}</p><h1 class="cond">${m.n}${sig(m.r,2)}</h1><p class="lead">${m.intro}</p><div class="btns">${m.plugin?`<a class="btn" href="#${m.plugin}">Plugin page</a>`:`<a class="btn" href="${GH(m.repo)}" target="_blank" rel="noopener">Source and releases</a>`}</div></div></section>
-  <div class="man"><aside class="toc">${m.sections.map((s,i)=>`<button data-mjump="${id(i)}">${s[0]}</button>`).join('')}</aside><div>${m.sections.map((s,i)=>`<h2 class="cond" id="${id(i)}">${s[0]}</h2>${s[1]}`).join('')}</div></div>`;
+  <div class="man"><aside class="toc">${m.sections.map((s,i)=>`<button data-mjump="${id(i)}">${s[0]}</button>`).join('')}</aside><div>${manShots(k)}${m.sections.map((s,i)=>`<h2 class="cond" id="${id(i)}">${s[0]}</h2>${s[1]}`).join('')}</div></div>`;
   document.querySelectorAll('[data-mjump]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.mjump).scrollIntoView({behavior:reduce?'auto':'smooth'})));
   document.title=m.n+' manual · SD88ME'}
 
