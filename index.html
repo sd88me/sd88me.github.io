@@ -495,7 +495,7 @@ details.more>.cards{padding-bottom:.6rem}
     <section class="sec" id="mpc-plugins">
       <div class="sec-h"><h2 class="cond">MPC plugins</h2><p>Install from the Open MPC Plugin Manager, or drop them on a drive (MPC OS 3.10.1 and up). Every port runs with its own MPC skin, made here.</p></div>
       <nav class="jump" id="jump" aria-label="Plugin groups">
-        <a href="#g-circuit" data-n="circuit">Circuit Modelled<span class="n"></span></a><a href="#g-emulator" data-n="emulator">Emulators<span class="n"></span></a><a href="#g-synth" data-n="synth">Synths<span class="n"></span></a><a href="#g-effect" data-n="effect">Effects<span class="n"></span></a><a href="#g-sequencer" data-n="sequencer">Sequencers<span class="n"></span></a><a href="#mpc-tools" data-n="tool">Tools<span class="n"></span></a>
+        <a href="#g-circuit" data-n="circuit">Circuit Modelled<span class="n"></span></a><a href="#g-emulator" data-n="emulator">Emulators<span class="n"></span></a><a href="#g-synth" data-n="synth">Synths<span class="n"></span></a><a href="#g-effect" data-n="effect">Effects<span class="n"></span></a><a href="#analog-pedals" data-n="pedal">Pedal Series<span class="n"></span></a><a href="#g-sequencer" data-n="sequencer">Sequencers<span class="n"></span></a><a href="#mpc-tools" data-n="tool">Tools<span class="n"></span></a>
       </nav>
       <div class="subhead" id="g-circuit"><h3>Circuit Modelled</h3><p>Every part of the original circuit, simulated. Originals and ports.</p></div>
       <div class="explain">
@@ -518,6 +518,8 @@ details.more>.cards{padding-bottom:.6rem}
       <div class="cards c4" id="cSynth"></div>
       <div class="subhead" id="g-effect"><h3>Effects</h3><p>Inserts for the MPC’s own effect slots.</p></div>
       <div class="cards" id="cFx"></div>
+      <div class="subhead" id="analog-pedals"><h3>Analog Pedal Series</h3><p>Classic analog effects pedals, each modelled part by part from its schematic. Distortion, overdrive, delay, phaser, chorus and more, with Q-Links, factory presets and your own. Inserts for the MPC’s effect slots.</p></div>
+      <div class="cards" id="cPedal"></div>
       <div class="subhead" id="g-sequencer"><h3>Sequencers</h3><p>MIDI generators that write with you and play other tracks.</p></div>
       <div class="cards" id="cSeq"></div>
       <div class="subhead" id="mpc-tools"><h3>Tools</h3><p>For when there’s too much of everything. Samples, records, plugins.</p></div>
@@ -825,6 +827,25 @@ const MPC=[
  {n:'DX7',cat:'synth',origin:'port',method:'DSP',r:[7,5],img:'dx7',repo:'mpc-vst-dx7',by:'Dexed',
   l:'Six-operator FM that loads DX7 cartridges.'},
 
+ {n:'Analog Delay BBD-104',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[1,8],img:'bbd104',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#analog-delay-bbd-104',
+  l:'Bucket-brigade delay after the Moog MF-104: two 8192-stage chips, compander, tap tempo and sync.'},
+ {n:'Lowpass Filter LPF-101',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[1,9],img:'lpf101',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#lowpass-filter-lpf-101',
+  l:'Transistor-ladder lowpass after the Moog MF-101, with an envelope follower.'},
+ {n:'Phaser PHS-103',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[2,9],img:'phs103',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#phaser-phs-103',
+  l:'Six or twelve OTA stages after the Moog MF-103, with tempo-synced LFO.'},
+ {n:'Filter Array MRF-105',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[3,8],img:'mrf105',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#filter-array-mrf-105',
+  l:'Eight resonant bandpass filters after the Moog MuRF, with animation patterns.'},
+ {n:'Sync Oscillator FRQ-107',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[4,7],img:'frq107',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#sync-oscillator-frq-107',
+  l:'A VCO hard-synced and frequency-modulated by your playing, after the Moog FreqBox.'},
+ {n:'Chorus Flanger CFX-108',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[4,9],img:'cfx108',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#chorus-flanger-cfx-108',
+  l:'Bucket-brigade chorus and flanger after the Moog Cluster Flux.'},
+ {n:'Distortion GNAW-308',cat:'pedal',origin:'port',by:'Lemus’s RAT model',method:'Circuit-modelled',r:[5,6],img:'gnaw308',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#distortion-gnaw-308',
+  l:'The 1984 ProCo RAT: LM308 op amp, clipping diodes, filter network and JFET buffer.'},
+ {n:'Overdrive TS808',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[5,7],img:'ts808',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#overdrive-ts808',
+  l:'The 1979 Tube Screamer, solved from a traced schematic and checked against a circuit simulation.'},
+ {n:'Distortion DST-1',cat:'pedal',origin:'original',method:'Circuit-modelled',r:[5,8],img:'dst1',repo:'mpc-vst-pedalrack',href:'https://github.com/sd88me/mpc-vst-pedalrack#distortion-dst-1',
+  l:'The 1978 Boss DS-1: booster, op-amp gain stage, silicon clipping and dual-path tone.'},
+
  {n:'Boris Granular',cat:'effect',origin:'port',method:'DSP',r:[8,5],img:'boris',repo:'mpc-vst-boris',by:'Alessandro Gaiba’s Boris Granular Station, via filliformes’ boris-move',
   l:'Up to 24 grains over a 10-second buffer, synced to the MPC, with freeze.'},
  {n:'Airwindows',cat:'effect',origin:'port',method:'DSP',r:[1,1],img:'airwindows',repo:'mpc-vst-airwindows',by:'Chris Johnson’s Airwindows',
@@ -868,7 +889,7 @@ const ORIGIN={original:'Original',port:'Port · own skin',openmpc:'Open MPC'};
 const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC screen" width="960" height="471" loading="lazy"></figure>`:`<figure class="sigfig">${sig(p.r,1.4)}</figure>`;
 const card=p=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';const mk=manKey(p);
   return `<div class="card"><a class="cl" href="${href}" ${ext} aria-label="${p.n}">${fig(p)}</a><div class="cb"><div class="badges"><span class="bd m${p.method==='Circuit-modelled'?' cm':''}">${p.method}</span><span class="bd o-${p.origin}">${ORIGIN[p.origin]}</span></div><h3><a href="${href}" ${ext}>${p.n}</a>${sig(p.r)}</h3><p>${p.l}</p>${p.by?`<p class="credit">Engine: <b>${p.by}</b></p>`:''}<div class="card-links"><a class="go" href="${href}" ${ext}>${(p.slug||p.route)?'Read more →':(p.href?'On GitHub →':'Source on GitHub →')}</a>${mk?`<a class="mbtn" href="#manual-${mk}">Manual</a>`:''}</div></div></div>`};
-const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['sequencer','cSeq'],['tool','cTools']];
+const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['pedal','cPedal'],['sequencer','cSeq'],['tool','cTools']];
 CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(!el)return;const items=MPC.filter(p=>p.cat===c);const h=HEROES[c];
   if(!h){el.innerHTML=items.map(card).join('');return}
   const top=h.map(n=>items.find(p=>p.n===n)).filter(Boolean),rest=items.filter(p=>!top.includes(p));
