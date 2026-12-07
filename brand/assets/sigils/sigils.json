@@ -304,5 +304,11 @@
   "file": "dst-1",
   "ratio": "5:8",
   "status": "released"
+ },
+ {
+  "name": "Analog Pedal Series",
+  "file": "analog-pedal-series",
+  "ratio": "5:9",
+  "status": "released"
  }
 ]
