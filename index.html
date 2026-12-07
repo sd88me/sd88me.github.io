@@ -776,6 +776,8 @@ const MPC=[
   l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit of all 49 voices.'},
  {slug:'jupe-6',n:'Jupe-6',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[9,5],img:'jupe6',repo:'mpc-vst-jupe6',
   l:'Six-voice analog polysynth after the Jupiter-6, with the two-section multimode filter solved as a circuit.'},
+ {slug:'weasel-208',n:'Weasel-208',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[7,8],img:'weasel208',repo:'mpc-vst-weasel208',
+  l:'A west coast voice after the Buchla 208, patched with cables on the screen. Beta.'},
  {n:'Acid-303',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[3,1],img:'acid303',repo:'mpc-vst-acid303',by:'Lemus, with Robin Whittle’s Devil Fish mods',
   l:'A TB-303 voice solved as a circuit from the service notes, with every Devil Fish mod switchable.'},
  {n:'Mono-101',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[2,1],img:'mono101',repo:'mpc-vst-mono101',by:'Lemus',
@@ -883,7 +885,7 @@ const ORIGINALS=MPC.filter(p=>p.origin==='original'),PORTS=MPC.filter(p=>p.origi
 const ALL=MPC.filter(p=>p.origin!=='openmpc');
 const nA=document.getElementById('nAll');if(nA)nA.textContent=MPC.filter(p=>p.cat!=='tool'&&p.cat!=='pedal').length;
 
-const MANUAL_KEYS=new Set(['jupe-6','acid','profit-08','clementine-xt','maze','tr-mpc','euclid','lucky-dip','crate-digger']);
+const MANUAL_KEYS=new Set(['weasel-208','jupe-6','acid','profit-08','clementine-xt','maze','tr-mpc','euclid','lucky-dip','crate-digger']);
 const manKey=p=>{const k=p.man||p.slug;return k&&MANUAL_KEYS.has(k)?k:null};
 const ORIGIN={original:'Original',port:'Port · own skin',openmpc:'Open MPC'};
 const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC screen" width="960" height="471" loading="lazy"></figure>`:`<figure class="sigfig">${sig(p.r,1.4)}</figure>`;
@@ -970,7 +972,17 @@ P['jupe-6']={n:'Jupe-6',r:[9,5],tag:'Original · circuit-modelled',kind:'Instrum
  notes:['Six voices are heavy on a Force and other 32-bit units. Leave Quality on Auto, which runs Eco there. Heavy resonant sweeps can still peak.','The preset browser features need MPC OS 3.11.','At maximum resonance the self-oscillation can exceed full scale.','The screenshots are renders of the skin.'],
  credit:'An independent project, not affiliated with or endorsed by Roland. The IR3109 device equations and solving method follow <a class="link" href="https://github.com/lemus-dev/lemus" target="_blank" rel="noopener">Lemus</a>’s circuit models. AGPL-3.0.'};
 
-const ORDER=['jupe-6','profit-08','clementine-xt','maze','acid','lucky-dip','crate-digger','reverbicon-224'];
+P['weasel-208']={n:'Weasel-208',r:[7,8],tag:'Original · circuit-modelled',kind:'Instrument',plat:'MPC Live III',repo:'mpc-vst-weasel208',noInstall:true,
+ lead:'A west coast voice you patch with your finger. After the Buchla 208.',
+ imgs:[['weasel208','The sequencer, envelope and pulser'],['weasel208-osc','The oscillator, gate and output'],['weasel208-patch','Patch mode'],['weasel208-settings','Settings and presets']],
+ what:['Weasel-208 models the sound source of the Music Easel from its 1973 and 1974 service drawings: a complex oscillator with its timbre wavefolder, a modulation oscillator, and a dual lopass gate. Around them sit a five-step sequencer, an envelope, a pulser and a random voltage source.',
+       'The panel scrolls across the screen and the banana jacks sit along it. Drag from one jack to another and a cable stays there as a pair of numbered plugs.',
+       'It has not been compared with a real 208. Where the drawings give no value, the repository’s circuit notes mark it as assumed.'],
+ feats:[['Oscillators','Complex oscillator with wavefolding, and a modulation oscillator for FM, AM and balanced modulation'],['Gate','Two lopass gates with lowpass, combination and amplifier modes'],['Voltages','Sequencer, envelope, pulser, random source, inverter, pressure and portamento'],['Patching','Drag or tap between jacks. A patch mode shows every cable over the dimmed panel'],['Sounds','Patch charts from the 1974 manual and new programs. Save your own with an on-screen keyboard'],['Screen','A native MPC skin rendered in 3D, in two layouts: one scrolling panel, or four pages']],
+ notes:['This is a beta with no download yet. It builds from source with Akai’s MPC Plugin SDK.','Tried on an MPC Live III only. It uses about 5% of one fast core there.','Monophonic, as the original is.','There is no audio input, so the preamplifier and envelope detector are left out.'],
+ credit:'An independent project, not affiliated with or endorsed by Buchla. AGPL-3.0.'};
+
+const ORDER=['weasel-208','jupe-6','profit-08','clementine-xt','maze','acid','lucky-dip','crate-digger','reverbicon-224'];
 function renderPage(slug){const p=P[slug];const i=ORDER.indexOf(slug);const next=P[ORDER[(i+1)%ORDER.length]];const nextSlug=ORDER[(i+1)%ORDER.length];
   const hero=p.imgs?`<div class="device"><img src="img/${p.imgs[0][0]}.webp" alt="${p.n}: ${p.imgs[0][1]}" width="960" height="471"></div><p class="device-cap lab">${p.imgs[0][1]}</p>`:`<div class="device sigfig" style="border-radius:0">${sig(p.r,1.2)}</div><p class="device-cap lab">Sigil ${p.r.join(':')} · screenshots coming</p>`;
   const gal=p.imgs&&p.imgs.length>1?`<div class="gallery">${p.imgs.slice(1).map(([f,c])=>`<figure><img src="img/${f}.webp" alt="${p.n}: ${c}" width="960" height="471" loading="lazy"><figcaption class="lab">${c}</figcaption></figure>`).join('')}</div>`:'';
@@ -978,7 +990,7 @@ function renderPage(slug){const p=P[slug];const i=ORDER.indexOf(slug);const next
   <nav class="crumbs lab" aria-label="Breadcrumb"><a href="#software">Audio Software</a><span>/</span><a href="#${p.sec?'mpc-tools':'mpc-plugins'}">${p.sec||'MPC plugins'}</a><span>/</span><span style="color:var(--ink)">${p.n}</span></nav>
   <section class="f-hero"><div><p class="lab">${p.kind} · ${p.tag}</p><h1 class="cond">${p.n}${sig(p.r,2)}</h1><p class="lead">${p.lead}</p>
     <div class="chips">${(()=>{const m=MPC.find(x=>x.slug===slug||x.route===slug);return m?`<span class="chip${m.method==='Circuit-modelled'?' a':''}">${m.method}</span><span class="chip${m.origin==='original'?' o':''}">${ORIGIN[m.origin]}</span>`:''})()}<span class="chip">${p.plat}</span><span class="chip">Free · open source</span></div>
-    <div class="btns"><a class="btn p" href="https://open-mpc.github.io/install.html" target="_blank" rel="noopener">Install →</a><a class="btn" href="${GH(p.repo)}" target="_blank" rel="noopener">Source and releases</a>${MANUALS[slug]?`<a class="btn" href="#manual-${slug}">Manual</a>`:''}</div></div>
+    <div class="btns">${p.noInstall?'':'<a class="btn p" href="https://open-mpc.github.io/install.html" target="_blank" rel="noopener">Install →</a>'}<a class="btn" href="${GH(p.repo)}" target="_blank" rel="noopener">Source and releases</a>${MANUALS[slug]?`<a class="btn" href="#manual-${slug}">Manual</a>`:''}</div></div>
     <div>${hero}</div></section>
   <section class="p-sec"><div><p class="lab">What it is</p><h2 class="cond">${p.n}</h2></div><div class="measure">${p.what.map(x=>`<p>${x}</p>`).join('')}${p.extra||''}${gal}</div></section>
   <section class="p-sec"><div><p class="lab">On board</p><h2 class="cond">What you get</h2></div><ul class="flist">${p.feats.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul></section>
@@ -1040,6 +1052,16 @@ const T=(rows)=>`<div class="tbl"><table class="specs"><tbody>${rows.map(([a,b])
 const OL=(items)=>`<ol>${items.map(x=>`<li>${x}</li>`).join('')}</ol>`;
 const INSTALL='Install it from the Open MPC Plugin Manager, or copy its <span class="mono">sd88me - VST - …</span> folder into <span class="mono">VST2 Plugins</span> on a drive the MPC can see (MPC OS 3.10.1 and up), then restart.';
 Object.assign(MANUALS,{
+ 'weasel-208':{n:'Weasel-208',r:[7,8],ver:'0.1 beta',plugin:'weasel-208',intro:'A monophonic west coast synth after the Buchla 208. This manual covers the one-panel layout, Beta 2.',
+  sections:[
+   ['Setting up',OL(['<strong>Build it.</strong> There is no download yet. Follow the README in the repository.','<strong>Install.</strong> Copy the <span class="mono">sd88me - VST - Weasel-208 Beta 2</span> folder into <span class="mono">VST2 Plugins</span> on a drive the MPC can see, then restart.','<strong>Add it</strong> to a plugin track and hold a pad. The first program has one cable, from the envelope to gate A.'])],
+   ['Getting around',`<p>The names along the top are the panel’s sections, with the ones on screen framed. Tap a name or an arrow to move, or swipe bare panel.</p>`+T([['Panel','Every control and jack.'],['Perform','Pressure source, the keyboard’s preset voltages, and when the pulser runs.'],['Settings','Patching method, cable colours, pull all, and the preset list.']])],
+   ['Patching',`<p>Signals leave from coloured jacks and arrive at black ones. Control inputs sit under the slider that sets how much gets through.</p>`+T([['Make a cable','Drag from one jack to another, or tap one and then the other. Rings show where it can go.'],['Move or pull','Drag the plug out of a black jack. Drop it on bare panel to remove it.'],['Across the panel','Hold the plug in the yellow strip at a side and the panel scrolls.'],['Patch mode','Shows every cable and locks the controls. Tap bare panel to go back to playing.']])],
+   ['The voice',T([['Complex oscillator','Pitch, waveshape and timbre. Timbre drives the wavefolder.'],['Modulation oscillator','FM, AM or balanced modulation of the complex oscillator, set by Index.'],['Dual lopass gate','Each gate is a lowpass filter, an amplifier or both. In combination mode a short envelope gives the classic pluck.'],['Output','Channel A and B levels, spring reverb and output level.']])],
+   ['Control voltages',T([['Sequencer','Up to five steps, each with its own level and pulse switch.'],['Envelope','Attack, duration and decay. Sustained or transient.'],['Pulser','A repeating ramp, free or synced to the MPC.'],['Random','Four voltages, a new set on each trigger.'],['Inverter','Turns a voltage upside down.']])],
+   ['Playing and saving',`<p>Pressure comes from pad aftertouch, velocity or the mod wheel. With the oscillator’s keyboard switch in and Pitch at the bottom it plays at concert pitch. Save with the button at the top, or from Settings, where you can also load, rename and delete.</p>`],
+   ['Tips',`<p><strong>Patch the envelope to Timbre</strong> for a sound that opens as it plays. <strong>Patch the random source to Pitch</strong> and set the pulser to self for a line that writes itself.</p>`]
+  ]},
  'profit-08':{n:'Profit-08',r:[8,7],ver:'2.0',plugin:'profit-08',intro:'An eight-voice, two-layer analog-style synth that plays the way a Prophet ’08 does.',
   sections:[
    ['Setting up',OL([`<strong>Install.</strong> ${INSTALL}`,'<strong>Add Profit-08</strong> to a track from the plugin browser and play it from pads, keys or a clip.','<strong>Add sounds.</strong> On first load the plugin makes a <span class="mono">Preset_Banks</span> folder inside its own folder. Put program or bank <span class="mono">.syx</span> dumps there. Sequential’s free factory banks work as they are.'])+`<p>Quality defaults to High 2× on 64-bit MPCs and Eco 1× on older ones.</p>`],
@@ -1116,13 +1138,14 @@ Object.assign(MANUALS,{
    ['Good to know',`<p>The engine has been checked against a circuit simulation, not against a real instrument, and some values are assumed. The repository’s <span class="mono">docs/circuit.md</span> lists which. The screenshots on this site are renders of the skin.</p>`],
   ]},
 });
-const MAN_LIST=[['jupe-6','Jupe-6','mpc-vst-jupe6'],['acid','Acid'],['profit-08','Profit-08','mpc-vst-profit8'],['clementine-xt','Clementine-XT','mpc-vst-clementineXT'],['maze','Maze','mpc-vst-maze'],['tr-mpc','TR-MPC','mpc-vst-TR-MPC'],['euclid','Euclid','mpc-vst-euclid'],['lucky-dip','Lucky Dip','mpc-vst-luckydip'],['crate-digger','Crate Digger','mpc-vst-cratedigger']];
+const MAN_LIST=[['weasel-208','Weasel-208','mpc-vst-weasel208'],['jupe-6','Jupe-6','mpc-vst-jupe6'],['acid','Acid'],['profit-08','Profit-08','mpc-vst-profit8'],['clementine-xt','Clementine-XT','mpc-vst-clementineXT'],['maze','Maze','mpc-vst-maze'],['tr-mpc','TR-MPC','mpc-vst-TR-MPC'],['euclid','Euclid','mpc-vst-euclid'],['lucky-dip','Lucky Dip','mpc-vst-luckydip'],['crate-digger','Crate Digger','mpc-vst-cratedigger']];
 const sigOf=n=>{const p=[...ORIGINALS,...PORTS].find(x=>x.n===n||x.n.startsWith(n));return p?p.r:[1,1]};
 function renderManuals(){document.getElementById('manRoot').innerHTML=`
   <nav class="crumbs lab"><a href="#software">Audio Software</a><span>/</span><span style="color:var(--ink)">Manuals</span></nav>
   <section class="sec" style="padding-top:2rem"><div class="sec-h"><h2 class="cond">Manuals</h2><p>How to set up and get the most out of each plugin. More are on the way; until then each links to its README.</p></div>
   <div class="man-list">${MAN_LIST.map(([k,n,repo])=>MANUALS[k]?`<a href="#manual-${k}">${sig(sigOf(n))}<span><b>${n}</b><span class="d">Version ${MANUALS[k].ver} · setup, every page, tips</span></span><span class="go">Read →</span></a>`:`<a href="${GH(repo)}#readme" target="_blank" rel="noopener">${sig(sigOf(n))}<span><b>${n}</b><span class="d">Manual coming · README on GitHub for now</span></span><span class="go">README →</span></a>`).join('')}</div></section>`;document.title='Manuals · SD88ME'}
-const MAN_IMGS={'jupe-6':[['jupe6','The Perform page'],['jupe6-vco','The VCO page'],['jupe6-vcf','The VCF page'],['jupe6-kb','The preset naming keyboard']],
+const MAN_IMGS={'weasel-208':[['weasel208','The panel'],['weasel208-osc','Oscillator and gate'],['weasel208-patch','Patch mode'],['weasel208-settings','Settings']],
+ 'jupe-6':[['jupe6','The Perform page'],['jupe6-vco','The VCO page'],['jupe6-vcf','The VCF page'],['jupe6-kb','The preset naming keyboard']],
  acid:[['acid','Sequence A'],['acid-mod','The two LFOs']],
  'profit-08':[['profit8','The Program page'],['profit8-seq','The sequencer']],
  'clementine-xt':[['clementine','The Global page'],['clementine-wave','The Wave page']],

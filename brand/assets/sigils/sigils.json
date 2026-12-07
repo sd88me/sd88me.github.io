@@ -310,5 +310,11 @@
   "file": "analog-pedal-series",
   "ratio": "5:9",
   "status": "released"
+ },
+ {
+  "name": "Weasel-208",
+  "file": "weasel-208",
+  "ratio": "7:8",
+  "status": "released"
  }
 ]
