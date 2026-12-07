@@ -495,7 +495,7 @@ details.more>.cards{padding-bottom:.6rem}
     <section class="sec" id="mpc-plugins">
       <div class="sec-h"><h2 class="cond">MPC plugins</h2><p>Install from the Open MPC Plugin Manager, or drop them on a drive (MPC OS 3.10.1 and up). Every port runs with its own MPC skin, made here.</p></div>
       <nav class="jump" id="jump" aria-label="Plugin groups">
-        <a href="#g-circuit" data-n="circuit">Circuit Modelled<span class="n"></span></a><a href="#g-emulator" data-n="emulator">Emulators<span class="n"></span></a><a href="#g-synth" data-n="synth">Synths<span class="n"></span></a><a href="#g-effect" data-n="effect">Effects<span class="n"></span></a><a href="#analog-pedals" data-n="pedal">Pedal Series<span class="n"></span></a><a href="#g-sequencer" data-n="sequencer">Sequencers<span class="n"></span></a><a href="#mpc-tools" data-n="tool">Tools<span class="n"></span></a>
+        <a href="#g-circuit" data-n="circuit">Circuit Modelled<span class="n"></span></a><a href="#g-emulator" data-n="emulator">Emulators<span class="n"></span></a><a href="#g-synth" data-n="synth">Synths<span class="n"></span></a><a href="#g-effect" data-n="effect">Effects<span class="n"></span></a><a href="#g-sequencer" data-n="sequencer">Sequencers<span class="n"></span></a><a href="#mpc-tools" data-n="tool">Tools<span class="n"></span></a>
       </nav>
       <div class="subhead" id="g-circuit"><h3>Circuit Modelled</h3><p>Every part of the original circuit, simulated. Originals and ports.</p></div>
       <div class="explain">
@@ -518,8 +518,6 @@ details.more>.cards{padding-bottom:.6rem}
       <div class="cards c4" id="cSynth"></div>
       <div class="subhead" id="g-effect"><h3>Effects</h3><p>Inserts for the MPC’s own effect slots.</p></div>
       <div class="cards" id="cFx"></div>
-      <div class="subhead" id="analog-pedals"><h3>Analog Pedal Series</h3><p>Classic analog effects pedals, each modelled part by part from its schematic. Distortion, overdrive, delay, phaser, chorus and more, with Q-Links, factory presets and your own. Inserts for the MPC’s effect slots.</p></div>
-      <div class="cards" id="cPedal"></div>
       <div class="subhead" id="g-sequencer"><h3>Sequencers</h3><p>MIDI generators that write with you and play other tracks.</p></div>
       <div class="cards" id="cSeq"></div>
       <div class="subhead" id="mpc-tools"><h3>Tools</h3><p>For when there’s too much of everything. Samples, records, plugins.</p></div>
@@ -847,7 +845,7 @@ const MPC=[
   l:'The 1978 Boss DS-1: booster, op-amp gain stage, silicon clipping and dual-path tone.'},
 
  {n:'Analog Pedal Series',cat:'effect',origin:'original',method:'Collection',r:[5,9],img:'pedal-series',repo:'mpc-vst-pedalrack',route:'analog-pedals',
-  l:'Nine analog pedals modelled from their schematics: delay, phaser, chorus, filters, overdrive and distortion. See them all below.'},
+  l:'Nine analog pedals modelled from their schematics: delay, phaser, chorus, filters, overdrive and distortion. Open the collection.'},
  {n:'Boris Granular',cat:'effect',origin:'port',method:'DSP',r:[8,5],img:'boris',repo:'mpc-vst-boris',by:'Alessandro Gaiba’s Boris Granular Station, via filliformes’ boris-move',
   l:'Up to 24 grains over a 10-second buffer, synced to the MPC, with freeze.'},
  {n:'Airwindows',cat:'effect',origin:'port',method:'DSP',r:[1,1],img:'airwindows',repo:'mpc-vst-airwindows',by:'Chris Johnson’s Airwindows',
@@ -883,7 +881,7 @@ const SCHWUNG=[
 ];
 const ORIGINALS=MPC.filter(p=>p.origin==='original'),PORTS=MPC.filter(p=>p.origin==='port');
 const ALL=MPC.filter(p=>p.origin!=='openmpc');
-const nA=document.getElementById('nAll');if(nA)nA.textContent=MPC.filter(p=>p.cat!=='tool').length;
+const nA=document.getElementById('nAll');if(nA)nA.textContent=MPC.filter(p=>p.cat!=='tool'&&p.cat!=='pedal').length;
 
 const MANUAL_KEYS=new Set(['jupe-6','acid','profit-08','clementine-xt','maze','tr-mpc','euclid','lucky-dip','crate-digger']);
 const manKey=p=>{const k=p.man||p.slug;return k&&MANUAL_KEYS.has(k)?k:null};
@@ -891,7 +889,7 @@ const ORIGIN={original:'Original',port:'Port · own skin',openmpc:'Open MPC'};
 const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC screen" width="960" height="471" loading="lazy"></figure>`:`<figure class="sigfig">${sig(p.r,1.4)}</figure>`;
 const card=p=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';const mk=manKey(p);
   return `<div class="card"><a class="cl" href="${href}" ${ext} aria-label="${p.n}">${fig(p)}</a><div class="cb"><div class="badges"><span class="bd m${p.method==='Circuit-modelled'?' cm':''}">${p.method}</span><span class="bd o-${p.origin}">${ORIGIN[p.origin]}</span></div><h3><a href="${href}" ${ext}>${p.n}</a>${sig(p.r)}</h3><p>${p.l}</p>${p.by?`<p class="credit">Engine: <b>${p.by}</b></p>`:''}<div class="card-links"><a class="go" href="${href}" ${ext}>${(p.slug||p.route)?'Read more →':(p.href?'On GitHub →':'Source on GitHub →')}</a>${mk?`<a class="mbtn" href="#manual-${mk}">Manual</a>`:''}</div></div></div>`};
-const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['pedal','cPedal'],['sequencer','cSeq'],['tool','cTools']];
+const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['sequencer','cSeq'],['tool','cTools']];
 CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(!el)return;const items=MPC.filter(p=>p.cat===c);const h=HEROES[c];
   if(!h){el.innerHTML=items.map(card).join('');return}
   const top=h.map(n=>items.find(p=>p.n===n)).filter(Boolean),rest=items.filter(p=>!top.includes(p));
@@ -1172,9 +1170,23 @@ for(let k=0;k<300;k++)step();
 let vis=true;new IntersectionObserver(es=>es.forEach(e=>vis=e.isIntersecting)).observe(cv);
 (function loop(t){if(vis&&!document.hidden&&!document.querySelector('[data-view="home"]').hidden){if(!reduce){for(let k=0;k<4;k++)step()}draw(reduce?0:t)}requestAnimationFrame(loop)})(0);
 
+
+/* the Analog Pedal Series collection page */
+function renderCollection(){const items=MPC.filter(p=>p.cat==='pedal'),me=MPC.find(p=>p.route==='analog-pedals');
+  document.getElementById('pageRoot').innerHTML=`
+  <nav class="crumbs lab" aria-label="Breadcrumb"><a href="#software">Audio Software</a><span>/</span><a href="#mpc-plugins">MPC plugins</a><span>/</span><span style="color:var(--ink)">Analog Pedal Series</span></nav>
+  <section class="f-hero"><div><p class="lab">Collection · effects</p><h1 class="cond">Analog Pedal Series${sig(me.r,2)}</h1><p class="lead">Classic analog effects pedals, each modelled part by part from its schematic.</p>
+    <div class="chips"><span class="chip a">Circuit-modelled</span><span class="chip">${items.length} pedals</span><span class="chip">MPC Live III and other MPCs</span><span class="chip">Free · open source</span></div>
+    <div class="btns"><a class="btn p" href="https://open-mpc.github.io/install.html" target="_blank" rel="noopener">Install →</a><a class="btn" href="${GH('mpc-vst-pedalrack')}" target="_blank" rel="noopener">Source and releases</a></div></div>
+    <div><div class="device"><img src="img/${me.img}.webp" alt="The nine pedals' screens" width="960" height="471"></div></div></section>
+  <section class="p-sec"><div><p class="lab">What it is</p><h2 class="cond">Nine pedals</h2></div><div class="measure"><p>Delay, filters, phaser, chorus, overdrive and two distortions, as insert effects for the MPC. Every analog stage is built from its real parts and solved sample by sample, with a native MPC screen, Q-Links, factory presets and your own presets.</p></div></section>
+  <section class="p-sec"><div><p class="lab">The pedals</p><h2 class="cond">Pick one</h2></div><div class="cards" style="grid-column:1/-1">${items.map(card).join('')}</div></section>
+  <nav class="pn" aria-label="More plugins"><a href="#mpc-plugins"><span class="lab">← Back to</span><b>MPC plugins</b></a></nav>`;
+  document.title='Analog Pedal Series · SD88ME'}
+
 /* ---------------- router ---------------- */
 function route(){const h=location.hash.slice(1);let v='home';
-  if(P[h]){v='plugin';renderPage(h)}else if(h==='manuals'){v='manuals';renderManuals()}else if(h.startsWith('manual-')&&MANUALS[h.slice(7)]){v='manuals';renderManual(h.slice(7))}else if(h==='brand')v='brand';else document.title='SD88ME';
+  if(h==='analog-pedals'){v='plugin';renderCollection()}else if(P[h]){v='plugin';renderPage(h)}else if(h==='manuals'){v='manuals';renderManuals()}else if(h.startsWith('manual-')&&MANUALS[h.slice(7)]){v='manuals';renderManual(h.slice(7))}else if(h==='brand')v='brand';else document.title='SD88ME';
   document.querySelectorAll('[data-view]').forEach(m=>m.hidden=m.dataset.view!==v);
   if(v!=='home')scrollTo(0,0);else if(h){const el=document.getElementById(h);if(el)requestAnimationFrame(()=>el.scrollIntoView())}}
 addEventListener('hashchange',route);route();
