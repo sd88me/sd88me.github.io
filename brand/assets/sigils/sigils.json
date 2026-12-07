@@ -250,5 +250,59 @@
   "file": "modularmpc",
   "ratio": "3:7",
   "status": "upcoming"
+ },
+ {
+  "name": "Analog Delay BBD-104",
+  "file": "bbd-104",
+  "ratio": "1:8",
+  "status": "released"
+ },
+ {
+  "name": "Lowpass Filter LPF-101",
+  "file": "lpf-101",
+  "ratio": "1:9",
+  "status": "released"
+ },
+ {
+  "name": "Phaser PHS-103",
+  "file": "phs-103",
+  "ratio": "2:9",
+  "status": "released"
+ },
+ {
+  "name": "Filter Array MRF-105",
+  "file": "mrf-105",
+  "ratio": "3:8",
+  "status": "released"
+ },
+ {
+  "name": "Sync Oscillator FRQ-107",
+  "file": "frq-107",
+  "ratio": "4:7",
+  "status": "released"
+ },
+ {
+  "name": "Chorus Flanger CFX-108",
+  "file": "cfx-108",
+  "ratio": "4:9",
+  "status": "released"
+ },
+ {
+  "name": "Distortion GNAW-308",
+  "file": "gnaw-308",
+  "ratio": "5:6",
+  "status": "released"
+ },
+ {
+  "name": "Overdrive TS808",
+  "file": "ts808",
+  "ratio": "5:7",
+  "status": "released"
+ },
+ {
+  "name": "Distortion DST-1",
+  "file": "dst-1",
+  "ratio": "5:8",
+  "status": "released"
  }
 ]
