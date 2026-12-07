@@ -316,5 +316,11 @@
   "file": "weasel-208",
   "ratio": "7:8",
   "status": "released"
+ },
+ {
+  "name": "Jade",
+  "file": "jade",
+  "ratio": "8:9",
+  "status": "released"
  }
 ]
