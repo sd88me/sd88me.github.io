@@ -513,7 +513,7 @@ details.more>.cards{padding-bottom:.6rem}
       </div>
       <div class="cards" id="cCircuit"></div>
       <div class="subhead" id="g-emulator"><h3>Emulators</h3><p>The original firmware on emulated chips, with a native MPC screen. You supply the ROM from hardware you own.</p></div>
-      <div class="cards" id="cEmu"></div>
+      <div class="cards c4" id="cEmu"></div>
       <div class="subhead" id="g-synth"><h3>Synths</h3><p>New engines modelled on classic synths, and open-source favourites.</p></div>
       <div class="cards c4" id="cSynth"></div>
       <div class="subhead" id="g-effect"><h3>Effects</h3><p>Inserts for the MPC’s own effect slots.</p></div>
@@ -759,7 +759,7 @@ details.more>.cards{padding-bottom:.6rem}
 /* ===== EDIT ME: plugins featured on the home page, in order (use the names shown on the cards) ===== */
 const FEATURED=['Profit-5','TR-MPC','Acid','Lucky Dip','Crate Digger','DX7'];
 /* ===== EDIT ME: the three hero cards at the top of a group; the rest go in a "More" drawer ===== */
-const HEROES={circuit:['Jupe-6','Mono-101','Acid-303'],emulator:['Reverbicon 224','Osirus','Machinemodule']};
+const HEROES={circuit:['Jupe-6','Mono-101','Acid-303'],emulator:['Reverbicon 224','Osirus','Machinemodule','Jade']};
 
 (()=>{
 const TAU=Math.PI*2,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,dpr=Math.min(devicePixelRatio||1,2);
@@ -776,7 +776,7 @@ const MPC=[
   l:'606, 808, CR-78 and 909 kits (6W6, 8W8, CW-78, 9W9) and a 16-slot kit of all 49 voices.'},
  {slug:'jupe-6',n:'Jupe-6',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[9,5],img:'jupe6',repo:'mpc-vst-jupe6',
   l:'Six-voice analog polysynth after the Jupiter-6, with the two-section multimode filter solved as a circuit.'},
- {slug:'weasel-208',n:'Weasel-208',cat:'circuit',origin:'original',method:'Circuit-modelled',r:[7,8],img:'weasel208',repo:'mpc-vst-weasel208',
+ {slug:'weasel-208',n:'Weasel-208',cat:'circuit',also:'synth',origin:'original',method:'Circuit-modelled',r:[7,8],img:'weasel208',repo:'mpc-vst-weasel208',
   l:'A west coast voice after the Buchla 208, patched with cables on the screen. Beta.'},
  {n:'Acid-303',cat:'circuit',origin:'port',method:'Circuit-modelled',r:[3,1],img:'acid303',repo:'mpc-vst-acid303',by:'Lemus, with Robin Whittle’s Devil Fish mods',
   l:'A TB-303 voice solved as a circuit from the service notes, with every Devil Fish mod switchable.'},
@@ -894,7 +894,7 @@ const fig=p=>p.img?`<figure><img src="img/${p.img}.webp" alt="${p.n} on an MPC s
 const card=p=>{const href=p.slug?'#'+p.slug:(p.route?'#'+p.route:(p.href||GH(p.repo)));const ext=(p.slug||p.route)?'':'target="_blank" rel="noopener"';const mk=manKey(p);
   return `<div class="card"><a class="cl" href="${href}" ${ext} aria-label="${p.n}">${fig(p)}</a><div class="cb"><div class="badges"><span class="bd m${p.method==='Circuit-modelled'?' cm':''}">${p.method}</span><span class="bd o-${p.origin}">${ORIGIN[p.origin]}</span></div><h3><a href="${href}" ${ext}>${p.n}</a>${sig(p.r)}</h3><p>${p.l}</p>${p.by?`<p class="credit">Engine: <b>${p.by}</b></p>`:''}<div class="card-links"><a class="go" href="${href}" ${ext}>${(p.slug||p.route)?'Read more →':(p.href?'On GitHub →':'Source on GitHub →')}</a>${mk?`<a class="mbtn" href="#manual-${mk}">Manual</a>`:''}</div></div></div>`};
 const CATS=[['circuit','cCircuit'],['emulator','cEmu'],['synth','cSynth'],['effect','cFx'],['sequencer','cSeq'],['tool','cTools']];
-CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(!el)return;const items=MPC.filter(p=>p.cat===c);const h=HEROES[c];
+CATS.forEach(([c,id])=>{const el=document.getElementById(id);if(!el)return;const items=MPC.filter(p=>p.cat===c||p.also===c);const h=HEROES[c];
   if(!h){el.innerHTML=items.map(card).join('');return}
   const top=h.map(n=>items.find(p=>p.n===n)).filter(Boolean),rest=items.filter(p=>!top.includes(p));
   el.innerHTML=top.map(card).join('');
@@ -903,7 +903,7 @@ document.getElementById('cSchwung').innerHTML=SCHWUNG.map(m=>`<a href="${GH(m.re
 const byName=n=>MPC.find(p=>p.n===n);
 document.getElementById('cFeatured').innerHTML=FEATURED.map(byName).filter(Boolean).map(card).join('');
 const band=ALL.map(p=>`<div class="band-item">${sig(p.r)}<span>${p.n}</span></div>`).join('');document.getElementById('band').innerHTML=band+band;
-document.querySelectorAll('#jump [data-n]').forEach(a=>a.querySelector('.n').textContent=MPC.filter(p=>p.cat===a.dataset.n).length);
+document.querySelectorAll('#jump [data-n]').forEach(a=>a.querySelector('.n').textContent=MPC.filter(p=>p.cat===a.dataset.n||p.also===a.dataset.n).length);
 
 /* ---------------- feature pages ---------------- */
 const P={};
