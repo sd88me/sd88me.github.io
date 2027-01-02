@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2027-01-02T18:29:30Z",
+ "generated": "2027-01-02T19:53:11Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -117,7 +117,7 @@
      "notes": "Refined detection and oversampling reduce foldback during compression. The delay is 39 samples.\r\n\r\nAliasing-Free \u00b7 ISO/85 at 44.1 kHz. 4:1 to 20:1 at a \u221218 dB threshold and \u221212 dBFS input. ALL also cleared the separate stress test.\r\n\r\nThe full ZIP includes the user guide. The SDK ZIP is for Open MPC. Both contain the same plugin and artwork.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -224,7 +224,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-19",
-   "downloads": 352
+   "downloads": 353
   },
   {
    "id": "cristobaldion-436c-comp",
@@ -322,7 +322,7 @@
      "notes": "The detector and tube stages now run with improved filtering to reduce foldback in Clean and Dirty. The delay is 39 samples.\r\n\r\nAliasing-Free \u00b7 ISO/85 at 44.1 kHz. Clean and Dirty at threshold settings 8, 10, 12 and 16 with \u221212 dBFS input.\r\n\r\nThe full ZIP includes the user guide. The SDK ZIP is for Open MPC. Both contain the same plugin and artwork.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 48,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -433,7 +433,132 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-15",
-   "downloads": 389
+   "downloads": 393
+  },
+  {
+   "id": "angel-dust",
+   "name": "ANGEL DUST",
+   "author": "Underdog",
+   "repo": "onlydee90s/angel-dust",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Free parallel air exciter: MID AIR and HIGH AIR bands with soft saturation, relative LINK with a hard boundary stop, TRIM, live AIR BANDS curve and 8 presets.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/onlydee90s/angel-dust/v1.1.1/angel-dust-1.1.1-actual-render.png",
+   "homepage": "https://github.com/onlydee90s/angel-dust",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "exciter",
+    "air",
+    "brighten",
+    "saturation"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.1",
+     "size": 1769448,
+     "defer": true,
+     "sha256": "ce95dd201f46795b82e6cc38d8db99ba760c9b58932a063d3e4c335c18db491f",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "angel-dust",
+      "name": "ANGEL DUST",
+      "version": "1.1.1",
+      "kind": "effect",
+      "uid": "55536b79",
+      "manufacturer": "Underdog",
+      "layout": "portable",
+      "so": "VST/angel-dust-arm32.so",
+      "skin": "Underdog - VST - ANGEL DUST",
+      "folder": "portable/Underdog - VST - ANGEL DUST",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "ANGEL DUST 1.1.1: dynamic air exciter for MPC standalone. MID AIR and HIGH AIR parallel bands, TRIM, relative LINK with a hard boundary stop, live air meters.",
+      "requires": "",
+      "source_repo": "onlydee90s/angel-dust",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "ce95dd201f46795b82e6cc38d8db99ba760c9b58932a063d3e4c335c18db491f",
+       "size": 1769448,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/angel-dust-1.1.1-989464466-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "0bacfe2c20b4a7ce003ab566feddfcd3996458950916e7640ca77d6ed205e586",
+       "size": 1775644,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/angel-dust-1.1.1-989464466-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/onlydee90s/angel-dust/releases/download/v1.1.1/angel-dust-1.1.1-mpc-sdk.zip",
+       "size": 1845395,
+       "sha256": "b06060331352215d08b68db0ba24c3ed462258ae106d82e50b7f248e8fd05586"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/angel-dust-1.1.1-989464466-mpc-armv7.zip",
+     "date": "2027-01-02",
+     "channel": "stable",
+     "notes": "ANGEL DUST FREE 1.1.1 for Akai MPC Standalone (Open MPC). Download angel-dust-1.1.1-mpc-sdk.zip and install it from the Open MPC catalog, or unpack it manually.",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/knob112.png is 22860 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/knob124.png is 22860 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Underdog - VST - ANGEL DUST"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.1",
+   "latest_beta": null,
+   "updated": "2027-01-02",
+   "added": "2027-01-02",
+   "downloads": 0
   },
   {
    "id": "cristobaldion-apex",
@@ -1385,7 +1510,7 @@
      "notes": "Add two voices to a sample or synth line. Build harmonies, stack octaves or add a subtle detune. Explore Ring and Phase modulation with 14 presets and Q-Link controls.\n\nTested on Akai Force and MPC One Gen 2 with firmware 3.11.0 on 31 December 2026.\n\nDownload the SDK ZIP below, unzip it and copy the complete plugin folder into VST2 Plugins on your drive. Closed-source freeware by FMooP.",
      "yanked": false,
      "warnings": [],
-     "downloads": 44,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1424,7 +1549,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2027-01-01",
-   "downloads": 44
+   "downloads": 45
   },
   {
    "id": "dust-brass",
@@ -1772,7 +1897,7 @@
      "notes": "# FMooP FLAGSHIP-1 v1.0.1045\n\nPlay seven synthesis engines from one panel. Try the plucked **String Bloom**, the evolving **Swarm Pad** or the percussive **Phase Keys**. FLAGSHIP-1 includes 14 factory programs and 12 touch pages with Q-Link control.\n\n**Download:** `FLAGSHIP-1-1.0.1045-mpc-sdk.zip` (ARM32 + ARM64). Extract the complete `FMooP - VST - FLAGSHIP-1` folder into `VST2 Plugins` on your storage device. Back up any previous installation first. Do not use GitHub's source archives.\n\n**Requirements:** Standalone system software 3.10.1 or later with External Plugin Support.\n\n**Tested by FMooP on 2 January 2027:** Akai Force (ARM32) and MPC One Gen2 (ARM64), both on firmware 3.11.0.\n\n**Checks:** Strict SDK 1.2 validation and OpenMPC conversion checks passed for ARMv7 and AArch64. Automated tests are not device certification.\n\n**SHA-256:** `a0fb211e0934a5395bedcefc0b5b23bfe5081cb71cd138708d6753b671d39fa5`\n\n[Installation and support](https://github.com/Fmoop/FLAGSHIP-1#installation) \u00b7 [Device reports](https://github.com/Fmoop/FLAGSHIP-1/blob/main/tested.json) \u00b7 [Freeware license](https://github.com/Fmoop/FLAGSHIP-1/blob/main/LICENSE)\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 1,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1811,7 +1936,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2027-01-02",
-   "downloads": 1
+   "downloads": 7
   },
   {
    "id": "fluch-segen",
@@ -1909,7 +2034,7 @@
      "notes": "FLUCH&SEGEN brings 18 engines and 54 factory presets to a single standalone instrument. Start with a tempo-gated supersaw, explore additive drones and modeled strings, or build a layered sound with a sub oscillator and a formant voice.\n\nTRANCE, DRONE and DEMO each offer 32 named patterns. Small Q-Link movements accumulate between choices. The pattern name stays beside the control, leaving the engine description visible.\n\n**Install:** Download `FLUCH-SEGEN-1.0.1012-mpc-sdk.zip` for both ARM32 and ARM64. Extract once and copy the complete plugin folder to `VST2 Plugins` at the drive root. [Installation and migration notes](https://github.com/Fmoop/FLUCH-SEGEN/blob/v1.0.1012/README.md). Back up projects and check any previous DRONE or DEMO automation on shared view 167.\n\nFreeware, closed source. MPC OS 3.10.1+ with external plugin support. FMooP confirmed that B1012 passed hardware tests on Akai Force and Akai MPC One Gen 2, both on firmware 3.11.0 on 2 January 2027. [Device reports](https://github.com/Fmoop/FLUCH-SEGEN/blob/v1.0.1012/tested.json) and [validation and checksums](https://github.com/Fmoop/FLUCH-SEGEN/blob/v1.0.1012/release-info.json).\n\nSHA-256: `7a11ecdb3c89760ea009e266098cc9df26f6cba8e7e73f6bea605af733564114`\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 1,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1948,7 +2073,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2027-01-02",
-   "downloads": 1
+   "downloads": 10
   },
   {
    "id": "fmoopiverse",
@@ -2044,7 +2169,7 @@
      "notes": "FMooPiverse by **FMooP** pairs \u00dcBEL&GEMEIN or WAHN&SINN with MewdyFX or CreaturesX8. This free, closed-source instrument includes 89 factory programs and eight context-sensitive Q-Links.\n\n## Hardware status\n\nFMooP confirmed both hardware tests for B1038. [Read the updated README](https://github.com/Fmoop/FMooPiverse/blob/a862c53a2ff8818beba0306d32375c10a38e61b7/README.md#hardware-status) or [download README.md](https://github.com/Fmoop/FMooPiverse/releases/download/v1.0.1038/README.md). This update supersedes the pending status in the original source archives.\n\n| Device | Binary | Tested firmware | Test date | Result |\n| --- | --- | --- | --- | --- |\n| Akai Force | ARM32 | 3.11.0 | 2027-01-01 | Passed |\n| MPC One Gen2 | ARM64 | 3.11.0 | 2027-01-01 | Passed |\n\n[Catalog test records](https://github.com/Fmoop/FMooPiverse/blob/a204fd4b192562b44d8c38c1b0b6394d80b899bb/tested.json)\n\n![FMooPiverse B1038, \u00dcBEL&GEMEIN on MAIN](https://raw.githubusercontent.com/Fmoop/FMooPiverse/v1.0.1038/fmoopiverse.png)\n\n## Changes since B1035\n\n- Play the updated \u00dcBEL&GEMEIN B1038 and WAHN&SINN B1015 directly from miniature versions of their editors on MAIN. [View the WAHN&SINN panel](https://github.com/Fmoop/FMooPiverse/blob/v1.0.1038/fmoopiverse-wahn-sinn.png).\n- The hardware-only package removes unused controls, shares 255 duplicate graphics and compresses images losslessly. No MPC Desktop binaries or layouts are included.\n- Program change 32 (zero-based) now selects Floating Fifth instead of Soft Pulse. A complete saved Soft Pulse state restores its stored values. Back up projects before upgrading.\n\n## Installation\n\nUse the **FMooPiverse-1.0.1038-mpc-sdk.zip** asset, not the source archives. Replace the entire old folder with the extracted `FMooP - VST - FMooPiverse` folder in `VST2 Plugins` at the root of your SD card or USB drive. Enable External Plugin Support and start with an empty project. [Installation, rollback and licenses](https://github.com/Fmoop/FMooPiverse/blob/a862c53a2ff8818beba0306d32375c10a38e61b7/README.md#install-101038).\n\n## Validation\n\nMPC SDK 1.2 strict validation and OpenMPC package checks passed for both architectures. The Linux host passed 19 checks on each of five runs. Compared with B1037, 1,093,632 audio samples and 58 UI renders matched exactly. In a separate Linux timing test, the host missed 13 block deadlines during concurrent graphics compression and none across 22,784 isolated blocks.\n\n[Release metadata](https://github.com/Fmoop/FMooPiverse/blob/a204fd4b192562b44d8c38c1b0b6394d80b899bb/release.json) \u00b7 [Device test status](https://github.com/Fmoop/FMooPiverse/blob/a204fd4b192562b44d8c38c1b0b6394d80b899bb/hardware-tests.json) \u00b7 [Report an issue](https://github.com/Fmoop/FMooPiverse/issues)\n\nSDK ZIP: 44,045,760 bytes. SHA-256: `f6ffff84d3b185d7c739e25ef23f2b689d5ab77b16630893700d34a48f8ea019`\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2269,7 +2394,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-29",
-   "downloads": 158
+   "downloads": 162
   },
   {
    "id": "cristobaldion-fusion",
@@ -2492,7 +2617,7 @@
      "notes": "G-Force 384 v1.3.1 reduces aliasing on bright transients and gives the gain-reduction needle 41 positions. It now catches short hits in roughly 20 ms windows. Try it on a drum bus at 4:1 with a 10 ms attack and Auto release.\n\nAt 44.1 kHz the plugin adds 43 samples (0.975 ms). Estimated MPC X CPU is 4.97% at defaults in the simulator. In the pushed ISO/85 test the strongest measured alias stayed 11.7 dB below the hearing threshold.\n\n**Manual installation** \u2014 Download g-force-384-1.3.1-mpc.zip for the plugin and illustrated guide. The SDK ZIP is for Open MPC. Both include ARM32 and ARM64.\n\nBack up projects and replace the entire old plugin folder. Use the MPC insert switch for bypass. Check older projects that used the former ABOUT power switch or its automation.\n\n[Product page](https://www.cristobaldion.com/g-force-384-a-measured-bus-compressor-for-the-mpc-free/)\n\nFreeware by Chris (Cristobal) Dion. Provided AS IS without warranty.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2685,7 +2810,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-15",
-   "downloads": 616
+   "downloads": 618
   },
   {
    "id": "cristobaldion-gamma-specter-equalizer",
@@ -2905,7 +3030,7 @@
      "notes": "Both tube engines now run at eight times the sample rate. The delay is 41 samples.\r\n\r\nAliasing-Free \u00b7 ISO/85 at 44.1 kHz. Beauty and Beast at +6, +12, +18 and +24 dB drive with \u221212 dBFS input. The +30 dB stress test at \u22126 dBFS exceeded the reference.\r\n\r\nThe full ZIP includes the user guide. The SDK ZIP is for Open MPC. Both contain the same plugin and artwork.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 51,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3015,7 +3140,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-15",
-   "downloads": 390
+   "downloads": 394
   },
   {
    "id": "cristobaldion-lofi-to-hifi-beat-tape",
@@ -3318,7 +3443,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3582,7 +3707,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 168
+   "downloads": 171
   },
   {
    "id": "lw-badaboom",
@@ -3680,7 +3805,7 @@
      "warnings": [
       "Plugin Skins/knob_depth.png is 19200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 27,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4039,7 +4164,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 210
+   "downloads": 213
   },
   {
    "id": "lw-330",
@@ -4134,7 +4259,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 28,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4323,7 +4448,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 138
+   "downloads": 142
   },
   {
    "id": "lw-bs2",
@@ -4420,7 +4545,7 @@
      "warnings": [
       "Plugin Skins/knob_huge.png is 22018 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 26,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4613,7 +4738,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 139
+   "downloads": 143
   },
   {
    "id": "lw-chill",
@@ -4712,7 +4837,7 @@
       "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 30,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4994,7 +5119,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 448
+   "downloads": 452
   },
   {
    "id": "lw-comb",
@@ -5089,7 +5214,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5278,7 +5403,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 358
+   "downloads": 362
   },
   {
    "id": "lw-duophase",
@@ -5372,7 +5497,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 28,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5561,7 +5686,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 358
+   "downloads": 361
   },
   {
    "id": "lw-jodl",
@@ -5656,7 +5781,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5926,7 +6051,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 167
+   "downloads": 170
   },
   {
    "id": "lw-master",
@@ -6025,7 +6150,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 42,
+     "downloads": 50,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6388,7 +6513,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 676
+   "downloads": 684
   },
   {
    "id": "lw-master1",
@@ -6487,7 +6612,7 @@
       "Plugin Skins/m_grg.png is 16400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_loud.png is 29200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 32,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6684,7 +6809,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 413
+   "downloads": 419
   },
   {
    "id": "lw-raum",
@@ -6779,7 +6904,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 34,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6968,7 +7093,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 398
+   "downloads": 402
   },
   {
    "id": "lw-rig",
@@ -7064,7 +7189,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 30,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7253,7 +7378,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 335
+   "downloads": 340
   },
   {
    "id": "lw-stripe500",
@@ -7348,7 +7473,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7537,7 +7662,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 384
+   "downloads": 388
   },
   {
    "id": "lw-vdm",
@@ -7632,7 +7757,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 27,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7821,7 +7946,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 134
+   "downloads": 137
   },
   {
    "id": "lw102",
@@ -7917,7 +8042,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 38,
+     "downloads": 43,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8187,7 +8312,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 563
+   "downloads": 568
   },
   {
    "id": "lw1580",
@@ -8282,7 +8407,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8552,7 +8677,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 470
+   "downloads": 474
   },
   {
    "id": "lw16",
@@ -8646,7 +8771,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 31,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8916,7 +9041,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 513
+   "downloads": 516
   },
   {
    "id": "lw160",
@@ -9013,7 +9138,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 32,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9289,7 +9414,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 533
+   "downloads": 537
   },
   {
    "id": "lw201",
@@ -9383,7 +9508,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 37,
+     "downloads": 42,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9570,7 +9695,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 428
+   "downloads": 433
   },
   {
    "id": "lw22",
@@ -9664,7 +9789,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 21,
+     "downloads": 23,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9934,7 +10059,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 157
+   "downloads": 159
   },
   {
    "id": "lw250",
@@ -10030,7 +10155,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 28,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10300,7 +10425,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 543
+   "downloads": 547
   },
   {
    "id": "lw2a",
@@ -10395,7 +10520,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 31,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10665,7 +10790,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 565
+   "downloads": 570
   },
   {
    "id": "lw3005",
@@ -10759,7 +10884,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 32,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10946,7 +11071,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 352
+   "downloads": 357
   },
   {
    "id": "lw336",
@@ -11042,7 +11167,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 31,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11231,7 +11356,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 358
+   "downloads": 362
   },
   {
    "id": "lw45",
@@ -11327,7 +11452,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 33,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11516,7 +11641,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 364
+   "downloads": 368
   },
   {
    "id": "lw4k",
@@ -11611,7 +11736,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 31,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11881,7 +12006,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 484
+   "downloads": 488
   },
   {
    "id": "lw670",
@@ -11982,7 +12107,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 30,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12267,7 +12392,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 480
+   "downloads": 485
   },
   {
    "id": "lw73",
@@ -12365,7 +12490,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 17220 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 30,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12641,7 +12766,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 493
+   "downloads": 498
   },
   {
    "id": "lw808od",
@@ -12736,7 +12861,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13006,7 +13131,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 436
+   "downloads": 438
   },
   {
    "id": "lw960",
@@ -13102,7 +13227,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 31916 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 29,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13461,7 +13586,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 562
+   "downloads": 566
   },
   {
    "id": "lw9k",
@@ -13557,7 +13682,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 25,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13827,7 +13952,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 468
+   "downloads": 473
   },
   {
    "id": "lwbass",
@@ -13923,7 +14048,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 26,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14199,7 +14324,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 357
+   "downloads": 360
   },
   {
    "id": "lwbe",
@@ -14294,7 +14419,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 22,
+     "downloads": 24,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14564,7 +14689,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 299
+   "downloads": 301
   },
   {
    "id": "lwdeck",
@@ -14661,7 +14786,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14852,7 +14977,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 153
+   "downloads": 156
   },
   {
    "id": "lwds",
@@ -14948,7 +15073,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 25,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -15218,7 +15343,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 407
+   "downloads": 411
   },
   {
    "id": "lwfat",
@@ -15315,7 +15440,7 @@
      "warnings": [
       "Plugin Skins/knob_dial.png is 30856 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 27,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -15508,7 +15633,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 326
+   "downloads": 330
   },
   {
    "id": "lwm5",
@@ -15605,7 +15730,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17690 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 25,
+     "downloads": 28,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -15881,7 +16006,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 397
+   "downloads": 400
   },
   {
    "id": "lwmb",
@@ -15976,7 +16101,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -16165,7 +16290,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 314
+   "downloads": 319
   },
   {
    "id": "lwmtr",
@@ -16259,7 +16384,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -16529,7 +16654,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 402
+   "downloads": 408
   },
   {
    "id": "lwp1a",
@@ -16625,7 +16750,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 25,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -16895,7 +17020,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 406
+   "downloads": 411
   },
   {
    "id": "lwplx",
@@ -16990,7 +17115,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 25,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17260,7 +17385,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 297
+   "downloads": 299
   },
   {
    "id": "lwq",
@@ -17354,7 +17479,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 33,
+     "downloads": 40,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17705,7 +17830,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 687
+   "downloads": 694
   },
   {
    "id": "lwrb",
@@ -17803,7 +17928,7 @@
       "Plugin Skins/fader.png is 29484 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/knob_freq.png is 20250 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 22,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17998,7 +18123,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 309
+   "downloads": 313
   },
   {
    "id": "lwrect",
@@ -18095,7 +18220,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 17080 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 23,
+     "downloads": 25,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -18371,7 +18496,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 292
+   "downloads": 294
   },
   {
    "id": "lwsub",
@@ -18468,7 +18593,7 @@
      "warnings": [
       "Plugin Skins/knob_core.png is 16800 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 24,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -18661,7 +18786,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 129
+   "downloads": 132
   },
   {
    "id": "mewdyfx",
@@ -19460,7 +19585,7 @@
      "notes": "The revised peak detector reduces high-frequency artifacts during limiting. Both True Peak settings retain the 68-sample delay.\r\n\r\nAliasing-Free \u00b7 ISO/85 at 44.1 kHz. 2, 3, 6 and 10 dB above threshold at \u22126 dBFS input with True Peak on and off.\r\n\r\nThe full ZIP includes the user guide. The SDK ZIP is for Open MPC. Both contain the same plugin and artwork.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 42,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -19816,7 +19941,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-15",
-   "downloads": 897
+   "downloads": 901
   },
   {
    "id": "cristobaldion-mpl-x",
@@ -19913,7 +20038,7 @@
      "notes": "MPL-X 1.0.4 reduces CPU use on the MPC X. One instance at factory defaults measured 5.17% in the MPC X simulator at 44.1 kHz with 128-frame blocks. Heavy limiting and transient shaping can use more CPU. The update was tested on an MPC X.\n\nThe limiter retains 44 samples of delay (0.998 ms at 44.1 kHz) and 4\u00d7 peak shaping. Measured aliases stayed below the ISO/85 reference in the default and driven tests. The panel now includes the Low CPU badge.\n\n[Download MPL-X 1.0.4 with the illustrated user guide](https://github.com/cristobaldion/mpl-x-mpc/releases/download/v1.0.4/mpl-x-1.0.4-mpc.zip). The separate SDK ZIP is for Open MPC.\n\nFreeware for personal and commercial music production. Distributed AS IS without warranty. See LICENSE.txt for terms and credits.",
      "yanked": false,
      "warnings": [],
-     "downloads": 19,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -20098,7 +20223,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-29",
-   "downloads": 120
+   "downloads": 123
   },
   {
    "id": "pitch-thief",
@@ -20190,7 +20315,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Underdog - VST - PITCH THIEF', it holds ['INSTALL.txt', 'Underdog - VST - PITCH THIEF']"
      ],
-     "downloads": 42,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -20217,7 +20342,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2027-01-01",
-   "downloads": 49
+   "downloads": 51
   },
   {
    "id": "rheezo-drums",
@@ -20353,7 +20478,7 @@
       "Plugin Skins/fader-solo-sub-sub.png is 38994 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 34,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -20757,7 +20882,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-13",
-   "downloads": 753
+   "downloads": 756
   },
   {
    "id": "rheezo-kit",
@@ -20992,7 +21117,7 @@
       "Plugin Skins/fader-crete-stab-lin.png is 51054 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 43,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -21294,7 +21419,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-13",
-   "downloads": 644
+   "downloads": 647
   },
   {
    "id": "sequencair",
@@ -21392,7 +21517,7 @@
      "notes": "## FMooP SEQUENCAIR 1.0.1041\n\nTwo independent tracks, 65 presets and two built-in synthesizers: \u00dcBEL&GEMEIN and WAHN&SINN. Edit notes, gates, velocity, probability, ratchets and ties on STEPS. Use the enlarged SETUP controls to shape both sounds.\n\n### Choose your download\n\n- **SEQUENCAIR-1.0.1041-Force-MPC-Standalone.zip**: manual installation on MPC and Force. Use this file to play the instrument.\n- **SEQUENCAIR-1.0.1041-mpc-sdk.zip**: binary-only input for Open MPC catalog conversion. This is not a source archive or a catalog listing.\n- **SHA256SUMS.txt**, **tested.json** and **validation.json**: checksums and test records.\n\n### License\n\nSEQUENCAIR is [closed-source freeware](https://github.com/Fmoop/SEQUENCAIR/blob/main/LICENSE) (`LicenseRef-Freeware`). Download and use are free. FMooP authorizes Open MPC to convert the published SDK package for the Open MPC Catalog and to host and distribute the resulting installation packages free of charge. Private source code is not included or licensed for redistribution.\n\n### Upgrade notes\n\nBack up existing projects first. Song Mode arrangements are not restored. The selected pattern plays both tracks and RUN starts off. See [installation and rollback](https://github.com/Fmoop/SEQUENCAIR/blob/main/INSTALL.md).\n\n### Compatibility and checks\n\nStandalone ARM32 and ARM64, VST2 instrument, UID `SqAr`, build 1041. No desktop binaries. SDK 1.2 strict validation: zero errors or warnings. Automated QEMU tests passed on both architectures.\n\nFMooP tested B1041 on Akai Force and MPC One Gen2 on 2 January 2027. Both devices ran firmware 3.11.0. See the [hardware test records](https://github.com/Fmoop/SEQUENCAIR/blob/main/tested.json).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 1,
+     "downloads": 8,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -21431,7 +21556,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2027-01-02",
-   "downloads": 1
+   "downloads": 8
   },
   {
    "id": "singularity",
@@ -21529,7 +21654,7 @@
      "notes": "# FMooP SINGULARITY 0.11.4\n\nSINGULARITY is a stereo reverb with nine factory programs. Use Tight Analog Room for a close drum sound, Italo Gated Snare for a tail that cuts off between hits, or Singularity Swell to let a chord bloom behind the dry signal.\n\nSelect Classic, Direct or Gate with one Q-Link. Shape the onset with Gravity, then set the pre-delay in 1 ms steps up to 100 ms in Fine mode. The full range reaches 2 seconds.\n\n## Download and install\n\nUse **SINGULARITY-0.11.4-mpc-sdk.zip** for both architectures. Extract the folder into `VST2 Plugins` at the drive root. Read the [installation and migration notes](https://github.com/Fmoop/SINGULARITY/blob/v0.11.4/README.md) before replacing a previous build. Back up existing projects, especially those using separate mode automation from 0.11.3.\n\nFreeware, closed source. Requires MPC OS 3.10.1+ with external plugins enabled. FMooP confirmed successful tests of version 0.11.4 on Akai Force (ARM32) and Akai MPC One Gen 2 (ARM64), both on firmware 3.11.0 on 2 January 2027. [Hardware reports](https://github.com/Fmoop/SINGULARITY/blob/v0.11.4/tested.json) and [support](https://github.com/Fmoop/SINGULARITY/issues).\n\nSHA-256: `18d38202e541445d3a706ad13febb3d021098019903fefe4b1640e40cfb054fa`\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 8,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -21568,7 +21693,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2027-01-02",
-   "downloads": 0
+   "downloads": 8
   },
   {
    "id": "cristobaldion-sonteq",
@@ -21917,7 +22042,7 @@
      "notes": "A spectral delay for the MPC. Every frequency band gets its own echo time, shown as the rays of a sun.\r\n\r\n- Ten curves, or draw your own with a finger or the Q-Links\r\n- Tempo sync with a grid, Mono In and True Stereo, Spread between left and right\r\n- Freq Curve gives the notes times of their own\r\n- Nine modulators: two LFOs, envelope, pitch, spectrum, strange attractor (X, Y), double pendulum (A, B), and Eclipse, where they change each other\r\n- 13 presets\r\n\r\nNeeds MPC OS 3.10.1+ with Preferences > Enhancements (Beta) > Enable Enhancements and External Plugin Support. Copy the folder in the zip into a \"VST2 Plugins\" folder on any drive, then restart the MPC. Tested on MPC Live III, MPC OS 3.11.0.\r\n\r\nFree, closed source (see LICENSE.txt). Inspired by the work of academic spectral delay pioneers like: John Gibson, David Kim-Boyle, Iain McCurdy and others.",
      "yanked": false,
      "warnings": [],
-     "downloads": 36,
+     "downloads": 39,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -21951,7 +22076,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2027-01-01",
-   "downloads": 36
+   "downloads": 39
   },
   {
    "id": "summit",
@@ -22172,7 +22297,7 @@
      "notes": "TRIPLE-DOUBLE combines an eight-voice subtractive synth with a fixed stereo chain: BLOOM granular processing, ECHO ping-pong delay and AURA reverb. All three effects start off. Tap a module name on the **T-D** tab to edit its eight controls without changing the sound.\n\n## Install\n\nDownload **TRIPLE-DOUBLE-1.4.1-Force-MPC-Standalone.zip**. Extract it and copy the complete `FMooP - VST - TRIPLE-DOUBLE` folder into `VST2 Plugins` at the root of your drive. Back up older projects first. Do not install both archives: the SDK ZIP is for Open MPC conversion. GitHub's automatically generated source archives contain documentation, not the plugin.\n\n[Installation and rollback](https://github.com/Fmoop/TRIPLE-DOUBLE/blob/v1.4.1/INSTALL.md) \u00b7 [Front panel](https://github.com/Fmoop/TRIPLE-DOUBLE/blob/v1.4.1/screenshot.png)\n\n## Compatibility\n\n- Akai Force and MPC One Gen2: tested by FMooP on firmware 3.11.0, 2 January 2027. Both passed.\n- VST2 instrument, UID `FmPR`, ARM32 and ARM64, stereo output. No desktop version.\n- One INIT program. Projects retain edited parameters. Former effect-order and preset-switch automation is inactive.\n\nFree to use. The [freeware license](https://github.com/Fmoop/TRIPLE-DOUBLE/blob/v1.4.1/LICENSE) permits Open MPC to convert, host and distribute the installation packages. Third-party licenses are included.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 1,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -22211,7 +22336,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2027-01-02",
-   "downloads": 1
+   "downloads": 7
   },
   {
    "id": "valley",
@@ -22681,7 +22806,7 @@
      "notes": "FMooP WAHN&SINN 1.0.1016 is a standalone update for Akai Force and MPC One Gen 2. FMooP confirmed successful [B1016 hardware tests](https://github.com/Fmoop/WAHN-SINN/blob/v1.0.1016/tested.json) on both devices with firmware 3.11.0 on 2 January 2027.\n\n- The 15 stepped controls now show one major tick per choice. The selected tick lights up in orange. OSC1 Wave has seven positions and OSC2 Wave has six.\n- New Sounds browser tile and Track Edit icon. The [updated OSC preview](https://github.com/Fmoop/WAHN-SINN/blob/v1.0.1016/docs/screenshots/wahn-sinn.png) shows the new scales.\n- Sound engine, 32 factory presets, parameter IDs, Q-Link mapping and encoder sensitivity are unchanged.\n\nThe single SDK 1.2 ZIP contains ARM32 and ARM64. Back up the old folder and replace it rather than merging files. [Installation (EN/DE)](https://github.com/Fmoop/WAHN-SINN/blob/v1.0.1016/INSTALL.md)\n\nStrict SDK validation: 0 errors, 0 warnings. Open MPC conversions for both architectures passed local catalog checks. [Validation and hardware status](https://github.com/Fmoop/WAHN-SINN/blob/v1.0.1016/docs/release-1.0.1016.json)\n\nSHA-256: `e3316374086b0d953c47124f8d6ebc90f6b0e4d4f5b8e97b87b566247d9a3789`\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 18,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -22956,7 +23081,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-29",
-   "downloads": 202
+   "downloads": 205
   },
   {
    "id": "uebel-gemein",
@@ -23051,14 +23176,25 @@
      "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/uebel-gemein-1.0.1047-986470238-mpc-armv7.zip",
      "date": "2027-01-01",
      "channel": "stable",
-     "notes": "## FMooP \u00dcBEL&GEMEIN 1.0.1047\n\nThe six module buttons now share a strip below the controls, clear of all four screws. Graphite knobs with ivory pointers and red value arcs make settings easier to read. The new catalog image shows the OSC page rendered from this package.\n\nThe DSP libraries, all 33 built-in programs, 46 parameters and Q-Link assignments are unchanged from [1.0.1046](https://github.com/Fmoop/UEBEL-GEMEIN/releases/tag/v1.0.1046). Package 1.0.1047 retains VST build 1042 and UID `UbGm`.\n\n### Download\n\n- `UEBEL-GEMEIN-1.0.1047-Force-MPC-Standalone.zip`: choose this for manual installation. Back up the old folder and replace it rather than merging files.\n- `UEBEL-GEMEIN-1.0.1047-mpc-sdk.zip`: Open MPC catalog input, not plugin source code. Catalog availability is independent of GitHub.\n\nStandalone only, MPC OS 3.10.1 or later. No desktop binaries. [Installation and rollback](https://github.com/Fmoop/UEBEL-GEMEIN/blob/v1.0.1047/INSTALL.md) \u00b7 [Checksums](https://github.com/Fmoop/UEBEL-GEMEIN/blob/v1.0.1047/SHA256SUMS.txt) \u00b7 [Freeware license](https://github.com/Fmoop/UEBEL-GEMEIN/blob/v1.0.1047/LICENSE)\n\n### Validation\n\nSDK 1.2 validation, ARM32 and ARM64 host simulation at 44.1, 48 and 96 kHz, and catalog conversion and package checks passed. The offline installer check passed with XML-aware path matching in the test harness. [Details](https://github.com/Fmoop/UEBEL-GEMEIN/blob/v1.0.1047/validation.json)\n\nPhysical testing on Akai Force and MPC One Gen 2 with firmware 3.11.0 is pending.\n\n![OSC page rendered with SDK 1.2](https://raw.githubusercontent.com/Fmoop/UEBEL-GEMEIN/v1.0.1047/screenshot.png)\n",
+     "notes": "## FMooP \u00dcBEL&GEMEIN 1.0.1047\n\nThe six module buttons now share a strip below the controls, clear of all four screws. Graphite knobs with ivory pointers and red value arcs make settings easier to read. The new catalog image shows the OSC page rendered from this package.\n\nThe DSP libraries, all 33 built-in programs, 46 parameters and Q-Link assignments are unchanged from [1.0.1046](https://github.com/Fmoop/UEBEL-GEMEIN/releases/tag/v1.0.1046). Package 1.0.1047 retains VST build 1042 and UID `UbGm`.\n\n### Download\n\n- `UEBEL-GEMEIN-1.0.1047-Force-MPC-Standalone.zip`: choose this for manual installation. Back up the old folder and replace it rather than merging files.\n- `UEBEL-GEMEIN-1.0.1047-mpc-sdk.zip`: Open MPC catalog input, not plugin source code. Catalog availability is independent of GitHub.\n\nStandalone only, MPC OS 3.10.1 or later. No desktop binaries. [Installation and rollback](https://github.com/Fmoop/UEBEL-GEMEIN/blob/v1.0.1047/INSTALL.md) \u00b7 [Checksums](https://github.com/Fmoop/UEBEL-GEMEIN/blob/v1.0.1047/SHA256SUMS.txt) \u00b7 [Freeware license](https://github.com/Fmoop/UEBEL-GEMEIN/blob/v1.0.1047/LICENSE)\n\n### Validation\n\nSDK 1.2 validation, ARM32 and ARM64 host simulation at 44.1, 48 and 96 kHz, and catalog conversion and package checks passed. The offline installer check passed with XML-aware path matching in the test harness. [Details](https://github.com/Fmoop/UEBEL-GEMEIN/blob/08809eb469afb8f3a6131c0825ff957c31b5a691/validation.json)\n\nHardware tests passed on Akai Force and MPC One Gen 2, both running firmware 3.11.0. Confirmed by FMooP on 2027-01-02. [Catalog test records](https://github.com/Fmoop/UEBEL-GEMEIN/blob/08809eb469afb8f3a6131c0825ff957c31b5a691/tested.json)\n\n![OSC page rendered with SDK 1.2](https://raw.githubusercontent.com/Fmoop/UEBEL-GEMEIN/v1.0.1047/screenshot.png)\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 14,
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
-     "tested": [],
+     "tested": [
+      {
+       "device": "Akai Force",
+       "firmware": "3.11.0",
+       "date": "2027-01-02"
+      },
+      {
+       "device": "MPC One Gen 2",
+       "firmware": "3.11.0",
+       "date": "2027-01-02"
+      }
+     ],
      "vst2": {
       "folder": "FMooP - VST - \u00dcBEL&GEMEIN"
      }
@@ -23227,19 +23363,20 @@
     "open_issues": 0,
     "unanswered": 0
    },
-   "tier": "listed",
-   "verified_on": [],
+   "tier": "verified",
+   "verified_on": [
+    "gen1",
+    "gen2"
+   ],
    "bar_missing": [
-    "cpu-bench",
-    "tested",
-    "tested-gen2"
+    "cpu-bench"
    ],
    "featured": false,
    "latest": "1.0.1047",
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 127
+   "downloads": 130
   },
   {
    "id": "pi3pix",
