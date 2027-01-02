@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2027-01-02T19:53:11Z",
+ "generated": "2027-01-02T20:10:53Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -3443,7 +3443,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 27,
+     "downloads": 28,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3707,7 +3707,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 171
+   "downloads": 172
   },
   {
    "id": "lw-badaboom",
@@ -4259,7 +4259,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 32,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4448,7 +4448,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 142
+   "downloads": 145
   },
   {
    "id": "lw-bs2",
@@ -4837,7 +4837,7 @@
       "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 34,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5119,7 +5119,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 452
+   "downloads": 454
   },
   {
    "id": "lw-comb",
@@ -5781,7 +5781,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 26,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6051,7 +6051,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 170
+   "downloads": 171
   },
   {
    "id": "lw-master",
@@ -6904,7 +6904,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 38,
+     "downloads": 41,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7093,7 +7093,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 402
+   "downloads": 405
   },
   {
    "id": "lw-rig",
@@ -8407,7 +8407,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 33,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8677,7 +8677,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 474
+   "downloads": 477
   },
   {
    "id": "lw16",
@@ -9508,7 +9508,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 42,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9695,7 +9695,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 433
+   "downloads": 435
   },
   {
    "id": "lw22",
@@ -9789,7 +9789,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 25,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10059,7 +10059,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 159
+   "downloads": 161
   },
   {
    "id": "lw250",
@@ -10155,7 +10155,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 32,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10425,7 +10425,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 547
+   "downloads": 548
   },
   {
    "id": "lw2a",
@@ -12861,7 +12861,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 26,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13131,7 +13131,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 438
+   "downloads": 439
   },
   {
    "id": "lw960",
@@ -13227,7 +13227,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 31916 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 33,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13586,7 +13586,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 566
+   "downloads": 567
   },
   {
    "id": "lw9k",
@@ -13682,7 +13682,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 30,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13952,7 +13952,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 473
+   "downloads": 474
   },
   {
    "id": "lwbass",
@@ -14048,7 +14048,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14324,7 +14324,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 360
+   "downloads": 361
   },
   {
    "id": "lwbe",
@@ -14419,7 +14419,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 25,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14689,7 +14689,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 301
+   "downloads": 302
   },
   {
    "id": "lwdeck",
@@ -14786,7 +14786,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 27,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14977,7 +14977,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 156
+   "downloads": 158
   },
   {
    "id": "lwds",
@@ -15073,7 +15073,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -15343,7 +15343,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 411
+   "downloads": 412
   },
   {
    "id": "lwfat",
@@ -15440,7 +15440,7 @@
      "warnings": [
       "Plugin Skins/knob_dial.png is 30856 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 31,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -15633,7 +15633,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 330
+   "downloads": 331
   },
   {
    "id": "lwm5",
@@ -15730,7 +15730,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17690 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 28,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -16006,7 +16006,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 400
+   "downloads": 401
   },
   {
    "id": "lwmb",
@@ -16101,7 +16101,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -16290,7 +16290,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 319
+   "downloads": 320
   },
   {
    "id": "lwmtr",
@@ -16384,7 +16384,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -16654,7 +16654,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 408
+   "downloads": 409
   },
   {
    "id": "lwp1a",
@@ -16750,7 +16750,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 30,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17020,7 +17020,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 411
+   "downloads": 412
   },
   {
    "id": "lwplx",
@@ -17115,7 +17115,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 25,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17385,7 +17385,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 299
+   "downloads": 300
   },
   {
    "id": "lwq",
@@ -17479,7 +17479,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Important update: fixes a freeze of the MPC that could happen during playback, for example when switching between Pad Mute, Track Mute and the mixer, and a crash when leaving the MPC software. Also new: more factory presets. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 40,
+     "downloads": 41,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17830,7 +17830,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 694
+   "downloads": 695
   },
   {
    "id": "lwrb",
@@ -17928,7 +17928,7 @@
       "Plugin Skins/fader.png is 29484 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/knob_freq.png is 20250 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 26,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -18123,7 +18123,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 313
+   "downloads": 314
   },
   {
    "id": "lwrect",
@@ -18220,7 +18220,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 17080 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 25,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -18496,7 +18496,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-22",
-   "downloads": 294
+   "downloads": 295
   },
   {
    "id": "lwsub",
@@ -18593,7 +18593,7 @@
      "warnings": [
       "Plugin Skins/knob_core.png is 16800 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 27,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -18786,7 +18786,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 132
+   "downloads": 134
   },
   {
    "id": "mewdyfx",
