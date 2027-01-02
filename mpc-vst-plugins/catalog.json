@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2027-01-02T18:03:34Z",
+ "generated": "2027-01-02T18:26:01Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -313,7 +313,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 770,
+     "downloads": 771,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -885,7 +885,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 13956
+   "downloads": 13957
   },
   {
    "id": "8bit-schmitter",
@@ -975,7 +975,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2891,
+     "downloads": 2892,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -1008,7 +1008,7 @@
    "latest_beta": null,
    "updated": "2026-11-15",
    "added": "2026-11-15",
-   "downloads": 2891
+   "downloads": 2892
   },
   {
    "id": "tr-8w8",
@@ -1105,7 +1105,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1010,
+     "downloads": 1011,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -1677,7 +1677,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 15332
+   "downloads": 15333
   },
   {
    "id": "tr-8x8",
@@ -2123,7 +2123,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 870,
+     "downloads": 871,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -2709,7 +2709,7 @@
    "latest_beta": "1.3.3",
    "updated": "2026-12-30",
    "added": "2026-10-02",
-   "downloads": 14689
+   "downloads": 14690
   },
   {
    "id": "tr-9x9",
@@ -7033,7 +7033,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "plugin_list.awk differs from this repo's current copy: review it"
      ],
-     "downloads": 3236,
+     "downloads": 3237,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -7057,7 +7057,7 @@
    "latest_beta": null,
    "updated": "2026-10-03",
    "added": "2026-10-03",
-   "downloads": 3236
+   "downloads": 3237
   },
   {
    "id": "airwindows-galactic2",
@@ -11453,7 +11453,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1275,
+     "downloads": 1277,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -11557,7 +11557,7 @@
    "latest_beta": null,
    "updated": "2026-11-23",
    "added": "2026-11-21",
-   "downloads": 2057
+   "downloads": 2059
   },
   {
    "id": "backspinz",
@@ -14719,6 +14719,91 @@
    "distribution": "release",
    "versions": [
     {
+     "version": "0.6.0",
+     "size": 14970789,
+     "defer": true,
+     "sha256": "8360fb7f5ef849996fde666dd9408dcfbe2b43242ea40bcf883d81acae7efa0b",
+     "param_compat": 0,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "bowz",
+      "name": "Bowz",
+      "version": "0.6.0",
+      "kind": "instrument",
+      "uid": "47363551",
+      "manufacturer": "GreasyCratez",
+      "layout": "portable",
+      "so": "VST/bowz-arm32.so",
+      "skin": "GreasyCratez - VST - Bowz",
+      "folder": "portable/GreasyCratez - VST - Bowz",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "Bowed strings from violin to double bass, solo or trio, with per-note MPE bow control.",
+      "requires": "",
+      "source_repo": "GreasyCratez/Bowz",
+      "license": "MIT",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, image, overlayType, polarityType, scaleType, showMinusSign, withNumbers, xPositionHandle, yPositionHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Label version 1 has field(s) 2.15.1 does not use: text",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "8360fb7f5ef849996fde666dd9408dcfbe2b43242ea40bcf883d81acae7efa0b",
+       "size": 14970789,
+       "url": "https://github.com/GreasyCratez/Bowz/releases/download/v0.6.0/Bowz-0.6.0-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "8a59e2faa8b4c366f73890654987c38b07793517022bc13a2678d5851d9a0dc9",
+       "size": 14983182,
+       "url": "https://github.com/GreasyCratez/Bowz/releases/download/v0.6.0/Bowz-0.6.0-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/GreasyCratez/Bowz/releases/download/v0.6.0/Bowz-0.6.0-mpc-sdk.zip",
+       "size": 15093375,
+       "sha256": "511919e6f9277822b99363e6ac329c52dbbdbdc95c9dc95984e14f9ed3ddceed"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/GreasyCratez/Bowz/releases/download/v0.6.0/Bowz-0.6.0-mpc-armv7.zip",
+     "date": "2027-01-02",
+     "channel": "stable",
+     "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Bowz-0.6.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nBowz 0.6.0: Bow Loop records your bow strokes in time with the song and plays them back. Bridge Tone makes Position do more, and the mod wheel can move the bow. Saved projects sound as before.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Bowz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 4,
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC Key 61",
+       "firmware": "3.11.0.12",
+       "date": "2027-01-02"
+      }
+     ],
+     "vst2": {
+      "folder": "GreasyCratez - VST - Bowz"
+     }
+    },
+    {
      "version": "0.5.0",
      "size": 14107950,
      "defer": true,
@@ -14789,7 +14874,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Bowz-0.5.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nBowz 0.5.0: Draw the bow sideways: Bow View has Upright, Across and Tilted, the FULL tab fills the screen, and Angle adds scratch and edge. Saved projects sound and look as before.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Bowz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 65,
+     "downloads": 69,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -15073,11 +15158,11 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "0.5.0",
+   "latest": "0.6.0",
    "latest_beta": null,
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "added": "2026-12-28",
-   "downloads": 580
+   "downloads": 588
   },
   {
    "id": "brazz",
@@ -15175,7 +15260,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Brazz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Brazz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nFirst public release: five exciter engines, five bore shapes, mutes, vowel formants, MPE, a one-touch patch maker, a circuit-bent page and 24 programs.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Brazz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 316,
+     "downloads": 317,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -15208,7 +15293,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-27",
-   "downloads": 316
+   "downloads": 317
   },
   {
    "id": "breaks",
@@ -15515,7 +15600,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Breathz-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Breathz-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nMore flutes and winds: two WIND knobs add four drivers and six bodies, with 30 new programs; projects made with 0.1.2 sound the same.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Breathz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 341,
+     "downloads": 342,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -15627,7 +15712,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-26",
-   "downloads": 423
+   "downloads": 424
   },
   {
    "id": "brick-city",
@@ -15848,7 +15933,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Bugz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nBugz 0.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Bugz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 137,
+     "downloads": 144,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -16139,7 +16224,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-11",
-   "downloads": 1824
+   "downloads": 1831
   },
   {
    "id": "bytez",
@@ -17160,7 +17245,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `ChipCore-0.5.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `ChipCore-0.5.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nNew pixel-art screens that say what each control does; old projects open and sound exactly as before.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/ChipCore/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 491,
+     "downloads": 492,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -17534,7 +17619,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-05",
-   "downloads": 2765
+   "downloads": 2766
   },
   {
    "id": "chordism",
@@ -18816,7 +18901,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 908,
+     "downloads": 909,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -18842,7 +18927,7 @@
    "latest_beta": null,
    "updated": "2026-12-06",
    "added": "2026-12-06",
-   "downloads": 908
+   "downloads": 909
   },
   {
    "id": "choruz",
@@ -18937,7 +19022,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Choruz-0.2.3-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nChoruz 0.2.3: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Choruz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 118,
+     "downloads": 119,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -19142,7 +19227,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-11",
-   "downloads": 1266
+   "downloads": 1267
   },
   {
    "id": "clampz",
@@ -21233,7 +21318,7 @@
      "notes": "**Free from N Tune Digital Records.**\n\nEast Coast / West Coast patch generator and chord, bass, melody and drum machine.\n\n| File | For | SHA-256 |\n|---|---|---|\n| `COAST-2-COAST-1.0.0-mpc-aarch64.zip` | MPC Gen2 (64-bit ARM models, untested) | `ec798156a7a14b603ab11f53dfb3bbbaa0d8949ff29d70aecb19cb41d93bf941` |\n| `COAST-2-COAST-1.0.0-mpc-armv7.zip` | MPC Gen1 (32-bit ARM models) | `557ebe870c962cc8b886dc72907504172e569d1c3fa2f965b255fa40aa19a87a` |\n| `COAST-2-COAST-1.0.0-windows-x64.zip` | FL Studio / MPC 3 on Windows (VST2, 64-bit) | `4d0983d76fd29198c1ad622c14a02916cbda86a2a123dd41b1e6319f25bc7457` |\n\nInstall steps are in the [README](https://github.com/hackitshotty/coast-2-coast-mpc#readme). MPC OS 3.10.1+ with External Plugin Support.\n\nCopyright 2026 Rodney Wayne Beckom / N Tune Digital Records. Free to use, including in music you sell; see LICENSE.",
      "yanked": false,
      "warnings": [],
-     "downloads": 329,
+     "downloads": 330,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -21266,7 +21351,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-12-28",
-   "downloads": 329
+   "downloads": 330
   },
   {
    "id": "colorful",
@@ -21361,7 +21446,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Colorful-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nColorful 0.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/OilSlickz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 119,
+     "downloads": 123,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -21480,7 +21565,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-15",
-   "downloads": 842
+   "downloads": 846
   },
   {
    "id": "combz",
@@ -23478,7 +23563,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1236,
+     "downloads": 1238,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -23504,7 +23589,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 889
+   "downloads": 891
   },
   {
    "id": "crate-dice",
@@ -24500,7 +24585,7 @@
       "portable/sd88me - VST - Crate Digger/Content/engine/bin/python3/lib/python3.11/lib-dynload/_dbm.cpython-311-arm-linux-gnueabihf.so calls network (accept, bind, connect, getaddrinfo, listen, send, socket): flagged for manual review (the author can explain why)",
       "portable/sd88me - VST - Crate Digger/cratedigger.so calls runs programs (posix_spawn, posix_spawnp): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 1285,
+     "downloads": 1288,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -27379,7 +27464,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-09-29",
-   "downloads": 47622
+   "downloads": 47625
   },
   {
    "id": "crate-press",
@@ -27668,7 +27753,7 @@
      "notes": "- Fix: closing the window while the save dialog is open no longer crashes the DAW <!-- no-announce -->\n\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 386,
+     "downloads": 387,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -28405,7 +28490,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-11-25",
-   "downloads": 10033
+   "downloads": 10034
   },
   {
    "id": "crumbz",
@@ -30529,7 +30614,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Curvez-0.3.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Curvez-0.3.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nCurvez 0.3.0: A new rendered panel for the rack and the eight effect pages. Sound, controls and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Curvez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 124,
+     "downloads": 125,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -30905,7 +30990,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-24",
-   "downloads": 768
+   "downloads": 769
   },
   {
    "id": "tr-cw78",
@@ -31002,7 +31087,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 815,
+     "downloads": 816,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -31574,7 +31659,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 13678
+   "downloads": 13679
   },
   {
    "id": "op1fx-cwo",
@@ -32660,7 +32745,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 3006,
+     "downloads": 3007,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -32830,7 +32915,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 7040
+   "downloads": 7041
   },
   {
    "id": "dead-starz",
@@ -32924,7 +33009,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Dead-Starz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nDead Starz 0.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/DeadStarz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 149,
+     "downloads": 153,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -33295,7 +33380,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-09",
-   "downloads": 2322
+   "downloads": 2326
   },
   {
    "id": "op1fx-delay",
@@ -34957,7 +35042,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2809,
+     "downloads": 2810,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -35127,7 +35212,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 6900
+   "downloads": 6901
   },
   {
    "id": "dinxxl",
@@ -35325,7 +35410,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 923,
+     "downloads": 924,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -35358,7 +35443,7 @@
    "latest_beta": null,
    "updated": "2026-12-06",
    "added": "2026-12-07",
-   "downloads": 923
+   "downloads": 924
   },
   {
    "id": "gnaw-308",
@@ -35587,7 +35672,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1098,
+     "downloads": 1100,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -35620,7 +35705,7 @@
    "latest_beta": null,
    "updated": "2026-12-12",
    "added": "2026-12-12",
-   "downloads": 787
+   "downloads": 789
   },
   {
    "id": "djfx-looper",
@@ -35828,7 +35913,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 3240,
+     "downloads": 3241,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -35998,7 +36083,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 7632
+   "downloads": 7633
   },
   {
    "id": "dog-hole",
@@ -39791,7 +39876,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Dronez-0.1.2-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Dronez-0.1.2-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nDronez 0.1.2: Factory preset volumes are evened out, so it matches the other GreasyCratez instruments. Saved projects keep their volume.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Dronez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 121,
+     "downloads": 122,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -39992,7 +40077,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-30",
-   "downloads": 279
+   "downloads": 280
   },
   {
    "id": "droplets",
@@ -40439,7 +40524,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2768,
+     "downloads": 2769,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -40609,7 +40694,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 6887
+   "downloads": 6888
   },
   {
    "id": "op1fx-dsynth",
@@ -40696,7 +40781,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2908,
+     "downloads": 2909,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -40866,7 +40951,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 7098
+   "downloads": 7099
   },
   {
    "id": "rampage",
@@ -42197,7 +42282,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "plugin_list.awk differs from this repo's current copy: review it"
      ],
-     "downloads": 2757,
+     "downloads": 2759,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -42302,7 +42387,7 @@
    "latest_beta": "2.1.1",
    "updated": "2026-12-15",
    "added": "2026-10-07",
-   "downloads": 4471
+   "downloads": 4473
   },
   {
    "id": "dub-station",
@@ -42937,7 +43022,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Dustz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Dustz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nFirst public release: sixteen effects that can all run together, 36 programs and a circuit-bent BENT page.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Dustz-0.1.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\nMore plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 193,
+     "downloads": 194,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -42970,7 +43055,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-29",
-   "downloads": 193
+   "downloads": 194
   },
   {
    "id": "echoz",
@@ -43552,7 +43637,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 318,
+     "downloads": 319,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -43659,7 +43744,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-06",
-   "downloads": 1633
+   "downloads": 1634
   },
   {
    "id": "eps16plus",
@@ -45463,7 +45548,7 @@
      "notes": "- Retuned from a new full recording of a real Take 5 (1,078 steps): resonance, filter drive, cutoff and key tracking now follow the hardware\n- Chords open up: the output no longer squeezes every chord by 3 dB and more. Single notes are about 4 dB quieter for it\n- No more scratching on loud chords: the output stage distorted them, now it stays clean\n- Notes start softly like on the hardware instead of with a hard click, and the oscillators run free\n- The Prophet-style heart from 3.5 is out again: measured side by side, F1VE's own filter is closer to the Take 5\n- Overdrive now gets louder and warmer as on the hardware instead of thinner\n- Delays, tapes, high pass, distortion, ring mod, rotary and lo-fi: times, levels and mix set to the hardware\n- Reverb: it was about 10 dB too loud, now it sits behind the sound\n- LFO speeds, wave shapes, noise level, envelope delays and unison level corrected\n- The Init Patch starts with the Take 5's own settings\n\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 466,
+     "downloads": 467,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -46209,7 +46294,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-11-25",
-   "downloads": 10931
+   "downloads": 10932
   },
   {
    "id": "f4-phantom",
@@ -46797,7 +46882,7 @@
      "notes": "First release. FATZO is a transwave synth for Akai MPC standalones: an emulated Ensoniq Fizmo running its original operating system, with its front panel on the touch screen.\r\n\r\n- All 64 factory presets, 48 voices, effects and arpeggiator\r\n- 34 buttons, 26 lamps and the display, with edit knobs that follow the preset\r\n- Press Save twice to keep your own sounds\r\n\r\n**You need the Fizmo OS 1.10 update zip.** It isn't included, and FATZO makes no sound without it. Put it, still zipped, in `Content/ROMs`, then restart the MPC.\r\n\r\n**Which file?** To copy it onto a drive yourself, take `FATZO-1.0.0-mpc-sdk.zip` and put the folder inside it in `VST2 Plugins`. The `armv7` and `aarch64` zips are for the Open MPC Plugin Manager and installers.\r\n\r\nNeeds MPC OS 3.10.1 or later with External Plugin Support on. Developed and tested on an MPC One Gen 2 with MPC OS 3.11. The Gen 1 (32-bit) build is untested on hardware.\r\n\r\nThe emulation is [Gizmo](https://github.com/zerosize-audio/gizmo) by zerosize-audio (MIT).\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 225,
+     "downloads": 226,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -46830,7 +46915,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-29",
-   "downloads": 225
+   "downloads": 226
   },
   {
    "id": "feed-me",
@@ -48192,7 +48277,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Flutez-0.3.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Flutez-0.3.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nFlutez 0.3.0: first public release. First public release: concert, alto, pan flute, shakuhachi, bansuri, ney and tin whistle, played from keys, pads, a breath controller or the holes on the screen.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Flutez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 316,
+     "downloads": 317,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -48225,7 +48310,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-12-28",
-   "downloads": 316
+   "downloads": 317
   },
   {
    "id": "op1fx-fm",
@@ -48312,7 +48397,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2809,
+     "downloads": 2810,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -48482,7 +48567,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 6959
+   "downloads": 6960
   },
   {
    "id": "fm1exxl",
@@ -48589,7 +48674,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 2145,
+     "downloads": 2147,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -48686,7 +48771,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 988,
+     "downloads": 990,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -48777,7 +48862,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1071,
+     "downloads": 1073,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -48810,7 +48895,7 @@
    "latest_beta": null,
    "updated": "2026-12-07",
    "added": "2026-12-05",
-   "downloads": 3331
+   "downloads": 3337
   },
   {
    "id": "focus-dynamics",
@@ -50340,7 +50425,7 @@
      "warnings": [
       "needs GLIBC 2.34: listed as MPC OS 3.x only (MPC OS 2.x has about 2.32; build with arm32v7/gcc:11-bullseye to reach it)"
      ],
-     "downloads": 29,
+     "downloads": 31,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -50554,7 +50639,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-28",
-   "downloads": 285
+   "downloads": 287
   },
   {
    "id": "fretty",
@@ -51798,7 +51883,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 183,
+     "downloads": 184,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -52508,7 +52593,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-11-16",
-   "downloads": 11315
+   "downloads": 11316
   },
   {
    "id": "frostz",
@@ -54623,7 +54708,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Goldz-0.1.4-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nGoldz 0.1.4: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Goldz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 110,
+     "downloads": 111,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -54912,7 +54997,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-11",
-   "downloads": 1511
+   "downloads": 1512
   },
   {
    "id": "gpp-link",
@@ -55487,7 +55572,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 3383,
+     "downloads": 3384,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -55520,7 +55605,7 @@
    "latest_beta": null,
    "updated": "2026-11-15",
    "added": "2026-11-15",
-   "downloads": 3383
+   "downloads": 3384
   },
   {
    "id": "grainology",
@@ -55610,7 +55695,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1201,
+     "downloads": 1202,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -55789,7 +55874,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-11-14",
-   "downloads": 4489
+   "downloads": 4490
   },
   {
    "id": "grazerz",
@@ -55885,7 +55970,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Grazerz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nGrazerz 0.2.1: the pedal and its control deck now lie on a butcher-block desk, and the EXP page has its background back. Sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Grazerz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 111,
+     "downloads": 113,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -56004,7 +56089,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-15",
-   "downloads": 760
+   "downloads": 762
   },
   {
    "id": "greasydrumz",
@@ -59186,7 +59271,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Growlz-0.2.2-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nGrowlz 0.2.2: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Growlz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 101,
+     "downloads": 102,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -59389,7 +59474,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-15",
-   "downloads": 1024
+   "downloads": 1025
   },
   {
    "id": "grudgez",
@@ -60116,7 +60201,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Handz-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Handz-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nHandz 0.2.0: New PADS page: put any sound on the pad you want.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Handz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 160,
+     "downloads": 161,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -60232,7 +60317,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-12-30",
-   "downloads": 224
+   "downloads": 225
   },
   {
    "id": "hank",
@@ -61004,7 +61089,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Hauntz-0.2.2-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nHauntz 0.2.2: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Hauntz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 94,
+     "downloads": 95,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -61211,7 +61296,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-15",
-   "downloads": 963
+   "downloads": 964
   },
   {
    "id": "headdrumz-knock",
@@ -63050,7 +63135,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 872,
+     "downloads": 874,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -63142,7 +63227,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1066,
+     "downloads": 1068,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -63175,7 +63260,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 1296
+   "downloads": 1300
   },
   {
    "id": "homicide-d",
@@ -63272,7 +63357,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 763,
+     "downloads": 765,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -63354,7 +63439,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1057,
+     "downloads": 1059,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -63380,7 +63465,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 1268
+   "downloads": 1272
   },
   {
    "id": "homicide-s",
@@ -63477,7 +63562,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 743,
+     "downloads": 745,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -63559,7 +63644,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1022,
+     "downloads": 1024,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -63585,7 +63670,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 1227
+   "downloads": 1231
   },
   {
    "id": "howlz",
@@ -63680,7 +63765,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Howlz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nHowlz 0.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Howlz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 99,
+     "downloads": 100,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -63799,7 +63884,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-15",
-   "downloads": 674
+   "downloads": 675
   },
   {
    "id": "hs-bass-focus",
@@ -65939,7 +66024,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "plugin_list.awk differs from this repo's current copy: review it"
      ],
-     "downloads": 2252,
+     "downloads": 2253,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -66101,7 +66186,7 @@
    "latest_beta": null,
    "updated": "2026-10-23",
    "added": "2026-10-19",
-   "downloads": 3977
+   "downloads": 3978
   },
   {
    "id": "incipience-out",
@@ -68275,7 +68360,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 489,
+     "downloads": 490,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -69102,7 +69187,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-11-16",
-   "downloads": 17490
+   "downloads": 17491
   },
   {
    "id": "jc303-mpc",
@@ -73821,7 +73906,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "portable/Gm0rb - VST - Liminal Hz/liminal_hz.so calls network (accept, bind, listen, recv, send, socket); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 2795,
+     "downloads": 2796,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -74631,7 +74716,7 @@
    "latest_beta": null,
    "updated": "2026-11-27",
    "added": "2026-10-02",
-   "downloads": 14336
+   "downloads": 14337
   },
   {
    "id": "limitz",
@@ -74727,7 +74812,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Limitz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Limitz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nLimitz 0.1.0: first public release. First release: ceiling limiter, five styles, LUFS and true-peak meter, Match and Hear Cut, 20 programs and a BENT page.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Limitz-0.1.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Limitz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 151,
+     "downloads": 152,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -74760,7 +74845,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-30",
-   "downloads": 151
+   "downloads": 152
   },
   {
    "id": "linear",
@@ -75276,7 +75361,7 @@
      "warnings": [
       "live-library.so calls runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 13,
+     "downloads": 15,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -75350,7 +75435,7 @@
      "warnings": [
       "live-library.so calls runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 25,
+     "downloads": 29,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -75424,7 +75509,7 @@
      "warnings": [
       "live-library.so calls runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 22,
+     "downloads": 23,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -75498,7 +75583,7 @@
      "warnings": [
       "live-library.so calls runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -75527,7 +75612,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-30",
-   "downloads": 115,
+   "downloads": 123,
    "shares_hooks": []
   },
   {
@@ -77190,7 +77275,7 @@
      "notes": "- **The panel has the full height:** it no longer ends at the line between clips and mixer, both scroll under it\n- **Settings are the fourth tab of the panel:** launch and record settings and the log are there now, the button `Settings` on top and its window are gone\n- **The panel in the mixer view too:** the button with the split window on top opens it there as well. It is closed at first, and a tap on the head of a track shows that track\n\n**Updating:** install it over the old version, or use the Plugin Manager. Reload the page in the browser afterwards. Needs Live Library and Live Web Server 0.2.0 or newer; the input meters need Live Library 0.5.0. See the README for what it does and how to install it.\n\n```\n0c2da256b4727ba3b25e8ee6cc23a5d3e9ebf9b171a5d958c3bf8a81e3c0338b  Live-Web-Mixer-0.6.0-mpc-aarch64.zip\n```",
      "yanked": false,
      "warnings": [],
-     "downloads": 4,
+     "downloads": 5,
      "depends": [
       {
        "id": "live-library",
@@ -77838,7 +77923,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-30",
-   "downloads": 113,
+   "downloads": 114,
    "shares_hooks": []
   },
   {
@@ -77920,7 +78005,7 @@
      "warnings": [
       "live-web-server.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 38,
+     "downloads": 40,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -77991,7 +78076,7 @@
      "warnings": [
       "live-web-server.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 34,
+     "downloads": 35,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -78062,7 +78147,7 @@
      "warnings": [
       "live-web-server.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 43,
+     "downloads": 44,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -78133,7 +78218,7 @@
      "warnings": [
       "live-web-server.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 28,
+     "downloads": 29,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -78162,7 +78247,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-29",
-   "downloads": 143,
+   "downloads": 148,
    "shares_hooks": []
   },
   {
@@ -80621,7 +80706,7 @@
      "notes": "Release **LuthenBox v1.0.2** (UID: LTBx) built from the open-source repository, with MIT LICENSE included inside both \u0007rmv7 and \u0007arch64 release zips.",
      "yanked": false,
      "warnings": [],
-     "downloads": 181,
+     "downloads": 182,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -80720,7 +80805,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-27",
-   "downloads": 299
+   "downloads": 300
   },
   {
    "id": "lx-800",
@@ -84097,7 +84182,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "portable/sd88me - VST - Machinemodule/machinedrum_one.so calls runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 431,
+     "downloads": 433,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -84979,7 +85064,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-27",
-   "downloads": 7493
+   "downloads": 7495
   },
   {
    "id": "machinemodule-tap-gen2",
@@ -86266,7 +86351,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1731,
+     "downloads": 1733,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -86345,7 +86430,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 419,
+     "downloads": 420,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -86438,7 +86523,7 @@
    "latest_beta": null,
    "updated": "2026-12-04",
    "added": "2026-12-04",
-   "downloads": 1917
+   "downloads": 1920
   },
   {
    "id": "malletz",
@@ -90015,7 +90100,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Meshz-0.1.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Meshz-0.1.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nMeshz 0.1.1: Switching presets quickly is now much lighter on the MPC. Same sound, parameters and presets.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Meshz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 164,
+     "downloads": 165,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -90133,7 +90218,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-12-24",
-   "downloads": 408
+   "downloads": 409
   },
   {
    "id": "warps",
@@ -93266,7 +93351,7 @@
      "notes": "# JV-880 2.0.7\n\n**Fixes exports and project previews that played sharp: they now play at the right pitch.**\n\n- An export or project preview can run at a different sample rate from live playback. JV-880 ignored that rate, so the whole plugin came out sharp. It now follows it.\n- Live playback, bounce and resample are unchanged.\n- Checked with offline tests only: this fix has not yet been confirmed on an MPC. If an export still sounds off, please say so on [issue 26](https://github.com/sd88me/mpc-vst-jv880/issues/26).\n\nSame sound, parameters and ID. Your ROMs, expansion cards and favourites are kept when you update.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 783,
+     "downloads": 785,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -94765,7 +94850,7 @@
    ],
    "maintenance": {
     "archived": false,
-    "open_issues": 1,
+    "open_issues": 2,
     "unanswered": 0
    },
    "tier": "listed",
@@ -94780,7 +94865,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-09-29",
-   "downloads": 34205
+   "downloads": 34207
   },
   {
    "id": "minicosm",
@@ -97025,7 +97110,7 @@
      "notes": "Two DJ decks with click wheels, a free plugin by [White Ritual](https://www.whiteritual.fr/software/).\r\n\r\nTested on MPC Live II with MPC OS 3.11. If something crackles or crashes on yours, please open an issue with your model and MPC OS version.\r\n\r\n## Install\r\nMPC OS 3.10.1 and later: unzip `Molette-DJ-0.3.0-mpc-sdk.zip` into a folder named `VST2 Plugins` at the top of your drive, restart the MPC, then load Molette DJ as an instrument on a new track.\r\n\r\nThe armv7 and aarch64 zips are for the Open MPC Plugin Manager and scripted installs. See `INSTALL.md` inside.\r\n\r\n## First mix\r\nTwo of our songs are already on the decks: play on A, SYNC on B, play on B.\r\n\r\n---\r\nBuilt by GitHub Actions from Supraheadstudio/molette-dj@212e0dc with mpc-vst-plugins@087e87d.",
      "yanked": false,
      "warnings": [],
-     "downloads": 76,
+     "downloads": 77,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -97058,7 +97143,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2027-01-01",
-   "downloads": 76
+   "downloads": 77
   },
   {
    "id": "monksynth",
@@ -98522,7 +98607,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 346,
+     "downloads": 348,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -99041,7 +99126,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-27",
-   "downloads": 5116
+   "downloads": 5118
   },
   {
    "id": "monomodule",
@@ -100884,7 +100969,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Moo - VST - MooPhon', it holds ['INSTALL.txt', 'Moo - VST - MooPhon', 'README.md']"
      ],
-     "downloads": 598,
+     "downloads": 599,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -101414,7 +101499,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-20",
-   "downloads": 1452
+   "downloads": 1453
   },
   {
    "id": "mori",
@@ -103792,7 +103877,7 @@
       "mpc-clip-ctl calls network (connect, socket): flagged for manual review (the author can explain why)",
       "mpc_clip_bridge.so calls network (bind, listen, recv, send, socket): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 522,
+     "downloads": 523,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -104409,7 +104494,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-11-28",
-   "downloads": 3989,
+   "downloads": 3990,
    "shares_hooks": []
   },
   {
@@ -104518,7 +104603,7 @@
       "addin-lib.sh differs from this repo's current template (older release tool, or modified): review it",
       "mpc_commander_addin.so calls network (bind, listen, recv, send, socket); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 2205,
+     "downloads": 2206,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -105320,7 +105405,7 @@
    "latest_beta": "0.1.3",
    "updated": "2026-11-16",
    "added": "2026-10-03",
-   "downloads": 16785,
+   "downloads": 16786,
    "shares_hooks": [
     {
      "id": "sample-rack",
@@ -105429,7 +105514,7 @@
      "warnings": [
       "portable/VinylG2 - VST - MPC DJ/VST/vinyl_scratch_g2_sc1000_raw-arm64.so calls runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 182,
+     "downloads": 183,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -106234,7 +106319,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-12-04",
-   "downloads": 2439
+   "downloads": 2440
   },
   {
    "id": "mpc-dj-fx-2",
@@ -106335,7 +106420,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "portable/LarryDaimond - VST - MPC DJ FX 2/mpc_djfx2.so calls network (accept, bind, listen, recv, send, socket): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 1899,
+     "downloads": 1900,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -107084,7 +107169,7 @@
    "latest_beta": null,
    "updated": "2026-11-09",
    "added": "2026-10-29",
-   "downloads": 12474
+   "downloads": 12475
   },
   {
    "id": "filebrowser",
@@ -107179,7 +107264,7 @@
      "warnings": [
       "mpc_filebrowser_addin.so calls runs programs (fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 215,
+     "downloads": 216,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -107827,7 +107912,7 @@
    "latest_beta": "0.1.1",
    "updated": "2026-12-31",
    "added": "2026-10-24",
-   "downloads": 11038,
+   "downloads": 11039,
    "shares_hooks": []
   },
   {
@@ -110950,7 +111035,7 @@
      "warnings": [
       "mpc_remote_addin.so calls network (bind, listen, recv, send, socket); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 205,
+     "downloads": 207,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -111784,7 +111869,7 @@
    "latest_beta": null,
    "updated": "2026-12-30",
    "added": "2026-10-03",
-   "downloads": 17545,
+   "downloads": 17547,
    "shares_hooks": [
     {
      "id": "live-output-recorder",
@@ -115280,7 +115365,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "addin-lib.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2235,
+     "downloads": 2236,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -115913,7 +115998,7 @@
    "latest_beta": "0.1.1",
    "updated": "2026-11-13",
    "added": "2026-10-03",
-   "downloads": 12584,
+   "downloads": 12585,
    "shares_hooks": []
   },
   {
@@ -116349,7 +116434,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1144,
+     "downloads": 1145,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -116545,7 +116630,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-18",
-   "downloads": 1896
+   "downloads": 1897
   },
   {
    "id": "mr-drums",
@@ -120248,7 +120333,7 @@
      "warnings": [
       "portable/jacob-sabella - VST - NAM/nam_vst.so calls network (bind, listen, recv, send, socket); runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 676,
+     "downloads": 679,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -120362,7 +120447,7 @@
      "warnings": [
       "portable/jacob-sabella - VST - NAM/nam_vst.so calls network (bind, listen, recv, send, socket); runs programs (posix_spawn); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 207,
+     "downloads": 209,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -120472,7 +120557,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "portable/jacob-sabella - VST - NAM/nam_vst.so calls network (bind, listen, recv, send, socket); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 2801,
+     "downloads": 2803,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -121183,7 +121268,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-09-29",
-   "downloads": 17635
+   "downloads": 17642
   },
   {
    "id": "narkinasub",
@@ -122946,7 +123031,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Night-Terrorz-0.4.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nNight Terrorz 0.4.1: the pedal and its control deck now lie on a butcher-block desk, and the four TAPS keys answer to touch. Sound and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/NightTerrorz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 121,
+     "downloads": 123,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -123240,7 +123325,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-06",
-   "downloads": 1854
+   "downloads": 1856
   },
   {
    "id": "nine-livez",
@@ -123887,7 +123972,7 @@
      "notes": "A free multi-engine synth for standalone MPCs, by [White Ritual](https://www.whiteritual.fr/software/). You can also [play it in your browser](https://www.whiteritual.fr/play/noct-synth/).\r\n\r\nTested on MPC Live II with MPC OS 3.11. If something crackles or crashes on yours, please open an issue with your model and MPC OS version.\r\n\r\n## Install\r\nMPC OS 3.10.1 and later: unzip `NOCT-SYNTH-4.5.1-mpc-sdk.zip` into a folder named `VST2 Plugins` at the top of your drive, restart the MPC, then load NOCT-SYNTH as an instrument on a new track.\r\n\r\nThe armv7 and aarch64 zips are for the Open MPC Plugin Manager and scripted installs. See `INSTALL.md` inside.\r\n\r\n## First notes\r\nHold one note: an arpeggio opens the song. Pick another one on the ARPS page (F2).\r\n\r\nThe screen is in English. French is in SETTINGS (F6).\r\n\r\nIf you like it, you can [buy us a coffee](https://buymeacoffee.com/whiteritual).\r\n\r\n---\r\nBuilt by GitHub Actions from Supraheadstudio/noct-synth@c0e67cf with mpc-vst-plugins@087e87d.",
      "yanked": false,
      "warnings": [],
-     "downloads": 15,
+     "downloads": 17,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -123920,7 +124005,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2027-01-02",
-   "downloads": 15
+   "downloads": 17
   },
   {
    "id": "nocturne-keys",
@@ -125885,7 +125970,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 782,
+     "downloads": 783,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -125917,7 +126002,7 @@
    "latest_beta": null,
    "updated": "2026-12-05",
    "added": "2026-12-05",
-   "downloads": 582
+   "downloads": 583
   },
   {
    "id": "nova-audio",
@@ -127281,7 +127366,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1929,
+     "downloads": 1930,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -127924,7 +128009,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-10-09",
-   "downloads": 21774
+   "downloads": 21775
   },
   {
    "id": "odin2",
@@ -130388,7 +130473,7 @@
       "portable/OpenMPC - VST - Plugin Manager/bgserver-gen1/openmpc-pm-daemon calls network (bind, listen, recv, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "portable/OpenMPC - VST - Plugin Manager/openmpc_pm_g2.so calls network (bind, listen, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 2618,
+     "downloads": 2619,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -131836,7 +131921,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-10-28",
-   "downloads": 44220
+   "downloads": 44221
   },
   {
    "id": "open303",
@@ -134023,7 +134108,7 @@
      "notes": "**Over 90% fewer files.** The instrument folder now contains **494 files**, down from 5,652 in 1.3. That is a 91.3% reduction before adding your firmware. The MPC draws list text directly, and all 14 knobs on MAIN share the same design. The Snow audio engine is unchanged.\n\n### Shape a sound with both hands\n\n- **Contextual Q-Links.** In Screen Mode, tap a parameter for the data dial. Up to four related controls appear on the same group of Q-Links across all eight editing pages. On MPC Live III, Q1 is at the bottom. On MPC XL, the four leftmost knobs run from Q4 to Q1, left to right.\n- **Sound design hints.** On OSC, FILTER and LFO, a dark underline or a blue strip suggests a control to try on the dial. Tap it to follow the suggestion or keep your current selection.\n- **Parameter help.** Tap **?** on those three pages for a short explanation of the highlighted Virus TI Snow parameter in the current mode. On **PARAMS**, browse 292 entries in three independent lists for Matrix sources, Soft Knobs and Matrix destinations without changing your sound.\n\nTry tapping **RELEASE** in AMPLIFIER ENVELOPE on FILTER. Use Q4, Q3, Q2 and Q1 for attack, decay, sustain and slope while you adjust release with the data dial.\n\n![OsTirusMPC 1.4 MAIN with CUTOFF 1 selected](https://raw.githubusercontent.com/dnkkit/OsTirusMPC/ostirusmpc-v1.4.0/MAIN-1.4.png)\n\n### Installation\n\nFor Gen 2 standalone MPCs (ARM64) running MPC OS 3.10.1 or later. Supply your own compatible Virus TI Snow firmware.\n\nFor manual installation, download **OsTirusMPC-1.4-MPC-ARM64.zip** below. Back up your projects, firmware and USER library. Move the old plugin folder outside `VST2 Plugins` before copying the new one so obsolete graphics stay out of the installation. Leave `OsTirusData` in place, restore `roms/firmware.bin` and fully restart the MPC.\n\n[Installation guide](https://github.com/dnkkit/OsTirusMPC/blob/ostirusmpc-v1.4.0/INSTALL.md) \u00b7 [Q-Link assignments](https://github.com/dnkkit/OsTirusMPC/blob/ostirusmpc-v1.4.0/Q-LINKS.md) \u00b7 [Parameter reference](https://github.com/dnkkit/OsTirusMPC/blob/ostirusmpc-v1.4.0/PARAMETER-REFERENCE.md)\n\nThe `mpc-aarch64` package is for OpenMPC Plugin Manager. The SDK package, corresponding source archive and SHA256SUMS are attached. [Audio Send 1.0.1](https://github.com/dnkkit/OsTirusMPC/releases/tag/v1.0.0) needs no update.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 31,
+     "downloads": 32,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -134359,7 +134444,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-11-15",
-   "downloads": 2287
+   "downloads": 2288
   },
   {
    "id": "ostirusmpc-audio-send",
@@ -134977,7 +135062,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 819,
+     "downloads": 820,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -135010,7 +135095,7 @@
    "latest_beta": null,
    "updated": "2026-12-06",
    "added": "2026-12-07",
-   "downloads": 819
+   "downloads": 820
   },
   {
    "id": "overtimez",
@@ -135468,7 +135553,7 @@
      "notes": "## Which file do I need?\n\n| You want to | Download |\n| --- | --- |\n| **install or update everything** (recommended) | `oxie16-v2.5.0.zip`, then follow [Installation](https://github.com/JoeKays/mpc-oxi-e16#installation) |\n| **install only the script for the E16**, and choose the other parts yourself | `OXI-E16-for-MPC-2.5.0-mpc-aarch64.zip`, needs Live Library 0.4.0. The Open MPC catalog uses this file, with the Plugin Manager you do not need to download it |\n| **remove everything from the MPC**, any version | `OXIE16Uninstall.zip`, then follow [Uninstall](https://github.com/JoeKays/mpc-oxi-e16#uninstall). Not needed for an update |\n\nYou do not need the two files \"Source code\". For the plugin pages get [Live Web Plugins](https://github.com/JoeKays/mpc-live-web-plugins/releases/latest) as well.\n\n## v2.5.0\n\n*(Released 02.01.2027)*\n\n> **Updating:** run `OXIE16Setup` from the zip as before. `e16mixer.lua` on the E16 is the same as in v2.2.0.\n\n- **The E16 goes on while a window is open on the MPC**, for example Track Settings or the list of insert effects. Before, turning and pressing did nothing then.\n  It only waits while a project is made or loaded.\n\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 3,
+     "downloads": 4,
      "depends": [
       {
        "id": "live-library",
@@ -135985,7 +136070,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-30",
-   "downloads": 93,
+   "downloads": 94,
    "shares_hooks": []
   },
   {
@@ -137107,7 +137192,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Painted-Score-0.5.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Painted-Score-0.5.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nPainted Score 0.5.1: New Banks folder inside the plugin folder: put your pictures there and pick one with the Bank knob on PHOTO, no touch screen needed.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/PaintedScore/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 86,
+     "downloads": 87,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -137392,7 +137477,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-27",
-   "downloads": 381
+   "downloads": 382
   },
   {
    "id": "palettz",
@@ -137490,7 +137575,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Palettz-0.2.4-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Palettz-0.2.4-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nPalettz 0.2.4: Your own .syx files can also go in the Banks folder inside the plugin folder. Factory preset volumes are evened out, so it matches the other GreasyCratez instruments. Saved projects keep their volume.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Palettz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 111,
+     "downloads": 112,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -137775,7 +137860,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-17",
-   "downloads": 965
+   "downloads": 966
   },
   {
    "id": "pawnz",
@@ -137871,7 +137956,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Pawnz-0.1.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Pawnz-0.1.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nPawnz 0.1.1: New Banks folder inside the plugin folder: put your WAV files there and pick one with the Bank Gadget, Bank Cover and Bank Room knobs, no touch screen needed.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Pawnz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 96,
+     "downloads": 97,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -137988,7 +138073,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-30",
-   "downloads": 215
+   "downloads": 216
   },
   {
    "id": "pd-patch-host",
@@ -142877,7 +142962,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Pluckz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Pluckz-0.2.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nPluckz 0.2.1: Factory preset volumes are evened out, so it matches the other GreasyCratez instruments. Saved projects keep their volume.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Pluckz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 130,
+     "downloads": 132,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -142995,7 +143080,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-28",
-   "downloads": 356
+   "downloads": 358
   },
   {
    "id": "pm-app",
@@ -143105,7 +143190,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "openmpc-pm-shim.so calls network (sendto, socket); runs programs (execl, fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 381,
+     "downloads": 383,
      "depends": [],
      "conflicts": [
       "modeslot"
@@ -144121,7 +144206,7 @@
    "latest_beta": null,
    "updated": "2026-12-30",
    "added": "2026-11-24",
-   "downloads": 8595,
+   "downloads": 8597,
    "shares_hooks": [
     {
      "id": "remote",
@@ -145269,7 +145354,7 @@
      "notes": "Effect rack: up to 16 of your installed effects in series plus a parallel section, each with its own skin and presets\n\n**Fixed in 1.5.3:** with an effect whose skin was made by another tool installed (for example the Argevox Ger\u00e4t vocoder), PoliPlug showed only that effect's skin on every page, so the rack couldn't be used. Effects from any skin generator now show only on their own page. (Details: #1)\n\n**For:** second-generation MPCs (MPC Live III, One G2, Key G2, XL) on MPC OS 3.10.1 or later.\n**Tested on:** MPC Live III, MPC OS 3.10.1, with Argevox Ger\u00e4t installed.\n\n**Install / update:** from the Open MPC catalog or the Plugin Manager (Update), or by hand: unzip, copy the folder inside `portable/` into `VST2 Plugins` at the root of a drive, and restart the MPC.\n\n`PoliPlug-1.5.3-mpc-aarch64.zip`\nSHA-256: `755b5790fc7a2cbc19e3b108c681794c3325661f8bc9e09051399c73afc3aa78`\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 689,
+     "downloads": 690,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -145379,7 +145464,7 @@
    "latest_beta": null,
    "updated": "2026-11-26",
    "added": "2026-11-25",
-   "downloads": 1053
+   "downloads": 1054
   },
   {
    "id": "poliwow",
@@ -152120,7 +152205,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 894,
+     "downloads": 895,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -153017,7 +153102,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-11-06",
-   "downloads": 15041
+   "downloads": 15042
   },
   {
    "id": "potentialkits",
@@ -158989,7 +159074,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Prismz-0.1.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Prismz-0.1.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nPrismz 0.1.1: first public release. See the README for what it does and how to install it.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Prismz-0.1.1-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Prismz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 581,
+     "downloads": 582,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -159022,7 +159107,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-21",
-   "downloads": 581
+   "downloads": 582
   },
   {
    "id": "prloguexxl",
@@ -159297,7 +159382,7 @@
      "notes": "- Less work while playing: the sound engine no longer asks the system for memory in every block <!-- no-announce -->\n\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 13,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -160052,7 +160137,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-11-24",
-   "downloads": 29257
+   "downloads": 29260
   },
   {
    "id": "profit-08",
@@ -161069,7 +161154,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1517,
+     "downloads": 1518,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -162002,7 +162087,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-21",
-   "downloads": 18039
+   "downloads": 18040
   },
   {
    "id": "progressor",
@@ -165443,7 +165528,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `RainDropletz-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `RainDropletz-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nA new 3D pedal skin: a rendered pedal on a butcher-block desk with its control deck beside it. Sound, parameters and Q-Link assignments are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `RainDropletz-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/RainDropletz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 567,
+     "downloads": 568,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -165903,7 +165988,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-12-05",
-   "downloads": 2954
+   "downloads": 2955
   },
   {
    "id": "randomizer",
@@ -166001,7 +166086,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Randomizer-0.4.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Randomizer-0.4.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nRemoves the Poly Keys switch added in 0.4.0, which did not work as intended; the keys follow each track's Chord and Mono settings again. Projects saved with 0.4.0 load as before.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Randomizer/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 634,
+     "downloads": 635,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -166291,7 +166376,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 1056
+   "downloads": 1057
   },
   {
    "id": "recorder",
@@ -167615,7 +167700,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Relapse-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Relapse-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nNew 3D PEDAL page with the silver-white pedal and navy side panel. Sound, parameters and Q-Links unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Relapse-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Relapse/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 366,
+     "downloads": 367,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -167994,7 +168079,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-05",
-   "downloads": 2422
+   "downloads": 2423
   },
   {
    "id": "remixxxl",
@@ -169124,7 +169209,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "plugin_list.awk differs from this repo's current copy: review it"
      ],
-     "downloads": 2224,
+     "downloads": 2225,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -169282,7 +169367,7 @@
    "latest_beta": null,
    "updated": "2026-10-23",
    "added": "2026-10-09",
-   "downloads": 6486
+   "downloads": 6487
   },
   {
    "id": "resonz",
@@ -169378,7 +169463,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Resonz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Resonz-0.2.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nFirst public release: a bank of up to 32 resonators with an XY pad, six scales, random retuning and 12 programs.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Resonz-0.2.1-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Resonz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 162,
+     "downloads": 163,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -169411,7 +169496,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-28",
-   "downloads": 162
+   "downloads": 163
   },
   {
    "id": "retrolooper-force",
@@ -170386,7 +170471,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Revolver-0.6.4-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Revolver-0.6.4-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nRevolver 0.6.4: The ROM page also lists files in the Banks folder inside the plugin folder, and Import is on a Q-Link, so it works without a touch screen.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Revolver/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 124,
+     "downloads": 125,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -170943,7 +171028,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-05",
-   "downloads": 2136
+   "downloads": 2137
   },
   {
    "id": "revvy85",
@@ -171175,7 +171260,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Rewindz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Rewindz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nRewindz 0.1.0: first public release. First release: 18 machines, a playable transport with chance and a 16-step timer, 77 programs and a BENT page.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Rewindz-0.1.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Rewindz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 148,
+     "downloads": 149,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -171208,7 +171293,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-30",
-   "downloads": 148
+   "downloads": 149
   },
   {
    "id": "rexz",
@@ -171304,7 +171389,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Rexz-0.1.2-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nRexz 0.1.2: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Rexz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 91,
+     "downloads": 94,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -171421,7 +171506,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 494
+   "downloads": 497
   },
   {
    "id": "riftz",
@@ -171514,7 +171599,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Riftz-0.4.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nRiftz 0.4.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Riftz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 110,
+     "downloads": 112,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -171895,7 +171980,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-06",
-   "downloads": 2173
+   "downloads": 2175
   },
   {
    "id": "rmxxxl",
@@ -172673,7 +172758,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Rockz-0.2.3-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nRockz 0.2.3: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Rockz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 83,
+     "downloads": 84,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -172954,7 +173039,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-15",
-   "downloads": 1062
+   "downloads": 1063
   },
   {
    "id": "rodent-drive",
@@ -173047,7 +173132,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Rodent-Drive-1.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nRodent Drive 1.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/RodentDrive/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 119,
+     "downloads": 123,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -173506,7 +173591,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-05",
-   "downloads": 2768
+   "downloads": 2772
   },
   {
    "id": "rotorz",
@@ -173601,7 +173686,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Rotorz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Rotorz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nRotorz 0.1.0: first public release. First release: four cabinets, adjustable motors, 21 programs and a BENT page.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Rotorz-0.1.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Rotorz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 128,
+     "downloads": 129,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -173634,7 +173719,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-30",
-   "downloads": 128
+   "downloads": 129
   },
   {
    "id": "samplelib",
@@ -173943,7 +174028,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `SampleMorphz-0.1.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `SampleMorphz-0.1.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nSampleMorphz 0.1.1: New Banks folder inside the plugin folder: put your WAV files there and pick one with the Load To and Bank knobs on SAMPLES, no touch screen needed.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/SampleMorphz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 94,
+     "downloads": 95,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -174060,7 +174145,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-30",
-   "downloads": 200
+   "downloads": 201
   },
   {
    "id": "samplepanzer",
@@ -174560,7 +174645,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Saxz-0.3.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Saxz-0.3.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nSaxz 0.3.1: Factory preset volumes are evened out, so it matches the other GreasyCratez instruments. Saved projects keep their volume.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Saxz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 103,
+     "downloads": 106,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -174848,7 +174933,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-30",
-   "downloads": 294
+   "downloads": 297
   },
   {
    "id": "scatterloom",
@@ -176639,7 +176724,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Scrubz-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Scrubz-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nNew 3D look with the pedal and hidden options as two boxes on a desk. Sound, parameters and Q-Links unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Scrubz-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Scrubz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 334,
+     "downloads": 335,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -176931,7 +177016,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-11",
-   "downloads": 1590
+   "downloads": 1591
   },
   {
    "id": "sculpt",
@@ -177039,7 +177124,7 @@
       "Plugin Skins/grn_pix_8.png is 25200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/grn_pix_9.png is 25200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 1665,
+     "downloads": 1668,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -177072,7 +177157,7 @@
    "latest_beta": null,
    "updated": "2026-11-23",
    "added": "2026-11-24",
-   "downloads": 1665
+   "downloads": 1668
   },
   {
    "id": "setbfree-organ",
@@ -178397,7 +178482,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Shadowz-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Shadowz-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nA new 3D pedal skin: a rendered pedal on a butcher-block desk with its control deck beside it. The Q-Link columns moved from the pedal face to the deck; the mapping is the same. Sound, parameters and Q-Link assignments are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Shadowz-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Shadowz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 457,
+     "downloads": 458,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -178685,7 +178770,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-12-09",
-   "downloads": 1805
+   "downloads": 1806
   },
   {
    "id": "shapey-5-band-eq",
@@ -179123,7 +179208,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 999,
+     "downloads": 1000,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -179369,7 +179454,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-10-26",
-   "downloads": 7307
+   "downloads": 7308
   },
   {
    "id": "poli-shhhhh",
@@ -179582,7 +179667,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Shufflez-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Shufflez-0.2.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nFirst public release: a micro-montage shuffler with pitch slides, feedback, Reverse, Freeze and 12 programs.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Shufflez-0.2.1-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Shufflez/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 177,
+     "downloads": 178,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -179615,7 +179700,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-28",
-   "downloads": 177
+   "downloads": 178
   },
   {
    "id": "sidboy",
@@ -180090,7 +180175,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Sinewz-0.3.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Sinewz-0.3.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nA new 3D pedal skin: a rendered pedal on a butcher-block desk with its control deck beside it. Sound, parameters and Q-Link assignments are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Sinewz-0.3.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Sinewz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 387,
+     "downloads": 388,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -180209,7 +180294,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-12-14",
-   "downloads": 773
+   "downloads": 774
   },
   {
    "id": "sinwarp",
@@ -180414,7 +180499,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Sirenz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Sirenz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nSirenz 0.1.0: first public release. First release: 32 siren cards, tape echo, spring tank, stepped high-pass, six performance keys, a touch pad and 64 programs.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Sirenz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 142,
+     "downloads": 143,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -180447,7 +180532,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-30",
-   "downloads": 142
+   "downloads": 143
   },
   {
    "id": "sitarz",
@@ -180543,7 +180628,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Sitarz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nSitarz 0.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Sitarz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 82,
+     "downloads": 84,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -180660,7 +180745,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-20",
-   "downloads": 493
+   "downloads": 495
   },
   {
    "id": "sixteen04",
@@ -180753,7 +180838,7 @@
      "notes": "Share a whole preset as a small text file, plus swing for each page and a pitch envelope for every voice.\n\n### Preset files\n- **New FILES page** (press SET twice). SAVE AS NEW writes what you hear, sequence, voices, effects and patch cables, to one text file. Send it to someone, and they can load it on any Sixteen04: MPC, Windows or Linux.\n- **Rename and delete on the spot**: the pencil opens an on-screen keyboard, the bin asks before it deletes.\n- The files live outside the plugin, so an update never touches them: `Sixteen04 Presets` at the top of any MPC drive, `%APPDATA%\\Sixteen04\\Presets` on Windows, `~/.local/share/Sixteen04/Presets` on Linux.\n- You can read and write them by hand or from a script: see the [guide](https://github.com/esazhin/sixteen04/blob/v0.5.0/docs/PRESET_FILES.md).\n- QUALITY, MAX VOICES, MIDI OUT, OUTPUTS and FX MODE are not in the file. They stay as each machine has them.\n\n### Sequencer and voices\n- **SWING** for each page, 50 to 75 %: every second step comes later.\n- **PITCH envelope** for each voice: AMOUNT up to 48 semitones up or down, and DECAY.\n- **Clearer VOICE page**: the cards now say what they are, ENVELOPES (AMP / FILTER / PITCH), FILTER (MAIN / MORE) and SENDS, and the sends are named after their effect: DRIVE, CHORUS, DELAY, REVERB. Hosts show the same names.\n\n### Updating\n- Saved projects and presets load as before; new parameters are added at the end.\n- On the MPC, save your project, then remove Sixteen04 from your tracks and add it again. An instance that was already on a track keeps its old Q-Link layout.\n\nTested on MPC Live III with MPC OS 3.11.\n\n### Downloads\nAll builds are GPL-3.0-or-later.\n- `Sixteen04-0.5.0-mpc-sdk.zip`: MPC standalone (copy `esazhin - VST - Sixteen04` into `VST2 Plugins` on your MPC drive)\n- `Sixteen04-0.5.0-windows-x86_64-vst3.zip`: Windows VST3 (`C:\\Program Files\\Common Files\\VST3\\`)\n- `Sixteen04-0.5.0-windows-x86_64-clap.zip`: Windows CLAP (`C:\\Program Files\\Common Files\\CLAP\\`)\n- `Sixteen04-0.5.0-linux-x86_64-vst3.zip`: Linux VST3 (`~/.vst3/`)\n- `Sixteen04-0.5.0-linux-x86_64.clap`: Linux CLAP (`~/.clap/`)\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 37,
+     "downloads": 39,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -181300,7 +181385,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-06",
-   "downloads": 2658
+   "downloads": 2660
   },
   {
    "id": "skullcrushz",
@@ -181393,7 +181478,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Skullcrushz-0.4.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nSkullcrushz 0.4.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Skullcrushz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 96,
+     "downloads": 97,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -181774,7 +181859,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-06",
-   "downloads": 2054
+   "downloads": 2055
   },
   {
    "id": "skywave",
@@ -182215,7 +182300,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Slicez-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Slicez-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nNew 3D pedal skin: rendered enclosure, real knobs with engraved pointers, raised pad with the Greasy.wtf mark. No parameter, Q-Link or sound change. Tested on an MPC Key 61 (MPC OS 3.11.0.12).\n\n---\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Slicez-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Slicez/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 547,
+     "downloads": 548,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -182586,7 +182671,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-09",
-   "downloads": 2246
+   "downloads": 2247
   },
   {
    "id": "slow-ops-looper",
@@ -182816,7 +182901,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Sneakz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Sneakz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nSneakz 0.1.0: first public release. First release: 10 ms to 6 s with curves, fired by playing, hand or clock, or as a tremolo, 22 programs and a BENT page.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample). Download `Sneakz-0.1.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Sneakz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 111,
+     "downloads": 112,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -182849,7 +182934,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-30",
-   "downloads": 111
+   "downloads": 112
   },
   {
    "id": "soniqvx",
@@ -183945,7 +184030,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Spacez-0.2.2-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nSpacez 0.2.2: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Spacez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 99,
+     "downloads": 100,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -184062,7 +184147,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 495
+   "downloads": 496
   },
   {
    "id": "spiralz",
@@ -185639,7 +185724,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Squashz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nSquashz 0.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Squashz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 88,
+     "downloads": 89,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -185930,7 +186015,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-11",
-   "downloads": 1417
+   "downloads": 1418
   },
   {
    "id": "squealz",
@@ -186819,7 +186904,7 @@
      "notes": "**The Elektron-style sequencing workflow on your MPC: hold a step, turn a Q-Link, and only this step changes.** New in 1.3.2: mute tracks with the pads, play all 16 tracks without recording, and choose tracks silently. You get both plugins here: Steg 1.3.2 and Steg Send 1.3.2.\r\n\r\n![Steg's first page](https://raw.githubusercontent.com/johnphotoholic/Steg-for-MPC-3.x/v1.3.2/docs/screenshots/tracks.png)\r\n\r\n> [!NOTE]\r\n> **Projects from 1.3 keep working.** Replace the two folders, restart the MPC, and go on.\r\n\r\n> [!WARNING]\r\n> **Coming from 1.2.5 or older? Start a new project.** Finish and save your old projects with the old version first, before you update. The pages have new places since 1.3, so in an older project the Q-Links turn the wrong things on several pages.\r\n\r\n> [!IMPORTANT]\r\n> **Set the MIDI input of the Steg track to the pads:** in the settings of the track, **MIDI Input Port**, not All Ports. On All Ports, a connected keyboard can set steps too. This is easy to miss.\r\n\r\n## New\r\n\r\n### The pads as track mutes\r\n\r\n![The MIXER page with PADS on MUTE](https://raw.githubusercontent.com/johnphotoholic/Steg-for-MPC-3.x/v1.3.2/docs/screenshots/mixer.png)\r\n\r\nThe pages of MIX/FX have a new key, PADS. **MUTE:** pad 1 mutes track 1, pad 2 track 2, and so on, like Pad Mute on the MPC (#10). The lights show it: red is muted, yellow is solo, green plays. **STEPS:** the pads set steps, as before.\r\n\r\n### LIVE: play the 16 tracks without recording\r\n\r\nWith PADS on 16 TRACKS, each pad now plays its own track on the LIVE page, also while LIVE is off (#8). It only plays then and writes nothing. Before, the pads set steps in the chosen track. ONE TRACK and all other pages stay as they were.\r\n\r\n### TRACK SOUND\r\n\r\n![The SETUP page](https://raw.githubusercontent.com/johnphotoholic/Steg-for-MPC-3.x/v1.3.2/docs/screenshots/setup.png)\r\n\r\nA new key on SETUP. Switch it off, and you choose tracks silently, for example on stage (#9). It is on at first, so nothing changes until you tap it.\r\n\r\n## Changed\r\n\r\n- **LAYOUT on MPCs with four Q-Links** is arranged anew, so that the MPC's orange frame no longer crosses its keys (#4). Each row has four Q-Links at the left and eight parameters at the right, and the frame shows which four your knobs turn. This is not confirmed on such an MPC yet. Please tell us in the [issues](https://github.com/johnphotoholic/Steg-for-MPC-3.x/issues) how it looks on yours.\r\n- **The keys at the bottom of MIX/FX** are a little narrower, to make room for PADS.\r\n\r\n## Did you skip 1.3.1?\r\n\r\nThen these are new for you, too:\r\n\r\n- **Loop the bars you work on:** tap a bar on TRACKS twice, quickly. Add others the same way.\r\n- **LIVE, a track on each pad:** play all 16 tracks at once, like a drum kit.\r\n- **Your colour:** what plays is pink now. Or choose orange, blue or grey on SETUP. Steps with a lock are violet.\r\n- **The Q-Link for the bars** no longer jumps when you turn it back.\r\n\r\nComing from 1.2.5 or older, there is much more: the [README](https://github.com/johnphotoholic/Steg-for-MPC-3.x#new-in-13) lists everything that is new in 1.3.\r\n\r\nThe [list of changes](https://github.com/johnphotoholic/Steg-for-MPC-3.x/blob/main/CHANGELOG.md) has the details.\r\n\r\n**New to Steg?** Parameter locks, automation, LIVE, 150 beats, 73 grooves, song mode, LFOs, mixer: the [README](https://github.com/johnphotoholic/Steg-for-MPC-3.x#all-features) lists all features. There is a [tutorial on YouTube](https://youtu.be/hdB9zkR_fhs). It shows an older version, and a new one for 1.3 will follow.\r\n\r\n## Install\r\n\r\n1. On the MPC, open **Preferences > Enhancements (Beta)** and switch on **Enable Enhancements** and **External Plugin Support**.\r\n2. Download `Steg-and-Steg-Send-1.3.2.zip` below and unpack it.\r\n3. Copy both folders into a folder named `VST2 Plugins` at the top of your MPC's drive, a USB drive or an SD card.\r\n4. Restart the MPC and put Steg on a new plugin track. It is in the browser under **External Plugins**.\r\n5. Set the **MIDI Input Port** of this track to the pads.\r\n\r\n## Update\r\n\r\n1. Save your project.\r\n2. Delete the two old folders in `VST2 Plugins`, copy both new ones there and restart the MPC.\r\n3. **From 1.3:** open your projects as usual. **From 1.2.5 or older:** start a new project, and keep the zip of the old version for your old ones.\r\n\r\nThe [README](https://github.com/johnphotoholic/Steg-for-MPC-3.x#install) has every step, and the [manual](https://github.com/johnphotoholic/Steg-for-MPC-3.x/blob/main/docs/MANUAL.md) explains every control. The other zips are for the Open MPC catalog and its installers.\r\n\r\n**You need** MPC OS 3.10.1 or later. Made and tested on an MPC XL with MPC OS 3.11. Users run Steg on an MPC One+ and an MPC Live, too. If you have another model, please tell us in the [issues](https://github.com/johnphotoholic/Steg-for-MPC-3.x/issues) how it goes.\r\n\r\nSome beats and grooves come from the Groove MIDI Dataset by Google LLC (CC BY 4.0), see NOTICE.txt.\r\n\r\nSteg is a free hobby project, not affiliated with or endorsed by Elektron, Akai or inMusic.",
      "yanked": false,
      "warnings": [],
-     "downloads": 8,
+     "downloads": 9,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -187470,7 +187555,7 @@
    ],
    "maintenance": {
     "archived": false,
-    "open_issues": 4,
+    "open_issues": 5,
     "unanswered": 0
    },
    "tier": "verified",
@@ -187486,7 +187571,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-28",
-   "downloads": 565
+   "downloads": 566
   },
   {
    "id": "steg-send",
@@ -187577,7 +187662,7 @@
      "notes": "**The Elektron-style sequencing workflow on your MPC: hold a step, turn a Q-Link, and only this step changes.** New in 1.3.2: mute tracks with the pads, play all 16 tracks without recording, and choose tracks silently. You get both plugins here: Steg 1.3.2 and Steg Send 1.3.2.\r\n\r\n![Steg's first page](https://raw.githubusercontent.com/johnphotoholic/Steg-for-MPC-3.x/v1.3.2/docs/screenshots/tracks.png)\r\n\r\n> [!NOTE]\r\n> **Projects from 1.3 keep working.** Replace the two folders, restart the MPC, and go on.\r\n\r\n> [!WARNING]\r\n> **Coming from 1.2.5 or older? Start a new project.** Finish and save your old projects with the old version first, before you update. The pages have new places since 1.3, so in an older project the Q-Links turn the wrong things on several pages.\r\n\r\n> [!IMPORTANT]\r\n> **Set the MIDI input of the Steg track to the pads:** in the settings of the track, **MIDI Input Port**, not All Ports. On All Ports, a connected keyboard can set steps too. This is easy to miss.\r\n\r\n## New\r\n\r\n### The pads as track mutes\r\n\r\n![The MIXER page with PADS on MUTE](https://raw.githubusercontent.com/johnphotoholic/Steg-for-MPC-3.x/v1.3.2/docs/screenshots/mixer.png)\r\n\r\nThe pages of MIX/FX have a new key, PADS. **MUTE:** pad 1 mutes track 1, pad 2 track 2, and so on, like Pad Mute on the MPC (#10). The lights show it: red is muted, yellow is solo, green plays. **STEPS:** the pads set steps, as before.\r\n\r\n### LIVE: play the 16 tracks without recording\r\n\r\nWith PADS on 16 TRACKS, each pad now plays its own track on the LIVE page, also while LIVE is off (#8). It only plays then and writes nothing. Before, the pads set steps in the chosen track. ONE TRACK and all other pages stay as they were.\r\n\r\n### TRACK SOUND\r\n\r\n![The SETUP page](https://raw.githubusercontent.com/johnphotoholic/Steg-for-MPC-3.x/v1.3.2/docs/screenshots/setup.png)\r\n\r\nA new key on SETUP. Switch it off, and you choose tracks silently, for example on stage (#9). It is on at first, so nothing changes until you tap it.\r\n\r\n## Changed\r\n\r\n- **LAYOUT on MPCs with four Q-Links** is arranged anew, so that the MPC's orange frame no longer crosses its keys (#4). Each row has four Q-Links at the left and eight parameters at the right, and the frame shows which four your knobs turn. This is not confirmed on such an MPC yet. Please tell us in the [issues](https://github.com/johnphotoholic/Steg-for-MPC-3.x/issues) how it looks on yours.\r\n- **The keys at the bottom of MIX/FX** are a little narrower, to make room for PADS.\r\n\r\n## Did you skip 1.3.1?\r\n\r\nThen these are new for you, too:\r\n\r\n- **Loop the bars you work on:** tap a bar on TRACKS twice, quickly. Add others the same way.\r\n- **LIVE, a track on each pad:** play all 16 tracks at once, like a drum kit.\r\n- **Your colour:** what plays is pink now. Or choose orange, blue or grey on SETUP. Steps with a lock are violet.\r\n- **The Q-Link for the bars** no longer jumps when you turn it back.\r\n\r\nComing from 1.2.5 or older, there is much more: the [README](https://github.com/johnphotoholic/Steg-for-MPC-3.x#new-in-13) lists everything that is new in 1.3.\r\n\r\nThe [list of changes](https://github.com/johnphotoholic/Steg-for-MPC-3.x/blob/main/CHANGELOG.md) has the details.\r\n\r\n**New to Steg?** Parameter locks, automation, LIVE, 150 beats, 73 grooves, song mode, LFOs, mixer: the [README](https://github.com/johnphotoholic/Steg-for-MPC-3.x#all-features) lists all features. There is a [tutorial on YouTube](https://youtu.be/hdB9zkR_fhs). It shows an older version, and a new one for 1.3 will follow.\r\n\r\n## Install\r\n\r\n1. On the MPC, open **Preferences > Enhancements (Beta)** and switch on **Enable Enhancements** and **External Plugin Support**.\r\n2. Download `Steg-and-Steg-Send-1.3.2.zip` below and unpack it.\r\n3. Copy both folders into a folder named `VST2 Plugins` at the top of your MPC's drive, a USB drive or an SD card.\r\n4. Restart the MPC and put Steg on a new plugin track. It is in the browser under **External Plugins**.\r\n5. Set the **MIDI Input Port** of this track to the pads.\r\n\r\n## Update\r\n\r\n1. Save your project.\r\n2. Delete the two old folders in `VST2 Plugins`, copy both new ones there and restart the MPC.\r\n3. **From 1.3:** open your projects as usual. **From 1.2.5 or older:** start a new project, and keep the zip of the old version for your old ones.\r\n\r\nThe [README](https://github.com/johnphotoholic/Steg-for-MPC-3.x#install) has every step, and the [manual](https://github.com/johnphotoholic/Steg-for-MPC-3.x/blob/main/docs/MANUAL.md) explains every control. The other zips are for the Open MPC catalog and its installers.\r\n\r\n**You need** MPC OS 3.10.1 or later. Made and tested on an MPC XL with MPC OS 3.11. Users run Steg on an MPC One+ and an MPC Live, too. If you have another model, please tell us in the [issues](https://github.com/johnphotoholic/Steg-for-MPC-3.x/issues) how it goes.\r\n\r\nSome beats and grooves come from the Groove MIDI Dataset by Google LLC (CC BY 4.0), see NOTICE.txt.\r\n\r\nSteg is a free hobby project, not affiliated with or endorsed by Elektron, Akai or inMusic.",
      "yanked": false,
      "warnings": [],
-     "downloads": 8,
+     "downloads": 9,
      "depends": [
       {
        "id": "steg",
@@ -188372,7 +188457,7 @@
    ],
    "maintenance": {
     "archived": false,
-    "open_issues": 4,
+    "open_issues": 5,
     "unanswered": 0
    },
    "tier": "verified",
@@ -188388,7 +188473,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-29",
-   "downloads": 379
+   "downloads": 380
   },
   {
    "id": "stempc",
@@ -188520,7 +188605,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "portable/jhirn - VST - steMPC/stempc.so calls network (sendto, socket); runs programs (posix_spawn): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 100,
+     "downloads": 101,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -188692,7 +188777,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-28",
-   "downloads": 416
+   "downloads": 417
   },
   {
    "id": "stepfx",
@@ -190810,7 +190895,7 @@
       "Plugin Skins/fader_290.png is 29290 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/fader_300.png is 30300 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 160,
+     "downloads": 161,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -191285,7 +191370,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-05",
-   "downloads": 2918
+   "downloads": 2919
   },
   {
    "id": "strataz",
@@ -191380,7 +191465,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Strataz-0.1.2-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Strataz-0.1.2-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nStrataz 0.1.2: New Banks folder inside the plugin folder: put your WAV files there and pick one with the Load To and Bank knobs on SAMPLE, no touch screen needed.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Strataz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 111,
+     "downloads": 113,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -191581,7 +191666,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-26",
-   "downloads": 459
+   "downloads": 461
   },
   {
    "id": "stream",
@@ -192233,7 +192318,7 @@
      "warnings": [
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 2125,
+     "downloads": 2127,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -192266,7 +192351,7 @@
    "latest_beta": null,
    "updated": "2026-11-29",
    "added": "2026-11-29",
-   "downloads": 1746
+   "downloads": 1748
   },
   {
    "id": "strumz",
@@ -194380,7 +194465,7 @@
      "url": "https://github.com/deanslamajr/emh-mpc-plugins/releases/download/swlt-v0.6.1/Super-Wavetable-LFO-Turbo-0.6.1-mpc-aarch64.zip",
      "date": "2026-12-15",
      "channel": "stable",
-     "notes": "Super Wavetable LFO Turbo 0.6.1. An LFO with 26 wavetables that sends four destinations as MIDI CC, NRPN or pitch bend through its own MIDI port. It makes no sound. For Gen2 MPC devices (aarch64), tested on an MPC Live III with MPC 3.10.0.\n\nThe manual is in [plugin/swlt/README.md](https://github.com/deanslamajr/emh-mpc-plugins/blob/swlt-v0.6.1/plugin/swlt/README.md).\n\n## What changed in 0.6.1\n\nThe TRACE choice now stays across installs and updates. The plugin keeps it in a `prefs/` folder inside the plugin folder, and the installer keeps that folder when you upgrade or uninstall. The update from 0.6.0 itself still resets the TRACE choice once, because 0.6.0 kept it in a place that the installer replaces. Set TRACE again once after this update; from then on it stays.\n\n## Requirements\n\n- A Gen2 MPC OS standalone device (64-bit ARM, aarch64: MPC Live III and the other 64-bit models) on MPC OS 3.x.\n  The installer refuses anything else (the 32-bit Force, MPC Live / Live II, One, X and Key 61 need the `-mpc-armv7.zip` build).\n- **Root shell access** (SSH) to the device, for the scripted install below. Stock MPC OS doesn't offer this; you need a\n  modded unit. On MPC OS 3.10.1 and later you can skip it entirely: copy the plugin folder into `VST2 Plugins` (next section).\n- On MPC OS 3.10.1 and later, plugins go in `VST2 Plugins/` at the root of a drive (**`/nvme/VST2 Plugins`** on a Live III),\n  which is not a content location: no `MPC.settings` entry and no `SynthContentLocations` check apply to it.\n- Before MPC OS 3.10.1, Gen2 devices keep plugins in the internal drive's Synths folder, and the folder differs:\n  **`/nvme/Synths`** on a Live III, **`/storage/Synths`** on an MPC One. It must be one of the folders listed under\n  `SynthContentLocations` in `/data/Settings/MPC/MPC.settings` (MPC draws a plugin's skin only from a listed folder):\n  `grep -A6 SynthContentLocations /data/Settings/MPC/MPC.settings`. Use that folder wherever this guide says\n  `<your Synths folder>`.\n  Tested on an MPC Live III. Installing plugins this way is unofficial: back up first, use at your own risk.\n\n## MPC OS 3.10.1 and later\n\nWith Preferences, Enhancements, **External Plugin Support** on, MPC lists the plugin folders in `VST2 Plugins/` at the root\nof a drive (`/sdcard/VST2 Plugins/` on a Gen1 internal drive, `/nvme/VST2 Plugins/` on a Live III). Copy `portable/EMH - VST - Super Wavetable LFO Turbo/`\nthere and restart MPC: no root shell and no settings edit needed. Create the folder first if the drive hasn't got one yet.\nThe scripted install below uses that folder too, and finds it once it exists.\n\n## Install (scripted)\n\n1. Unzip, then copy the whole folder to the device, e.g. `scp -r Super-Wavetable-LFO-Turbo-0.6.1 root@<device-ip>:/tmp/`\n2. Run it: `ssh root@<device-ip> sh /tmp/Super-Wavetable-LFO-Turbo-0.6.1/install.sh -t '<your Synths folder>'` (on MPC OS 3.10.1 and later, leave out `-t`)\n\nThe installer checks the device, **stops MPC** (save your project first), copies `portable/EMH - VST - Super Wavetable LFO Turbo/` (the plugin, its skin\nand its data, as one folder) into the folder this MPC OS loads plugins from (on MPC OS 3.10.1 and later `<drive>/VST2 Plugins`\non an internal or external drive, when that folder exists or already holds this plugin; before 3.10.1 `<your Synths folder>`; it prints\nthe one it uses), backs up\n`MPC.settings`, adds the plugin to MPC's plugin list from the folder's `plugin-meta.xml` and starts MPC again. Running it again upgrades in place, keeping your own files.\nAn older install of this plugin (the previous layout, with the `.so` in `/sdcard/vst`) is replaced, not duplicated.\n`-y` skips the confirmation prompt; `-t <folder>` installs into another Synths folder (for example on a card).\n\nYour own files go in `prefs/` inside the plugin folder (`<your Synths folder>/EMH - VST - Super Wavetable LFO Turbo/`); the installer keeps them when you upgrade and uninstall, and moves them there from the old `/sdcard/vst` location if you had installed the plugin that way.\n\nThen add **Super Wavetable LFO Turbo** to a track from the plugin browser (Instrument plugins). Its screen appears in the plugin view,\nand the Q-Links follow the page.\n\n## Uninstall\n\n`ssh root@<device-ip> sh /tmp/Super-Wavetable-LFO-Turbo-0.6.1/uninstall.sh` removes the plugin folder and the plugin-list entry (it also stops and\nrestarts MPC). Projects that use the plugin will load without it. Files you added yourself are kept.\n\nsha256 of the zip: `f66a8a9fd5088ee6bf1dffb8642a4268c4f36999b08b9e61b2bfc3c02ce2a812`\n",
+     "notes": "Super Wavetable LFO Turbo 0.6.1. An LFO with 26 wavetables that sends four destinations as MIDI CC, NRPN or pitch bend through its own MIDI port. It makes no sound. For Gen2 MPC devices (aarch64), tested on an MPC Live III with MPC 3.10.0.\n\nThe manual is in [plugin/swlt/README.md](https://github.com/deanslamajr/emh-mpc-plugins/blob/swlt-v0.6.1/plugin/swlt/README.md).\n\n## What changed in 0.6.1\n\nThe TRACE choice now stays across installs and updates. The plugin keeps it in a `prefs/` folder inside the plugin folder, and the installer keeps that folder when you upgrade or uninstall. The update from 0.6.0 itself still resets the TRACE choice once, because 0.6.0 kept it in a place that the installer replaces. Set TRACE again once after this update; from then on it stays.\n\n## Known problems\n\nKnown problems in 0.6.1, seen on MPC firmware 3.10.1.12. If a project has more than one copy of the plugin, do not delete a copy that you added before another one: after the next load the remaining copies take the lower port names, and a track can then receive the wrong copy or nothing. If that has happened, choose the plugin's port again as the input of each affected track and save. A tempo change while the sequence plays restarts the LFO and ends a One-shot early; stopping and starting again should put it back in step, but we have not tested that. Switch LOG off before you save a project, because the file `swlt.log` in the plugin folder grows without a limit while LOG is on. To get the space back, delete the file while no project with the plugin is open, or restart the MPC after you delete it.\n\n## Requirements\n\n- A Gen2 MPC OS standalone device (64-bit ARM, aarch64: MPC Live III and the other 64-bit models) on MPC OS 3.x.\n  The installer refuses anything else (the 32-bit Force, MPC Live / Live II, One, X and Key 61 need the `-mpc-armv7.zip` build).\n- **Root shell access** (SSH) to the device, for the scripted install below. Stock MPC OS doesn't offer this; you need a\n  modded unit. On MPC OS 3.10.1 and later you can skip it entirely: copy the plugin folder into `VST2 Plugins` (next section).\n- On MPC OS 3.10.1 and later, plugins go in `VST2 Plugins/` at the root of a drive (**`/nvme/VST2 Plugins`** on a Live III),\n  which is not a content location: no `MPC.settings` entry and no `SynthContentLocations` check apply to it.\n- Before MPC OS 3.10.1, Gen2 devices keep plugins in the internal drive's Synths folder, and the folder differs:\n  **`/nvme/Synths`** on a Live III, **`/storage/Synths`** on an MPC One. It must be one of the folders listed under\n  `SynthContentLocations` in `/data/Settings/MPC/MPC.settings` (MPC draws a plugin's skin only from a listed folder):\n  `grep -A6 SynthContentLocations /data/Settings/MPC/MPC.settings`. Use that folder wherever this guide says\n  `<your Synths folder>`.\n  Tested on an MPC Live III. Installing plugins this way is unofficial: back up first, use at your own risk.\n\n## MPC OS 3.10.1 and later\n\nWith Preferences, Enhancements, **External Plugin Support** on, MPC lists the plugin folders in `VST2 Plugins/` at the root\nof a drive (`/sdcard/VST2 Plugins/` on a Gen1 internal drive, `/nvme/VST2 Plugins/` on a Live III). Copy `portable/EMH - VST - Super Wavetable LFO Turbo/`\nthere and restart MPC: no root shell and no settings edit needed. Create the folder first if the drive hasn't got one yet.\nThe scripted install below uses that folder too, and finds it once it exists.\n\n## Install (scripted)\n\n1. Unzip, then copy the whole folder to the device, e.g. `scp -r Super-Wavetable-LFO-Turbo-0.6.1 root@<device-ip>:/tmp/`\n2. Run it: `ssh root@<device-ip> sh /tmp/Super-Wavetable-LFO-Turbo-0.6.1/install.sh -t '<your Synths folder>'` (on MPC OS 3.10.1 and later, leave out `-t`)\n\nThe installer checks the device, **stops MPC** (save your project first), copies `portable/EMH - VST - Super Wavetable LFO Turbo/` (the plugin, its skin\nand its data, as one folder) into the folder this MPC OS loads plugins from (on MPC OS 3.10.1 and later `<drive>/VST2 Plugins`\non an internal or external drive, when that folder exists or already holds this plugin; before 3.10.1 `<your Synths folder>`; it prints\nthe one it uses), backs up\n`MPC.settings`, adds the plugin to MPC's plugin list from the folder's `plugin-meta.xml` and starts MPC again. Running it again upgrades in place, keeping your own files.\nAn older install of this plugin (the previous layout, with the `.so` in `/sdcard/vst`) is replaced, not duplicated.\n`-y` skips the confirmation prompt; `-t <folder>` installs into another Synths folder (for example on a card).\n\nYour own files go in `prefs/` inside the plugin folder (`<your Synths folder>/EMH - VST - Super Wavetable LFO Turbo/`); the installer keeps them when you upgrade and uninstall, and moves them there from the old `/sdcard/vst` location if you had installed the plugin that way.\n\nThen add **Super Wavetable LFO Turbo** to a track from the plugin browser (Instrument plugins). Its screen appears in the plugin view,\nand the Q-Links follow the page.\n\n## Uninstall\n\n`ssh root@<device-ip> sh /tmp/Super-Wavetable-LFO-Turbo-0.6.1/uninstall.sh` removes the plugin folder and the plugin-list entry (it also stops and\nrestarts MPC). Projects that use the plugin will load without it. Files you added yourself are kept.\n\nsha256 of the zip: `f66a8a9fd5088ee6bf1dffb8642a4268c4f36999b08b9e61b2bfc3c02ce2a812`\n",
      "yanked": false,
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
@@ -195420,7 +195505,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Swellz-0.1.3-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nSwellz 0.1.3: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Swellz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 110,
+     "downloads": 112,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -195539,7 +195624,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-14",
-   "downloads": 695
+   "downloads": 697
   },
   {
    "id": "swoopz",
@@ -195634,7 +195719,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Swoopz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nSwoopz 0.2.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Swoopz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 91,
+     "downloads": 92,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -195754,7 +195839,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-15",
-   "downloads": 620
+   "downloads": 621
   },
   {
    "id": "frq-107",
@@ -195968,7 +196053,7 @@
       "Plugin Skins/slider_red.png is 20944 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "SDK zip not listed: the SDK zip should hold only 'DUCKTILAR - VST - Syncutor SY-16', it holds ['DUCKTILAR - VST - Syncutor SY-16', 'INSTALL.txt']"
      ],
-     "downloads": 150,
+     "downloads": 151,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -196426,7 +196511,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-14",
-   "downloads": 1592
+   "downloads": 1593
   },
   {
    "id": "synthyboy",
@@ -200204,7 +200289,7 @@
      "notes": "**TB 1200 1.0.4**\n\n- The plugin opens with no factory preset. The pads start empty, already set as kick, snare, and the rest. Press NEW KIT to fill them.\n- RECALL KIT sits on SETUP, to the right of RESCAN SAMPLES. It puts the last kit you loaded back on the pads, including after you close the plugin and open it again. Press it again to swap back.\n- Tom, bell, stab, and fx are their own types. What was melodic is now instrument. OTHER leaves out breaks and instruments.\n- Every drum hit is kept only if it is 2 MB or smaller.\n- The status window flashes KIT LOADED and KIT EXPORTED.\n\nThe Live III test on file is for this build: MPC OS 3.11.0, 2027-01-02. Other models are not guaranteed yet.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 4,
+     "downloads": 7,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -200629,7 +200714,7 @@
    "latest_beta": null,
    "updated": "2027-01-02",
    "added": "2026-12-24",
-   "downloads": 439
+   "downloads": 442
   },
   {
    "id": "terrarium",
@@ -202044,7 +202129,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Tidez-0.1.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nTidez 0.1.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Tidez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 87,
+     "downloads": 88,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -202161,7 +202246,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-21",
-   "downloads": 441
+   "downloads": 442
   },
   {
    "id": "timerizz",
@@ -202846,7 +202931,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Tire-Firez-0.4.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nTire Firez 0.4.1: the pedal and its control deck now lie on a butcher-block desk. New look only: sound, settings and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/TireFirez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 106,
+     "downloads": 107,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -203227,7 +203312,7 @@
    "latest_beta": null,
    "updated": "2027-01-01",
    "added": "2026-12-06",
-   "downloads": 2092
+   "downloads": 2093
   },
   {
    "id": "toucheq-8",
@@ -214649,7 +214734,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "plugin_list.awk differs from this repo's current copy: review it"
      ],
-     "downloads": 2185,
+     "downloads": 2186,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -214875,7 +214960,7 @@
    "latest_beta": null,
    "updated": "2026-10-23",
    "added": "2026-10-10",
-   "downloads": 5334
+   "downloads": 5335
   },
   {
    "id": "vhs-vibes",
@@ -219832,7 +219917,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Wavez-0.4.3-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Wavez-0.4.3-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nWavez 0.4.3: Factory preset volumes are evened out, so it matches the other GreasyCratez instruments. Saved projects keep their volume.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample).\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Wavez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).\nThe plugins are free. [Leave a tip](https://ko-fi.com/greazy).",
      "yanked": false,
      "warnings": [],
-     "downloads": 186,
+     "downloads": 187,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -220114,7 +220199,7 @@
    "latest_beta": null,
    "updated": "2026-12-31",
    "added": "2026-12-17",
-   "downloads": 1393
+   "downloads": 1394
   },
   {
    "id": "wavrec",
@@ -220866,7 +220951,7 @@
       "portable/L'Cronx - VST - WEBSHRUB/webshrub.so calls network (connect, recv, send, socket); runs programs (execv, execve, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1371,
+     "downloads": 1373,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -220892,7 +220977,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 935
+   "downloads": 937
   },
   {
    "id": "weepz",
@@ -227563,7 +227648,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 578,
+     "downloads": 580,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -227652,7 +227737,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1376,
+     "downloads": 1378,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -227754,7 +227839,7 @@
    "latest_beta": "0.2.1",
    "updated": "2026-12-17",
    "added": "2026-12-04",
-   "downloads": 1633
+   "downloads": 1637
   },
   {
    "id": "piamb",
@@ -227974,7 +228059,7 @@
       "Plugin Skins/seg10.png is 307200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/seg11.png is 307200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 172,
+     "downloads": 173,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -228007,7 +228092,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-10-31",
-   "downloads": 172
+   "downloads": 173
   },
   {
    "id": "pimorph",
@@ -228742,7 +228827,7 @@
    "verified_on": [
     "gen2"
    ],
-   "downloads": 7977,
+   "downloads": 7980,
    "updated": "2026-12-06",
    "added": "2026-12-06"
   },
@@ -228779,7 +228864,7 @@
    },
    "tier": "listed",
    "verified_on": [],
-   "downloads": 120399,
+   "downloads": 120405,
    "updated": "2026-11-20",
    "added": "2026-11-01"
   },
@@ -228844,7 +228929,7 @@
    },
    "tier": "listed",
    "verified_on": [],
-   "downloads": 67127,
+   "downloads": 67128,
    "updated": "2026-10-05",
    "added": "2026-10-03"
   },
@@ -228880,7 +228965,7 @@
    "verified_on": [
     "gen1"
    ],
-   "downloads": 1657,
+   "downloads": 1658,
    "updated": "2026-12-28",
    "added": "2026-12-28"
   },
@@ -228949,7 +229034,7 @@
    },
    "tier": "listed",
    "verified_on": [],
-   "downloads": 2990,
+   "downloads": 2991,
    "updated": "2027-01-01",
    "added": "2026-11-15"
   },
@@ -228980,7 +229065,7 @@
    "verified_on": [
     "gen2"
    ],
-   "downloads": 8751,
+   "downloads": 8752,
    "updated": "2026-11-26",
    "added": "2026-11-25"
   },
@@ -229026,7 +229111,7 @@
    "verified_on": [
     "gen1"
    ],
-   "downloads": 147984,
+   "downloads": 147985,
    "updated": "2026-12-15",
    "added": "2026-11-05"
   },

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2027-01-02T18:07:08Z",
+ "generated": "2027-01-02T18:29:33Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -142,7 +142,7 @@
       "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
       "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 51,
+     "downloads": 52,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -444,7 +444,7 @@
    "latest_beta": null,
    "updated": "2026-12-30",
    "added": "2026-12-27",
-   "downloads": 149,
+   "downloads": 150,
    "shares_hooks": []
   },
   {
